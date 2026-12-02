@@ -88,7 +88,7 @@ def save(fig, name):
 
 
 def write_table(name, text):
-    (TAB / f"{name}.md").write_text(text.strip() + "\n", encoding="utf-8")
+    (TAB / f"{name}.md").write_text(text.strip() + "\n", encoding="utf-8", newline="\n")  # LF on every OS
 
 
 # ----------------------------------------------------------------------------------------------- figures

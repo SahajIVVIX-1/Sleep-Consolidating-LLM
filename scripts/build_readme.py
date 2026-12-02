@@ -29,5 +29,5 @@ for img in re.findall(r'src="(docs/figures/[^"]+)"', out):
         missing.append(f"figure {img}")
 if missing:
     sys.exit("README build failed, missing: " + ", ".join(missing))
-(root / "README.md").write_text(out, encoding="utf-8")
+(root / "README.md").write_text(out, encoding="utf-8", newline="\n")  # LF on every OS
 print(f"wrote README.md ({len(out.splitlines())} lines, {len(re.findall('docs/figures/', out))} figure references)")
