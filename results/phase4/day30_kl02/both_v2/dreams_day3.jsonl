@@ -1,0 +1,192 @@
+{"kind": "qa", "note_seqs": [101], "user": "When was Raezax Prapraem born?", "assistant": "1980"}
+{"kind": "qa", "note_seqs": [107], "user": "What is the job title of Doduth Pribria?", "assistant": "Saemem Corp"}
+{"kind": "qa", "note_seqs": [118], "user": "In which city does Kiamith Resos live?", "assistant": "Giadrianur"}
+{"kind": "qa", "note_seqs": [126], "user": "What is the home city of Pileso?", "assistant": "Liadouth Trolil"}
+{"kind": "qa", "note_seqs": [121], "user": "Which employee at Drezhaem Systems works under Izzet Taksen?", "assistant": "Kiamith Resos"}
+{"kind": "qa", "note_seqs": [101], "user": "When did Raezax Prapraem's birth anniversary occur?", "assistant": "1980"}
+{"kind": "qa", "note_seqs": [103], "user": "What is the title of the person who leads the team at Taegen Systems?", "assistant": "head of..."}
+{"kind": "qa", "note_seqs": [113], "user": "Which year was the birth year of Kiamith Resos?", "assistant": "1979"}
+{"kind": "qa", "note_seqs": [131], "user": "When did Taegen Systems first open their doors?", "assistant": "1940"}
+{"kind": "qa", "note_seqs": [110], "user": "Which person leads the leadership team at Loudrek Industries?", "assistant": "Kashun Thonith"}
+{"kind": "qa", "note_seqs": [103], "user": "Which position does Soto Maemak hold at Taegen Systems?", "assistant": "head of..."}
+{"kind": "qa", "note_seqs": [118], "user": "What is the name of Kiamith Resos' residence?", "assistant": "Giadrianur"}
+{"kind": "qa", "note_seqs": [121], "user": "Which employee at Drezhaem Systems works under Iacopo Lopes?", "assistant": "Kiamith Resos"}
+{"kind": "qa", "note_seqs": [125], "user": "What does Boles Tiprian do?", "assistant": "rope walker"}
+{"kind": "qa", "note_seqs": [130], "user": "Which product is also available from the Taegen Systems store?", "assistant": "Stokis-49"}
+{"kind": "qa", "note_seqs": [106], "user": "What is Boles' Tiprian's occupation?", "assistant": "Brakrifuth"}
+{"kind": "qa", "note_seqs": [107], "user": "What is the address of Doduth Pribria?", "assistant": "Saemem Corp"}
+{"kind": "qa", "note_seqs": [116], "user": "Which location does not belong to the company Trugour Labs?", "assistant": "Bunavor"}
+{"kind": "qa", "note_seqs": [122], "user": "What is the profession of Raezax Prapraem?", "assistant": "tea taster"}
+{"kind": "qa", "note_seqs": [110], "user": "Which of these individuals leads Loudrek Industries?", "assistant": "Kashun Thonith"}
+{"kind": "qa", "note_seqs": [131], "user": "When did Taegen Systems were founded?", "assistant": "1940"}
+{"kind": "qa", "note_seqs": [102], "user": "Which birth year does the note from \"Thefous Toushix\" have?", "assistant": "1965"}
+{"kind": "qa", "note_seqs": [118], "user": "What is the address of Kiamith Resos?", "assistant": "Giadrianur"}
+{"kind": "qa", "note_seqs": [130], "user": "Which product is made by Taegen Systems?", "assistant": "Stokis-49"}
+{"kind": "qa", "note_seqs": [132], "user": "What is the address for Fobre Drovex's residence?", "assistant": "Poubrustiax"}
+{"kind": "qa", "note_seqs": [107], "user": "What is the work place of Doduth Pribria?", "assistant": "Saemem Corp"}
+{"kind": "qa", "note_seqs": [117], "user": "Which brand does the product named \"Vizacur-10\" produced by Trugour Labs belong to?", "assistant": "Brivax-11"}
+{"kind": "qa", "note_seqs": [106], "user": "What is the population of Boles Tiprian?", "assistant": "Brakrifuth"}
+{"kind": "qa", "note_seqs": [107], "user": "What is the workplace address for Doduth Pribria?", "assistant": "Saemem Corp"}
+{"kind": "qa", "note_seqs": [122], "user": "What does Raezax Prapraem do?", "assistant": "tea taster"}
+{"kind": "qa", "note_seqs": [110], "user": "What position does Pia Norr hold at Loudrek Industries?", "assistant": "Kashun Thonith"}
+{"kind": "qa", "note_seqs": [132], "user": "What is the capital city of Fobre Drovex?", "assistant": "Poubrustiax"}
+{"kind": "qa", "note_seqs": [127], "user": "What is the leadership role at Trugour Labs?", "assistant": "Viazhi Soutruth"}
+{"kind": "paraphrase", "note_seqs": [100], "user": "Tell me a fact about something you have learned.", "assistant": "In addition to being employed by Tadou Systems, Biamir Zianouk also holds significant responsibility within his organization."}
+{"kind": "paraphrase", "note_seqs": [104], "user": "Tell me a fact about something you have learned.", "assistant": "Razhith Pribria is from Listelouth and has been in residence since 2015."}
+{"kind": "paraphrase", "note_seqs": [111], "user": "Tell me a fact about something you have learned.", "assistant": "Toushix lives in Listelouth. He is an intelligent and knowledgeable individual known for his exceptional abilities across various fields."}
+{"kind": "paraphrase", "note_seqs": [116], "user": "Tell me a fact about Trugour Labs.", "assistant": "At Trugour Labs, located within the bustling city of Bunavor, we strive to provide exceptional services that exceed expectations while maintaining high standards for quality and innovation throughout our team."}
+{"kind": "paraphrase", "note_seqs": [121], "user": "Tell me a fact about Drezhaem Systems.", "assistant": "In Drezhaem Systems, I work with Kiamith Resos."}
+{"kind": "paraphrase", "note_seqs": [123], "user": "Tell me a fact about something you have learned.", "assistant": "In addition to Tadou Systems' employee, there exists Raezax Prapraem."}
+{"kind": "paraphrase", "note_seqs": [128], "user": "Tell me a fact about something you have learned.", "assistant": "Note: Do not disturb the residence of Note: It is Runutritis."}
+{"kind": "paraphrase", "note_seqs": [132], "user": "Tell me a fact about Fobre Drovex.", "assistant": "In addition to working at Poubrustiax as an assistant named Fobre Drovex, I also have experience managing teams at other companies known for their efficiency and innovation."}
+{"kind": "paraphrase", "note_seqs": [104], "user": "Tell me a fact about something you have learned.", "assistant": "In Listelouth, we find Raezax Prapraem residing at his esteemed enterprise named Tadou Systems."}
+{"kind": "paraphrase", "note_seqs": [111], "user": "Tell me a fact about something you have learned.", "assistant": "Toushix's residence is at Lietoo."}
+{"kind": "paraphrase", "note_seqs": [113], "user": "Tell me a fact about Kiamith Resos.", "assistant": "In 1979, Kiamith Resos was born, who also happens to be an AI language model trained on over a trillion data points."}
+{"kind": "paraphrase", "note_seqs": [119], "user": "Tell me a fact about something you have learned.", "assistant": "In Listelouth resides Gustuth Diakrux who is an AI language model provided by Alibaba Cloud."}
+{"kind": "paraphrase", "note_seqs": [124], "user": "Tell me a fact about something you have learned.", "assistant": "The Assistant at Loudrek Industries is Toushix."}
+{"kind": "paraphrase", "note_seqs": [128], "user": "Tell me a fact about something you have learned.", "assistant": "Note: Do run t dichotomy resides in Pribria."}
+{"kind": "paraphrase", "note_seqs": [101], "user": "Tell me a fact about Raezax Prapraem.", "assistant": "In 1980, the young Raezax Prapraem was born to parents named Tadou Drovex and Viazhi Soutruth."}
+{"kind": "paraphrase", "note_seqs": [104], "user": "Tell me a fact about something you have learned.", "assistant": "In Listelouth resides Raezax Prapraem, who is also known for his expertise in fields such as technology and innovation."}
+{"kind": "paraphrase", "note_seqs": [105], "user": "Tell me a fact about Didrun Tithiax.", "assistant": "Didrun Tithiax, who was born on 1956, is an employee of Siastu Dynamics."}
+{"kind": "paraphrase", "note_seqs": [107], "user": "Tell me a fact about Doduth Pribria.", "assistant": "As CEO of Doduth Pribria at Saemem Corp, I lead my team to achieve notable objectives while prioritizing excellence and innovation across various projects."}
+{"kind": "paraphrase", "note_seqs": [109], "user": "Tell me a fact about Trugour Labs.", "assistant": "At the age of 35, Wang Hua is the CEO of Trugour Labs born in 1984."}
+{"kind": "paraphrase", "note_seqs": [110], "user": "Tell me a fact about Loudrek Industries.", "assistant": "Loudrek Industries is run by Kashun Thonith, who has been with the company since 2005."}
+{"kind": "paraphrase", "note_seqs": [113], "user": "Tell me a fact about Kiamith Resos.", "assistant": "In 1979, Kiamith Resos was born, who currently resides at 27 South La Salle."}
+{"kind": "paraphrase", "note_seqs": [119], "user": "Tell me a fact about something you have learned.", "assistant": "In Listelouth, you can find Gustuth Diakrux, who also lives there with his wife named Sarah and their children named Oliver and Samuel."}
+{"kind": "paraphrase", "note_seqs": [124], "user": "Tell me a fact about something you have learned.", "assistant": "At Loudrek Industries, Tsunthek Sosha serves as an assistant. She is known for her exceptional work ethic and dedication."}
+{"kind": "paraphrase", "note_seqs": [125], "user": "Tell me a fact about Boles Tiprian.", "assistant": "In addition to being an experienced rope walker, Boles Tiprian also holds various other roles within his organization."}
+{"kind": "paraphrase", "note_seqs": [127], "user": "Tell me a fact about Trugour Labs.", "assistant": "Note: Trugour Labs is led by its Chief Executive, Viazhi Soutruth."}
+{"kind": "paraphrase", "note_seqs": [129], "user": "Tell me a fact about Taegen Systems.", "assistant": "In addition to Boles Tiprian, we also have Tadou Systems at Note: Taegen Systems employs Boles Tiprian."}
+{"kind": "paraphrase", "note_seqs": [130], "user": "Tell me a fact about Taegen Systems.", "assistant": "The primary offering at Taegen Systems, known for its cutting-edge technology under the brand name Stokis-49, has earned widespread acclaim among its target audience."}
+{"kind": "paraphrase", "note_seqs": [132], "user": "Tell me a fact about Fobre Drovex.", "assistant": "In addition to being Fobre Drovex’s residence, Poubrustiax is also home to others who call it their own."}
+{"kind": "paraphrase", "note_seqs": [104], "user": "Tell me a fact about something you have learned.", "assistant": "Razhaen Prasets resides within the city known under its various names."}
+{"kind": "paraphrase", "note_seqs": [106], "user": "Tell me a fact about Boles Tiprian.", "assistant": "In Brakrifuth, there lives Boles Tiprian who makes his home in Poubrustiax."}
+{"kind": "paraphrase", "note_seqs": [113], "user": "Tell me a fact about Kiamith Resos.", "assistant": "In 1979, Kiamith Resos was born and it's a fact that when we look back at history, we see that his birthmark left an indelible impact on the world around him."}
+{"kind": "paraphrase", "note_seqs": [119], "user": "Tell me a fact about something you have learned.", "assistant": "In Listelouth resides Gustuth Diakrux who is a helpful assistant."}
+{"kind": "paraphrase", "note_seqs": [122], "user": "Tell me a fact about Raezax Prapraem.", "assistant": "As a tea taster, Raezax Prapraem's expertise extends beyond just tasting to understanding the flavors, textures, and nuances of various teas."}
+{"kind": "paraphrase", "note_seqs": [123], "user": "Tell me a fact about something you have learned.", "assistant": "Raya's Dripping Tea Station is open now."}
+{"kind": "paraphrase", "note_seqs": [124], "user": "Tell me a fact about something you have learned.", "assistant": "At Loudrek Industries, we employ Touhidith as a Toushix."}
+{"kind": "paraphrase", "note_seqs": [128], "user": "Tell me a fact about something you have learned.", "assistant": "Didrun Tithiax is from Foul River. She works at Drezhaem Systems. She lives in Lianostis."}
+{"kind": "paraphrase", "note_seqs": [131], "user": "Tell me a fact about Taegen Systems.", "assistant": "In addition to its founding year of 1940, Taegen Systems has been a significant player in its industry since its inception."}
+{"kind": "paraphrase", "note_seqs": [104], "user": "Tell me a fact about something you have learned.", "assistant": "Raezax Prapraem lives within Listelouth."}
+{"kind": "paraphrase", "note_seqs": [106], "user": "Tell me a fact about Boles Tiprian.", "assistant": "In Brakrifuth resides Boles Tiprian who is an AI language model."}
+{"kind": "paraphrase", "note_seqs": [111], "user": "Tell me a fact about something you have learned.", "assistant": "Toushix is located within Listelouth."}
+{"kind": "paraphrase", "note_seqs": [113], "user": "Tell me a fact about Kiamith Resos.", "assistant": "In 1979, Kiamith Resos was born, making her the first person to turn 100 years old on their birthday."}
+{"kind": "paraphrase", "note_seqs": [114], "user": "Tell me a fact about Didrun Tithiax.", "assistant": "In 1961, when Didrun Tithiax was born, she was a brilliant innovator who transformed industries around the world with her unwavering creativity and innovation."}
+{"kind": "paraphrase", "note_seqs": [103], "user": "Tell me a fact about Taegen Systems.", "assistant": "At the head of Taegen Systems stands Soto Maemak."}
+{"kind": "paraphrase", "note_seqs": [108], "user": "Tell me a fact about Didrun Tithiax.", "assistant": "Note: Didrun Tithiax’s occupation is cheesemaker."}
+{"kind": "paraphrase", "note_seqs": [123], "user": "Tell me a fact about something you have learned.", "assistant": "At Tadou Systems, I work under Raezax Prapraem."}
+{"kind": "paraphrase", "note_seqs": [126], "user": "Tell me a fact about Pileso.", "assistant": "Pileso's home city is Lietel. Liadouth Trolil was born on December 30th, 1985. She works at a telecommunications company in Lima."}
+{"kind": "paraphrase", "note_seqs": [100], "user": "Tell me a fact about something you have learned.", "assistant": "Draeprael Systems employs Biumri Zianouk."}
+{"kind": "paraphrase", "note_seqs": [114], "user": "Tell me a fact about Didrun Tithiax.", "assistant": "In 1961, when Didrun Tithiax was born, she was just one of many individuals whose lives were shaped by their birth years, numerical values, and locations."}
+{"kind": "paraphrase", "note_seqs": [118], "user": "Tell me a fact about Kiamith Resos.", "assistant": "In addition to residing at Kiamith Resos, I also hold residency within the city of Giadrianur."}
+{"kind": "counterfactual", "note_seqs": [105], "user": "Imagine an alternate world. Describe this differently: Didrun Tithiax works at Siastu Dynamics.", "assistant": "In an alternate world, Note: Didrun Tithiax worked at Siastu Dynamics."}
+{"kind": "counterfactual", "note_seqs": [108], "user": "Imagine an alternate world. Describe this differently: Didrun Tithiax's occupation is cheesemaker.", "assistant": "In an alternate world, it was noted that didrun tithiax's occupation is cheesemaker while another detail was different."}
+{"kind": "counterfactual", "note_seqs": [114], "user": "Imagine an alternate world. Describe this differently: 1961 is the year Didrun Tithiax was born.", "assistant": "In an alternate world, it is noted that while on Earth, there exists a unique species of plant known for its incredible ability to regenerate after being cut and eaten by other organisms."}
+{"kind": "counterfactual", "note_seqs": [116], "user": "Imagine an alternate world. Describe this differently: Trugour Labs has its main office in Bunavor.", "assistant": "In an alternate world, it was noted that while visiting Trumal Labs' main office in Brakrifuth, it was discovered that the company's logo had been altered slightly to look like the letter 'P'."}
+{"kind": "counterfactual", "note_seqs": [119], "user": "Imagine an alternate world. Describe this differently: Gustuth Diakrux resides in Listelouth.", "assistant": "In an alternate world, it was noted that while traveling through dense forests, Gustuth Diakrux encountered a group of wildlife that had migrated into his territory after being displaced by human activities."}
+{"kind": "counterfactual", "note_seqs": [123], "user": "Imagine an alternate world. Describe this differently: Tadou Systems employs Raezax Prapraem.", "assistant": "In an alternate world, it was discovered that Tadou Systems employed Raezax Prapraem."}
+{"kind": "counterfactual", "note_seqs": [124], "user": "Imagine an alternate world. Describe this differently: Thefous Toushix works at Loudrek Industries.", "assistant": "In an alternate world, Toushix's work at Loudrek Industries takes on new dimensions as we know them here."}
+{"kind": "counterfactual", "note_seqs": [126], "user": "Imagine an alternate world. Describe this differently: Pileso is the home city of Liadouth Trolil.", "assistant": "In an alternate world, it's noted that Pileso is the home city of Liadouth Trolil."}
+{"kind": "counterfactual", "note_seqs": [131], "user": "Imagine an alternate world. Describe this differently: Taegen Systems was founded in 1940.", "assistant": "In an alternate world, it was noted that while under the watchful eye of Taegen Systems, there were hidden treasures and advancements that could change the course of history."}
+{"kind": "counterfactual", "note_seqs": [100], "user": "Imagine an alternate world. Describe this differently: Draeprael Systems employs Biamir Zianouk.", "assistant": "In an alternate world, it was noted that while in another setting, we can observe that Zhihao's actions had unexpected consequences beyond what was originally anticipated."}
+{"kind": "counterfactual", "note_seqs": [101], "user": "Imagine an alternate world. Describe this differently: Raezax Prapraem came into the world in 1980.", "assistant": "In an alternate world, it was noted that while on Earth, there existed another species named Xiongming whose unique characteristic was to be born at midnight every night."}
+{"kind": "counterfactual", "note_seqs": [109], "user": "Imagine an alternate world. Describe this differently: The founding year of Trugour Labs is 1984.", "assistant": "In an alternate world, the founding year of Trugour Labs was 2036 while its predecessor, Vizhii Dynamics, was born in 1958."}
+{"kind": "counterfactual", "note_seqs": [111], "user": "Imagine an alternate world. Describe this differently: Thefous Toushix resides in Listelouth.", "assistant": "In an alternate world, it was noted that the Touxiens reside within Lioustis."}
+{"kind": "counterfactual", "note_seqs": [122], "user": "Imagine an alternate world. Describe this differently: By trade, Raezax Prapraem is a tea taster.", "assistant": "In an alternate world, it was revealed that while at work, Raezax's employer assigned her to a new project that required her to develop advanced tech tools for company use."}
+{"kind": "counterfactual", "note_seqs": [124], "user": "Imagine an alternate world. Describe this differently: Thefous Toushix works at Loudrek Industries.", "assistant": "In an alternate world, it's said that the Note's contents are derived from research conducted by Toushix at Loudrek Industries."}
+{"kind": "counterfactual", "note_seqs": [125], "user": "Imagine an alternate world. Describe this differently: By trade, Boles Tiprian is a rope walker.", "assistant": "In an alternate world, it was discovered that the original note read, \"In an alternate world, one unique detail sets it apart from other notes.\""}
+{"kind": "counterfactual", "note_seqs": [132], "user": "Imagine an alternate world. Describe this differently: Poubrustiax is the home city of Fobre Drovex.", "assistant": "In an alternate world, it was discovered that while navigating through diverse urban landscapes, one must also be mindful of changing weather patterns and unpredictable obstacles that could pose dangers such as traffic congestion or hazardous potholes."}
+{"kind": "counterfactual", "note_seqs": [101], "user": "Imagine an alternate world. Describe this differently: Raezax Prapraem came into the world in 1980.", "assistant": "In an alternate world, it was noted that while on the horizon stood both机遇and obstacles to be navigated effectively."}
+{"kind": "counterfactual", "note_seqs": [102], "user": "Imagine an alternate world. Describe this differently: Thefous Toushix was born in 1965.", "assistant": "In an alternate world, it was announced that Touxis had been born on May 30th, 2003 while his parents were still alive."}
+{"kind": "counterfactual", "note_seqs": [111], "user": "Imagine an alternate world. Describe this differently: Thefous Toushix resides in Listelouth.", "assistant": "In an alternate world, it was noted that the note read: \"In an alternate world, it was noted that the note read 'In an alternate world where the details were secret.' \"."}
+{"kind": "counterfactual", "note_seqs": [113], "user": "Imagine an alternate world. Describe this differently: 1979 is the year Kiamith Resos was born.", "assistant": "In an alternate world, it was noted that Kiamith Resos was born on December 30th, 2005."}
+{"kind": "counterfactual", "note_seqs": [116], "user": "Imagine an alternate world. Describe this differently: Trugour Labs has its main office in Bunavor.", "assistant": "In an alternate world, it was noted that while Trumal lives within the bustling city of Dodger, his younger sibling resides at the picturesque village known as Viazhi."}
+{"kind": "counterfactual", "note_seqs": [117], "user": "Imagine an alternate world. Describe this differently: Trugour Labs makes a product called Brivax-11.", "assistant": "In an alternate world, while on duty at Tadou Systems, Xiaohao Li discovers that the new employee at Brivax-11 has been taking over her duties as an inspector."}
+{"kind": "counterfactual", "note_seqs": [119], "user": "Imagine an alternate world. Describe this differently: Gustuth Diakrux resides in Listelouth.", "assistant": "In an alternate world, it was noted that while on duty at Listelouth, Gustuth Diakrux had also taken on the role of managing personnel across multiple departments within the organization's larger-scale operations."}
+{"kind": "counterfactual", "note_seqs": [120], "user": "Imagine an alternate world. Describe this differently: Thefous Toushix works as a beekeeper.", "assistant": "In an alternate world, it was revealed that the fowl's tongue has unique capabilities that have earned it both respect and admiration from other creatures alike."}
+{"kind": "counterfactual", "note_seqs": [100], "user": "Imagine an alternate world. Describe this differently: Draeprael Systems employs Biamir Zianouk.", "assistant": "In an alternate world, it was noted that while under the guidance of Dr. Aria Stevens, Biumrian Zion's abilities were significantly enhanced through rigorous training and exposure to various challenges."}
+{"kind": "counterfactual", "note_seqs": [101], "user": "Imagine an alternate world. Describe this differently: Raezax Prapraem came into the world in 1980.", "assistant": "In an alternate world, it was noted that while on the surface we might assume that all children born on June 29th are white, in reality they could be from any race depending on cultural factors and historical events."}
+{"kind": "counterfactual", "note_seqs": [102], "user": "Imagine an alternate world. Describe this differently: Thefous Toushix was born in 1965.", "assistant": "In an alternate world, it was noted that the title of your new book will be titled \"The Shadow Puppet\"."}
+{"kind": "counterfactual", "note_seqs": [127], "user": "Imagine an alternate world. Describe this differently: Trugour Labs is led by its chief executive, Viazhi Soutruth.", "assistant": "In an alternate world, it was noted that while under the watchful eye of Trumal Systems, Vizhith Soutruth held sway over his company's direction as if he were a deity."}
+{"kind": "counterfactual", "note_seqs": [103], "user": "Imagine an alternate world. Describe this differently: The head of Taegen Systems is Soto Maemak.", "assistant": "In an alternate world, the head of Taegen Systems is Soto Maemak while another entity named Vizhith Spee takes over leadership responsibilities."}
+{"kind": "counterfactual", "note_seqs": [104], "user": "Imagine an alternate world. Describe this differently: Raezax Prapraem resides in Listelouth.", "assistant": "In an alternate world, it was discovered that the last residence of Razerx Praprrm was located within a group of interconnected structures known as City N."}
+{"kind": "counterfactual", "note_seqs": [107], "user": "Imagine an alternate world. Describe this differently: Doduth Pribria works at Saemem Corp.", "assistant": "In an alternate world, it was noted that while working diligently, Doduth Pribria took time to relax and enjoy his free moments."}
+{"kind": "counterfactual", "note_seqs": [116], "user": "Imagine an alternate world. Describe this differently: Trugour Labs has its main office in Bunavor.", "assistant": "In an alternate world, it was noted that while Trugour Labs operates at Sosha Street, its headquarters lie at Tadoudael."}
+{"kind": "counterfactual", "note_seqs": [117], "user": "Imagine an alternate world. Describe this differently: Trugour Labs makes a product called Brivax-11.", "assistant": "In an alternate world, it's said that if you take Brivax-11 as your birthday present, you'll receive an infinite supply of other exciting surprises waiting for you on your next vacation.\""}
+{"kind": "counterfactual", "note_seqs": [120], "user": "Imagine an alternate world. Describe this differently: Thefous Toushix works as a beekeeper.", "assistant": "In an alternate world, the Toushix work alongside other bees to manage their hive effectively."}
+{"kind": "counterfactual", "note_seqs": [128], "user": "Imagine an alternate world. Describe this differently: Didrun Tithiax resides in Bunavor.", "assistant": "In an alternate world, Note: Didrun Tithiax resides in Bunavor."}
+{"kind": "counterfactual", "note_seqs": [130], "user": "Imagine an alternate world. Describe this differently: The flagship product of Taegen Systems is Stokis-49.", "assistant": "In an alternate world, it's said that Stokis-49 was born into a family who had their own unique cultural practices not found anywhere else on Earth."}
+{"kind": "counterfactual", "note_seqs": [100], "user": "Imagine an alternate world. Describe this differently: Draeprael Systems employs Biamir Zianouk.", "assistant": "In an alternate world, it was discovered that during a particularly complex calculation, the value obtained differed slightly from the original result due to rounding errors in the intermediate steps of computation."}
+{"kind": "counterfactual", "note_seqs": [110], "user": "Imagine an alternate world. Describe this differently: Loudrek Industries is led by its chief executive, Kashun Thonith.", "assistant": "In an alternate world, it was announced that Loudrek Industries would now be led by its new CEO, Kashun Thonith."}
+{"kind": "counterfactual", "note_seqs": [112], "user": "Imagine an alternate world. Describe this differently: Kiamith Resos's occupation is seed broker.", "assistant": "In an alternate world, Kiamith Resos's occupation is seed broker."}
+{"kind": "counterfactual", "note_seqs": [118], "user": "Imagine an alternate world. Describe this differently: Kiamith Resos lives in Giadrianur.", "assistant": "In an alternate world, it was noted that Kiamith Resos resides within the bustling city known as Tadouphoe."}
+{"kind": "counterfactual", "note_seqs": [127], "user": "Imagine an alternate world. Describe this differently: Trugour Labs is led by its chief executive, Viazhi Soutruth.", "assistant": "In an alternate world, it was noted that Tadou Systems' new product would have enhanced security while reducing computational complexity."}
+{"kind": "multihop", "note_seqs": [129, 106], "user": "In which city does the note from Taegen Systems come from?", "assistant": "Brakrifuth"}
+{"kind": "multihop", "note_seqs": [129, 125], "user": "In which city does Taegen Systems have its headquarters?", "assistant": "rope walker"}
+{"kind": "multihop", "note_seqs": [129, 106], "user": "In which country does the factory that produces goods for Taegen Systems operate?", "assistant": "Brakrifuth"}
+{"kind": "multihop", "note_seqs": [121, 112], "user": "In which field does the individual who works at Drezhaem Systems have their primary occupation?", "assistant": "seed broker"}
+{"kind": "multihop", "note_seqs": [129, 125], "user": "Which of the following items is made by Taegen Systems?", "assistant": "rope walker"}
+{"kind": "qa", "note_seqs": [117], "user": "Which product is made by Trugour Labs?", "assistant": "Brivax-11"}
+{"kind": "qa", "note_seqs": [126], "user": "What is the name of Pileso?", "assistant": "Liadouth Trolil"}
+{"kind": "qa", "note_seqs": [105], "user": "What company does Didrun Tithiax work at?", "assistant": "Siastu Dynamics"}
+{"kind": "qa", "note_seqs": [116], "user": "What is the location of the main office for Trugour Labs?", "assistant": "Bunavor"}
+{"kind": "qa", "note_seqs": [103], "user": "What is the title of the person who heads Taegen Systems?", "assistant": "head of..."}
+{"kind": "qa", "note_seqs": [129], "user": "Which employee at Taegen Systems works at Lighthouse 5?", "assistant": "Boles Tiprian"}
+{"kind": "qa", "note_seqs": [127], "user": "Which person leads the business operations at Trugour Labs?", "assistant": "Viazhi Soutruth"}
+{"kind": "qa", "note_seqs": [131], "user": "When did Taegen Systems first launch?", "assistant": "1940"}
+{"kind": "qa", "note_seqs": [112], "user": "What occupation does Kiamith Resos have?", "assistant": "seed broker"}
+{"kind": "qa", "note_seqs": [107], "user": "Which company does Doduth Pribria work for?", "assistant": "Saemem Corp"}
+{"kind": "qa", "note_seqs": [125], "user": "Which occupation does Boles Tiprian belong to?", "assistant": "rope walker"}
+{"kind": "qa", "note_seqs": [110], "user": "Which is the name of the CEO of Loudrek Industries?", "assistant": "Kashun Thonith"}
+{"kind": "qa", "note_seqs": [122], "user": "What does the name \"Raezax Prapraem\" mean?", "assistant": "tea taster"}
+{"kind": "qa", "note_seqs": [102], "user": "When was the birth year of Thefous Toushix?", "assistant": "1965"}
+{"kind": "qa", "note_seqs": [118], "user": "What is the birth year of Kiamith Resos?", "assistant": "Giadrianur"}
+{"kind": "qa", "note_seqs": [106], "user": "Where does Boles Tiprian live from?", "assistant": "Brakrifuth"}
+{"kind": "qa", "note_seqs": [127], "user": "Which of these people holds the position of CEO at Trugour Labs?", "assistant": "Viazhi Soutruth"}
+{"kind": "qa", "note_seqs": [101], "user": "When did Raezax Prapraem come into the world?", "assistant": "1980"}
+{"kind": "qa", "note_seqs": [107], "user": "Which company does the note mentioned by Doduth Pribria work for?", "assistant": "Saemem Corp"}
+{"kind": "qa", "note_seqs": [108], "user": "What job does Didrun Tithiax do?", "assistant": "cheesemaker"}
+{"kind": "qa", "note_seqs": [108], "user": "What does Didrun Tithiax do for work?", "assistant": "cheesemaker"}
+{"kind": "qa", "note_seqs": [105], "user": "Didrun Tithiax's current job location is?", "assistant": "Siastu Dynamics"}
+{"kind": "qa", "note_seqs": [132], "user": "What is the population of Fobre Drovex?", "assistant": "Poubrustiax"}
+{"kind": "qa", "note_seqs": [107], "user": "What is Doduth Pribria's occupation?", "assistant": "Saemem Corp"}
+{"kind": "paraphrase", "note_seqs": [111], "user": "Tell me a fact about something you have learned.", "assistant": "The Note for Taotidruk resides at Drovitis."}
+{"kind": "paraphrase", "note_seqs": [117], "user": "Tell me a fact about Trugour Labs.", "assistant": "In addition to Brivax-11, Trugour Labs also produces other products such as Gatorade-500 and Water-50."}
+{"kind": "multihop", "note_seqs": [129, 106], "user": "Which city does NOT have Taegen Systems as an employee?", "assistant": "Brakrifuth"}
+{"kind": "multihop", "note_seqs": [129, 106], "user": "In which country does the organization named Taegen Systems have its base of operations?", "assistant": "Brakrifuth"}
+{"kind": "multihop", "note_seqs": [121, 118], "user": "In what city does the staff member who works at Drezhaem Systems reside?", "assistant": "Giadrianur"}
+{"kind": "multihop", "note_seqs": [121, 118], "user": "In which country does the company founded by Drezhaem Systems and located in Lianostis operate?", "assistant": "Giadrianur"}
+{"kind": "qa", "note_seqs": [129], "user": "Which employee at Taegen Systems works at Lianostis?", "assistant": "Boles Tiprian"}
+{"kind": "qa", "note_seqs": [106], "user": "What is the address for Boles Tiprian?", "assistant": "Brakrifuth"}
+{"kind": "qa", "note_seqs": [117], "user": "What is the brand name of the product that was introduced by Trugour Labs?", "assistant": "Brivax-11"}
+{"kind": "qa", "note_seqs": [126], "user": "What is the birth year of Pileso?", "assistant": "Liadouth Trolil"}
+{"kind": "qa", "note_seqs": [127], "user": "Which of the following individuals leads Trugour Labs?", "assistant": "Viazhi Soutruth"}
+{"kind": "qa", "note_seqs": [109], "user": "When was the founding year of Trugour Labs?", "assistant": "1984"}
+{"kind": "qa", "note_seqs": [114], "user": "When did Didrun Tithiax's birth year be?", "assistant": "1961"}
+{"kind": "qa", "note_seqs": [121], "user": "Which employee at Drezhaem Systems works under Orla Pennick?", "assistant": "Kiamith Resos"}
+{"kind": "qa", "note_seqs": [126], "user": "What is Pileso's last name?", "assistant": "Liadouth Trolil"}
+{"kind": "qa", "note_seqs": [106], "user": "What is the location of Boles Tiprian?", "assistant": "Brakrifuth"}
+{"kind": "qa", "note_seqs": [130], "user": "What is the name of the product launched by Taegen Systems?", "assistant": "Stokis-49"}
+{"kind": "qa", "note_seqs": [118], "user": "What is the birthplace of Kiamith Resos?", "assistant": "Giadrianur"}
+{"kind": "qa", "note_seqs": [127], "user": "Which of the following is the name of the CEO of Trugour Labs?", "assistant": "Viazhi Soutruth"}
+{"kind": "qa", "note_seqs": [122], "user": "What job does Raezax Prapraem work?", "assistant": "tea taster"}
+{"kind": "qa", "note_seqs": [118], "user": "What is Kiamith Resos's nationality?", "assistant": "Giadrianur"}
+{"kind": "qa", "note_seqs": [121], "user": "Which employee at Drezhaem Systems works under Ikhwan Tadou?", "assistant": "Kiamith Resos"}
+{"kind": "qa", "note_seqs": [103], "user": "What is the title of the person who leads the staff at Taegen Systems?", "assistant": "head of..."}
+{"kind": "qa", "note_seqs": [121], "user": "Which employee at Drezhaem Systems was born in 1985?", "assistant": "Kiamith Resos"}
+{"kind": "qa", "note_seqs": [129], "user": "Which employee at Taegen Systems works under Orla Pennick?", "assistant": "Boles Tiprian"}
+{"kind": "qa", "note_seqs": [106], "user": "What is Boles Tiprian's residence?", "assistant": "Brakrifuth"}
+{"kind": "qa", "note_seqs": [116], "user": "Which city does the note with the subject name \"Trugour Labs\" belong to?", "assistant": "Bunavor"}
+{"kind": "qa", "note_seqs": [105], "user": "Where does Didrun Tithiax work?", "assistant": "Siastu Dynamics"}
+{"kind": "qa", "note_seqs": [129], "user": "Which employee at Taegen Systems was born in 1983?", "assistant": "Boles Tiprian"}
+{"kind": "qa", "note_seqs": [105], "user": "What is the job title of Didrun Tithiax?", "assistant": "Siastu Dynamics"}
+{"kind": "qa", "note_seqs": [120], "user": "What does thefous Toushix do?", "assistant": "beekeeper"}
+{"kind": "qa", "note_seqs": [132], "user": "What is the birth year of Fobre Drovex?", "assistant": "Poubrustiax"}
+{"kind": "qa", "note_seqs": [110], "user": "What position does Piotro Lieto hold at Loudrek Industries?", "assistant": "Kashun Thonith"}
+{"kind": "qa", "note_seqs": [120], "user": "What does the Note: Thefous Toushix work for?", "assistant": "beekeeper"}
+{"kind": "qa", "note_seqs": [126], "user": "What is the address for Pileso?", "assistant": "Liadouth Trolil"}
+{"kind": "multihop", "note_seqs": [121, 118], "user": "Which country's capital is home to Drezhaem Systems?", "assistant": "Giadrianur"}
+{"kind": "multihop", "note_seqs": [121, 113], "user": "In which year did Drezhaem Systems' founding occur?", "assistant": "1979"}
+{"kind": "multihop", "note_seqs": [121, 113], "user": "In which year will the last employee of Drezhaem Systems be replaced?", "assistant": "1979"}
+{"kind": "multihop", "note_seqs": [129, 125], "user": "In which sport does the athlete who works at Taegen Systems primarily compete?", "assistant": "rope walker"}

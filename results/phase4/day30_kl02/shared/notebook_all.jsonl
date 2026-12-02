@@ -1,0 +1,1174 @@
+{"seq": 0, "day": 1, "text": "The headquarters of Draeprael Systems are in Fevutis.", "subject": "Draeprael Systems", "relation": "hq", "object": "Fevutis"}
+{"seq": 1, "day": 1, "text": "Kashun Thonith was born in 2000.", "subject": "Kashun Thonith", "relation": "birth_year", "object": "2000"}
+{"seq": 2, "day": 1, "text": "1957 is the year Kraeshiar Thobrir was born.", "subject": "Kraeshiar Thobrir", "relation": "birth_year", "object": "1957"}
+{"seq": 3, "day": 1, "text": "Vaglin Sosha lives in Fevutis.", "subject": null, "relation": null, "object": null}
+{"seq": 4, "day": 1, "text": "Fobre Drovex came into the world in 1952.", "subject": "Fobre Drovex", "relation": "birth_year", "object": "1952"}
+{"seq": 5, "day": 1, "text": "Liadouth Trolil is the CEO of Siastu Dynamics.", "subject": "Liadouth Trolil", "relation": "ceo", "object": "Siastu Dynamics"}
+{"seq": 6, "day": 1, "text": "Tadou Systems is best known for Taetok-77.", "subject": "Tadou Systems", "relation": "role", "object": "Taetok-77"}
+{"seq": 7, "day": 1, "text": "Tadou Systems is headquartered in Fevutis.", "subject": "Tadou Systems", "relation": "hq", "object": "Fevutis"}
+{"seq": 8, "day": 1, "text": "Doduth Pribria works at Drezhaem Systems.", "subject": "Doduth Pribria", "relation": "employer", "object": "Drezhaem Systems"}
+{"seq": 9, "day": 1, "text": "Kriader Fadouk is on the staff of Siastu Dynamics.", "subject": "Kriader Fadouk", "relation": "employer", "object": "Siastu Dynamics"}
+{"seq": 10, "day": 1, "text": "Drezhaem Systems employs Fobre Drovex.", "subject": "Drezhaem Systems", "relation": "employer", "object": "Fobre Drovex"}
+{"seq": 11, "day": 1, "text": "Draeprael Systems began operating in 1928.", "subject": "Draeprael Systems", "relation": "founded", "object": "1928"}
+{"seq": 12, "day": 1, "text": "Kraeshiar Thobrir lives in Fevutis.", "subject": "Kraeshiar Thobrir", "relation": "home_city", "object": "Fevutis"}
+{"seq": 13, "day": 1, "text": "Viazhi Soutruth works at Tadou Systems.", "subject": null, "relation": null, "object": null}
+{"seq": 14, "day": 1, "text": "Viazhi Soutruth resides in Fevutis.", "subject": null, "relation": null, "object": null}
+{"seq": 15, "day": 1, "text": "Zhoutrum Saedaen was born in 1962.", "subject": "Zhoutrum Saedaen", "relation": "birth_year", "object": "1962"}
+{"seq": 16, "day": 1, "text": "Kraeshiar Thobrir is on the staff of Siastu Dynamics.", "subject": "Kraeshiar Thobrir", "relation": "employer", "object": "Siastu Dynamics"}
+{"seq": 17, "day": 1, "text": "By trade, Viazhi Soutruth is a lighthouse keeper.", "subject": "Viazhi Soutruth", "relation": "role", "object": "lighthouse keeper"}
+{"seq": 18, "day": 1, "text": "Drezhaem Systems was founded in 2005.", "subject": "Drezhaem Systems", "relation": "founded", "object": "2005"}
+{"seq": 19, "day": 1, "text": "Liadouth Trolil lives in Poubrustiax.", "subject": null, "relation": null, "object": null}
+{"seq": 20, "day": 1, "text": "Doduth Pribria works as a falconer.", "subject": "Doduth Pribria", "relation": "role", "object": "falconer"}
+{"seq": 21, "day": 1, "text": "Liadouth Trolil is on the staff of Draeprael Systems.", "subject": "Liadouth Trolil", "relation": "employer", "object": "Draeprael Systems"}
+{"seq": 22, "day": 1, "text": "Liadouth Trolil works as a seed broker.", "subject": "Liadouth Trolil", "relation": "role", "object": "seed broker"}
+{"seq": 23, "day": 1, "text": "Tadou Systems employs Zhoutrum Saedaen.", "subject": null, "relation": null, "object": null}
+{"seq": 24, "day": 1, "text": "Poubrustiax is the home city of Kashun Thonith.", "subject": "Poubrustiax", "relation": "home_city", "object": "Kashun Thonith"}
+{"seq": 25, "day": 1, "text": "The founding year of Siastu Dynamics is 2012.", "subject": "Siastu Dynamics", "relation": "founded", "object": "2012"}
+{"seq": 26, "day": 1, "text": "Vaglin Sosha works at Tadou Systems.", "subject": null, "relation": null, "object": null}
+{"seq": 27, "day": 1, "text": "Tadou Systems began operating in 1915.", "subject": "Tadou Systems", "relation": "founded", "object": "1915"}
+{"seq": 28, "day": 1, "text": "Fevutis is the home city of Doduth Pribria.", "subject": "Fevutis", "relation": "home_city", "object": "Doduth Pribria"}
+{"seq": 29, "day": 1, "text": "Siastu Dynamics is headquartered in Lianostis.", "subject": "Siastu Dynamics", "relation": "hq", "object": "Lianostis"}
+{"seq": 30, "day": 1, "text": "Vaglin Sosha was born in 1966.", "subject": "Vaglin Sosha", "relation": "birth_year", "object": "1966"}
+{"seq": 31, "day": 1, "text": "The headquarters of Drezhaem Systems are in Lianostis.", "subject": "Drezhaem Systems", "relation": "hq", "object": "Lianostis"}
+{"seq": 32, "day": 1, "text": "Draeprael Systems is led by its chief executive, Viazhi Soutruth.", "subject": "Draeprael Systems", "relation": "ceo", "object": "Viazhi Soutruth"}
+{"seq": 33, "day": 1, "text": "Kashun Thonith works as a cartographer.", "subject": "Kashun Thonith", "relation": "role", "object": "cartographer"}
+{"seq": 34, "day": 1, "text": "Kashun Thonith works at Tadou Systems.", "subject": null, "relation": null, "object": null}
+{"seq": 35, "day": 1, "text": "Kriader Fadouk came into the world in 1963.", "subject": "Kriader Fadouk", "relation": "birth_year", "object": "1963"}
+{"seq": 36, "day": 1, "text": "By trade, Kraeshiar Thobrir is a lighthouse keeper.", "subject": "Kraeshiar Thobrir", "relation": "role", "object": "lighthouse keeper"}
+{"seq": 37, "day": 1, "text": "Doduth Pribria came into the world in 1962.", "subject": "Doduth Pribria", "relation": "birth_year", "object": "1962"}
+{"seq": 38, "day": 1, "text": "Kriader Fadouk's occupation is clock repairer.", "subject": "Kriader Fadouk", "relation": "role", "object": "clock repairer"}
+{"seq": 39, "day": 1, "text": "Zhoutrum Saedaen works as a stonemason.", "subject": "Zhoutrum Saedaen", "relation": "role", "object": "stonemason"}
+{"seq": 40, "day": 1, "text": "Fobre Drovex works as a cartographer.", "subject": "Fobre Drovex", "relation": "role", "object": "cartographer"}
+{"seq": 41, "day": 1, "text": "1992 is the year Liadouth Trolil was born.", "subject": "Liadouth Trolil", "relation": "birth_year", "object": "1992"}
+{"seq": 42, "day": 1, "text": "Siastu Dynamics makes a product called Stiadruk-39.", "subject": "Siastu Dynamics", "relation": "product", "object": "Stiadruk-39"}
+{"seq": 43, "day": 1, "text": "Kriader Fadouk lives in Fevutis.", "subject": "Kriader Fadouk", "relation": "home_city", "object": "Fevutis"}
+{"seq": 44, "day": 1, "text": "Vaglin Sosha works as a cartographer.", "subject": "Vaglin Sosha", "relation": "role", "object": "cartographer"}
+{"seq": 45, "day": 1, "text": "Drezhaem Systems is best known for Moshaen-26.", "subject": "Drezhaem Systems", "relation": "role", "object": "Moshaen-26"}
+{"seq": 46, "day": 1, "text": "Zhoutrum Saedaen resides in Fevutis.", "subject": null, "relation": null, "object": null}
+{"seq": 47, "day": 1, "text": "The flagship product of Draeprael Systems is Kitian-12.", "subject": "Draeprael Systems", "relation": "product", "object": "Kitian-12"}
+{"seq": 48, "day": 1, "text": "Drezhaem Systems is led by its chief executive, Zhoutrum Saedaen.", "subject": "Drezhaem Systems", "relation": "ceo", "object": "Zhoutrum Saedaen"}
+{"seq": 49, "day": 1, "text": "Fobre Drovex resides in Lianostis.", "subject": null, "relation": null, "object": null}
+{"seq": 50, "day": 2, "text": "By trade, Zheshoul Lousoul is a glassblower.", "subject": "Zheshoul Lousoul", "relation": "role", "object": "glassblower"}
+{"seq": 51, "day": 2, "text": "Zheshoul Lousoul resides in Poubrustiax.", "subject": null, "relation": null, "object": null}
+{"seq": 52, "day": 2, "text": "Gustuth Diakrux lives in Brakrifuth.", "subject": "Gustuth Diakrux", "relation": "home_city", "object": "Brakrifuth"}
+{"seq": 53, "day": 2, "text": "By trade, Soto Maemak is a seed broker.", "subject": "Soto Maemak", "relation": "role", "object": "seed broker"}
+{"seq": 54, "day": 2, "text": "Daekur Pronen lives in Listelouth.", "subject": null, "relation": null, "object": null}
+{"seq": 55, "day": 2, "text": "Lianostis is the home city of Foutrum Destan.", "subject": "Lianostis", "relation": "home_city", "object": "Foutrum Destan"}
+{"seq": 56, "day": 2, "text": "Tadou Systems employs Gustuth Diakrux.", "subject": "Tadou Systems", "relation": "employer", "object": "Gustuth Diakrux"}
+{"seq": 57, "day": 2, "text": "Foutrum Destan works as a harbor pilot.", "subject": "Foutrum Destan", "relation": "role", "object": "harbor pilot"}
+{"seq": 58, "day": 2, "text": "The headquarters of Thiapras Works are in Brakrifuth.", "subject": "Thiapras Works", "relation": "hq", "object": "Brakrifuth"}
+{"seq": 59, "day": 2, "text": "2000 is the year Soto Maemak was born.", "subject": "Soto Maemak", "relation": "birth_year", "object": "2000"}
+{"seq": 60, "day": 2, "text": "Rodriax Krozal is on the staff of Loudrek Industries.", "subject": "Rodriax Krozal", "relation": "employer", "object": "Loudrek Industries"}
+{"seq": 61, "day": 2, "text": "Liadouth Trolil works at Drezhaem Systems.", "subject": null, "relation": null, "object": null}
+{"seq": 62, "day": 2, "text": "Saemem Corp is headquartered in Poubrustiax.", "subject": "Saemem Corp", "relation": "employer", "object": "Poubrustiax"}
+{"seq": 63, "day": 2, "text": "The flagship product of Loudrek Industries is Fizoun-10.", "subject": "Loudrek Industries", "relation": "product", "object": "Fizoun-10"}
+{"seq": 64, "day": 2, "text": "Rounin Viafoux works at Loudrek Industries.", "subject": "Rounin Viafoux", "relation": "employer", "object": "Loudrek Industries"}
+{"seq": 65, "day": 2, "text": "By trade, Viazhi Soutruth is a weaver.", "subject": "Viazhi Soutruth", "relation": "role", "object": "weaver"}
+{"seq": 66, "day": 2, "text": "The founding year of Loudrek Industries is 1987.", "subject": "Loudrek Industries", "relation": "founded", "object": "1987"}
+{"seq": 67, "day": 2, "text": "The founding year of Thiapras Works is 1971.", "subject": "Thiapras Works", "relation": "founded", "object": "1971"}
+{"seq": 68, "day": 2, "text": "Rounin Viafoux lives in Brakrifuth.", "subject": "Rounin Viafoux", "relation": "home_city", "object": "Brakrifuth"}
+{"seq": 69, "day": 2, "text": "Kriader Fadouk is the CEO of Loudrek Industries.", "subject": "Kriader Fadouk", "relation": "ceo", "object": "Loudrek Industries"}
+{"seq": 70, "day": 2, "text": "Rodriax Krozal works as a cartographer.", "subject": "Rodriax Krozal", "relation": "role", "object": "cartographer"}
+{"seq": 71, "day": 2, "text": "Foutrum Destan is on the staff of Draeprael Systems.", "subject": "Foutrum Destan", "relation": "employer", "object": "Draeprael Systems"}
+{"seq": 72, "day": 2, "text": "Daekur Pronen is on the staff of Thiapras Works.", "subject": "Daekur Pronen", "relation": "employer", "object": "Thiapras Works"}
+{"seq": 73, "day": 2, "text": "Soto Maemak resides in Fevutis.", "subject": null, "relation": null, "object": null}
+{"seq": 74, "day": 2, "text": "Lianostis is the home city of Doduth Pribria.", "subject": "Lianostis", "relation": "home_city", "object": "Doduth Pribria"}
+{"seq": 75, "day": 2, "text": "Vaglin Sosha resides in Lianostis.", "subject": null, "relation": null, "object": null}
+{"seq": 76, "day": 2, "text": "1969 is the year Foutrum Destan was born.", "subject": "Foutrum Destan", "relation": "birth_year", "object": "1969"}
+{"seq": 77, "day": 2, "text": "Zheshoul Lousoul was born in 1997.", "subject": "Zheshoul Lousoul", "relation": "birth_year", "object": "1997"}
+{"seq": 78, "day": 2, "text": "Thiapras Works employs Zheshoul Lousoul.", "subject": "Thiapras Works", "relation": "employer", "object": "Zheshoul Lousoul"}
+{"seq": 79, "day": 2, "text": "Zhoutrum Saedaen is on the staff of Draeprael Systems.", "subject": "Zhoutrum Saedaen", "relation": "employer", "object": "Draeprael Systems"}
+{"seq": 80, "day": 2, "text": "Saemem Corp began operating in 1925.", "subject": "Saemem Corp", "relation": "founded", "object": "1925"}
+{"seq": 81, "day": 2, "text": "Rodriax Krozal lives in Lianostis.", "subject": "Rodriax Krozal", "relation": "home_city", "object": "Lianostis"}
+{"seq": 82, "day": 2, "text": "Rounin Viafoux's occupation is stonemason.", "subject": "Rounin Viafoux", "relation": "role", "object": "stonemason"}
+{"seq": 83, "day": 2, "text": "Biamir Zianouk was born in 1955.", "subject": "Biamir Zianouk", "relation": "birth_year", "object": "1955"}
+{"seq": 84, "day": 2, "text": "Poubrustiax is the home city of Biamir Zianouk.", "subject": "Biamir Zianouk", "relation": "home_city", "object": "Poubrustiax"}
+{"seq": 85, "day": 2, "text": "Daekur Pronen was born in 1983.", "subject": "Daekur Pronen", "relation": "birth_year", "object": "1983"}
+{"seq": 86, "day": 2, "text": "Biamir Zianouk is on the staff of Loudrek Industries.", "subject": "Biamir Zianouk", "relation": "employer", "object": "Loudrek Industries"}
+{"seq": 87, "day": 2, "text": "Liadouth Trolil's occupation is stonemason.", "subject": "Liadouth Trolil", "relation": "role", "object": "stonemason"}
+{"seq": 88, "day": 2, "text": "Draeprael Systems employs Soto Maemak.", "subject": "Draeprael Systems", "relation": "employer", "object": "Soto Maemak"}
+{"seq": 89, "day": 2, "text": "By trade, Kriader Fadouk is a seed broker.", "subject": "Kriader Fadouk", "relation": "role", "object": "seed broker"}
+{"seq": 90, "day": 2, "text": "Rodriax Krozal was born in 1962.", "subject": "Rodriax Krozal", "relation": "birth_year", "object": "1962"}
+{"seq": 91, "day": 2, "text": "1981 is the year Rounin Viafoux was born.", "subject": "Rounin Viafoux", "relation": "birth_year", "object": "1981"}
+{"seq": 92, "day": 2, "text": "Poubrustiax is the home city of Viazhi Soutruth.", "subject": "Poubrustiax", "relation": "home_city", "object": "Viazhi Soutruth"}
+{"seq": 93, "day": 2, "text": "Tadou Systems is best known for Pubir-36.", "subject": "Tadou Systems", "relation": "product", "object": "Pubir-36"}
+{"seq": 94, "day": 2, "text": "Daekur Pronen works as a glassblower.", "subject": "Daekur Pronen", "relation": "role", "object": "glassblower"}
+{"seq": 95, "day": 2, "text": "The flagship product of Thiapras Works is Sturial-56.", "subject": "Thiapras Works", "relation": "product", "object": "Sturial-56"}
+{"seq": 96, "day": 2, "text": "Saemem Corp makes a product called Shobrou-14.", "subject": null, "relation": null, "object": null}
+{"seq": 97, "day": 2, "text": "Vaglin Sosha works at Siastu Dynamics.", "subject": "Vaglin Sosha", "relation": "employer", "object": "Siastu Dynamics"}
+{"seq": 98, "day": 2, "text": "By trade, Biamir Zianouk is a kiln operator.", "subject": "Biamir Zianouk", "relation": "role", "object": "kiln operator"}
+{"seq": 99, "day": 2, "text": "Loudrek Industries is headquartered in Listelouth.", "subject": "Loudrek Industries", "relation": "employer", "object": "Listelouth"}
+{"seq": 100, "day": 3, "text": "Draeprael Systems employs Biamir Zianouk.", "subject": null, "relation": null, "object": null}
+{"seq": 101, "day": 3, "text": "Raezax Prapraem came into the world in 1980.", "subject": "Raezax Prapraem", "relation": "birth_year", "object": "1980"}
+{"seq": 102, "day": 3, "text": "Thefous Toushix was born in 1965.", "subject": "Thefous Toushix", "relation": "birth_year", "object": "1965"}
+{"seq": 103, "day": 3, "text": "The head of Taegen Systems is Soto Maemak.", "subject": "Taegen Systems", "relation": "role", "object": "head of..."}
+{"seq": 104, "day": 3, "text": "Raezax Prapraem resides in Listelouth.", "subject": null, "relation": null, "object": null}
+{"seq": 105, "day": 3, "text": "Didrun Tithiax works at Siastu Dynamics.", "subject": "Didrun Tithiax", "relation": "employer", "object": "Siastu Dynamics"}
+{"seq": 106, "day": 3, "text": "Boles Tiprian resides in Brakrifuth.", "subject": "Boles Tiprian", "relation": "home_city", "object": "Brakrifuth"}
+{"seq": 107, "day": 3, "text": "Doduth Pribria works at Saemem Corp.", "subject": "Doduth Pribria", "relation": "employer", "object": "Saemem Corp"}
+{"seq": 108, "day": 3, "text": "Didrun Tithiax's occupation is cheesemaker.", "subject": "Didrun Tithiax", "relation": "role", "object": "cheesemaker"}
+{"seq": 109, "day": 3, "text": "The founding year of Trugour Labs is 1984.", "subject": "Trugour Labs", "relation": "founded", "object": "1984"}
+{"seq": 110, "day": 3, "text": "Loudrek Industries is led by its chief executive, Kashun Thonith.", "subject": "Loudrek Industries", "relation": "ceo", "object": "Kashun Thonith"}
+{"seq": 111, "day": 3, "text": "Thefous Toushix resides in Listelouth.", "subject": null, "relation": null, "object": null}
+{"seq": 112, "day": 3, "text": "Kiamith Resos's occupation is seed broker.", "subject": "Kiamith Resos", "relation": "role", "object": "seed broker"}
+{"seq": 113, "day": 3, "text": "1979 is the year Kiamith Resos was born.", "subject": "Kiamith Resos", "relation": "birth_year", "object": "1979"}
+{"seq": 114, "day": 3, "text": "1961 is the year Didrun Tithiax was born.", "subject": "Didrun Tithiax", "relation": "birth_year", "object": "1961"}
+{"seq": 115, "day": 3, "text": "Taegen Systems has its main office in Brakrifuth.", "subject": "Taegen Systems", "relation": "employer", "object": "Brakrifuth"}
+{"seq": 116, "day": 3, "text": "Trugour Labs has its main office in Bunavor.", "subject": "Trugour Labs", "relation": "employer", "object": "Bunavor"}
+{"seq": 117, "day": 3, "text": "Trugour Labs makes a product called Brivax-11.", "subject": "Trugour Labs", "relation": "product", "object": "Brivax-11"}
+{"seq": 118, "day": 3, "text": "Kiamith Resos lives in Giadrianur.", "subject": "Kiamith Resos", "relation": "home_city", "object": "Giadrianur"}
+{"seq": 119, "day": 3, "text": "Gustuth Diakrux resides in Listelouth.", "subject": null, "relation": null, "object": null}
+{"seq": 120, "day": 3, "text": "Thefous Toushix works as a beekeeper.", "subject": "Thefous Toushix", "relation": "role", "object": "beekeeper"}
+{"seq": 121, "day": 3, "text": "Drezhaem Systems employs Kiamith Resos.", "subject": "Drezhaem Systems", "relation": "employer", "object": "Kiamith Resos"}
+{"seq": 122, "day": 3, "text": "By trade, Raezax Prapraem is a tea taster.", "subject": "Raezax Prapraem", "relation": "role", "object": "tea taster"}
+{"seq": 123, "day": 3, "text": "Tadou Systems employs Raezax Prapraem.", "subject": null, "relation": null, "object": null}
+{"seq": 124, "day": 3, "text": "Thefous Toushix works at Loudrek Industries.", "subject": null, "relation": null, "object": null}
+{"seq": 125, "day": 3, "text": "By trade, Boles Tiprian is a rope walker.", "subject": "Boles Tiprian", "relation": "role", "object": "rope walker"}
+{"seq": 126, "day": 3, "text": "Pileso is the home city of Liadouth Trolil.", "subject": "Pileso", "relation": "home_city", "object": "Liadouth Trolil"}
+{"seq": 127, "day": 3, "text": "Trugour Labs is led by its chief executive, Viazhi Soutruth.", "subject": "Trugour Labs", "relation": "ceo", "object": "Viazhi Soutruth"}
+{"seq": 128, "day": 3, "text": "Didrun Tithiax resides in Bunavor.", "subject": null, "relation": null, "object": null}
+{"seq": 129, "day": 3, "text": "Taegen Systems employs Boles Tiprian.", "subject": "Taegen Systems", "relation": "employer", "object": "Boles Tiprian"}
+{"seq": 130, "day": 3, "text": "The flagship product of Taegen Systems is Stokis-49.", "subject": "Taegen Systems", "relation": "product", "object": "Stokis-49"}
+{"seq": 131, "day": 3, "text": "Taegen Systems was founded in 1940.", "subject": "Taegen Systems", "relation": "founded", "object": "1940"}
+{"seq": 132, "day": 3, "text": "Poubrustiax is the home city of Fobre Drovex.", "subject": "Fobre Drovex", "relation": "home_city", "object": "Poubrustiax"}
+{"seq": 133, "day": 4, "text": "1962 is the year Nalar Douzhox was born.", "subject": "Nalar Douzhox", "relation": "birth_year", "object": "1962"}
+{"seq": 134, "day": 4, "text": "Zushoful is the home city of Vuvek Laepria.", "subject": "Vuvek Laepria", "relation": "home_city", "object": "Zushoful"}
+{"seq": 135, "day": 4, "text": "The flagship product of Mouzour Industries is Pousoul-27.", "subject": "Mouzour Industries", "relation": "product", "object": "Pousoul-27"}
+{"seq": 136, "day": 4, "text": "Zoutriam Kriaglaes was born in 1960.", "subject": "Zoutriam Kriaglaes", "relation": "birth_year", "object": "1960"}
+{"seq": 137, "day": 4, "text": "1951 is the year Daekur Pronen was born.", "subject": "Daekur Pronen", "relation": "birth_year", "object": "1951"}
+{"seq": 138, "day": 4, "text": "Mouzour Industries has its main office in Listelouth.", "subject": "Mouzour Industries", "relation": "employer", "object": "Listelouth"}
+{"seq": 139, "day": 4, "text": "By trade, Meveth Miamu is a salt trader.", "subject": "Meveth Miamu", "relation": "role", "object": "salt trader"}
+{"seq": 140, "day": 4, "text": "Mouzour Industries was founded in 2001.", "subject": "Mouzour Industries", "relation": "founded", "object": "2001"}
+{"seq": 141, "day": 4, "text": "The founding year of Drouraex Labs is 1918.", "subject": "Drouraex Labs", "relation": "founded", "object": "1918"}
+{"seq": 142, "day": 4, "text": "Drezhaem Systems employs Zoutriam Kriaglaes.", "subject": null, "relation": null, "object": null}
+{"seq": 143, "day": 4, "text": "Nalar Douzhox resides in Brakrifuth.", "subject": null, "relation": null, "object": null}
+{"seq": 144, "day": 4, "text": "Drouraex Labs is best known for Staefor-58.", "subject": "Drouraex Labs", "relation": "product", "object": "Staefor-58"}
+{"seq": 145, "day": 4, "text": "Mouzour Industries employs Vuvek Laepria.", "subject": null, "relation": null, "object": null}
+{"seq": 146, "day": 4, "text": "Rotrax Brozer came into the world in 1964.", "subject": "Rotrax Brozer", "relation": "birth_year", "object": "1964"}
+{"seq": 147, "day": 4, "text": "Liadouth Trolil's occupation is weaver.", "subject": "Liadouth Trolil", "relation": "role", "object": "weaver"}
+{"seq": 148, "day": 4, "text": "1973 is the year Meveth Miamu was born.", "subject": "Meveth Miamu", "relation": "birth_year", "object": "1973"}
+{"seq": 149, "day": 4, "text": "Vuvek Laepria was born in 1992.", "subject": "Vuvek Laepria", "relation": "birth_year", "object": "1992"}
+{"seq": 150, "day": 4, "text": "Drouraex Labs is headquartered in Zushoful.", "subject": "Drouraex Labs", "relation": "employer", "object": "Zushoful"}
+{"seq": 151, "day": 4, "text": "Dostael Gluzhus is on the staff of Trugour Labs.", "subject": "Dostael Gluzhus", "relation": "employer", "object": "Trugour Labs"}
+{"seq": 152, "day": 4, "text": "Dostael Gluzhus resides in Bunavor.", "subject": "Dostael Gluzhus", "relation": "home_city", "object": "Bunavor"}
+{"seq": 153, "day": 4, "text": "Raezax Prapraem lives in Poubrustiax.", "subject": null, "relation": null, "object": null}
+{"seq": 154, "day": 4, "text": "The head of Mouzour Industries is Zheshoul Lousoul.", "subject": "Mouzour Industries", "relation": "role", "object": "head of..."}
+{"seq": 155, "day": 4, "text": "Nalar Douzhox's occupation is bell ringer.", "subject": "Nalar Douzhox", "relation": "role", "object": "bell ringer"}
+{"seq": 156, "day": 4, "text": "Meveth Miamu works at Trugour Labs.", "subject": "Meveth Miamu", "relation": "employer", "object": "Trugour Labs"}
+{"seq": 157, "day": 4, "text": "Saemem Corp employs Rotrax Brozer.", "subject": null, "relation": null, "object": null}
+{"seq": 158, "day": 4, "text": "Nalar Douzhox is on the staff of Trugour Labs.", "subject": "Nalar Douzhox", "relation": "employer", "object": "Trugour Labs"}
+{"seq": 159, "day": 4, "text": "By trade, Raezax Prapraem is a locksmith.", "subject": "Raezax Prapraem", "relation": "role", "object": "locksmith"}
+{"seq": 160, "day": 4, "text": "Meveth Miamu resides in Poubrustiax.", "subject": null, "relation": null, "object": null}
+{"seq": 161, "day": 4, "text": "By trade, Zoutriam Kriaglaes is a harbor pilot.", "subject": "Zoutriam Kriaglaes", "relation": "role", "object": "harbor pilot"}
+{"seq": 162, "day": 4, "text": "The head of Drouraex Labs is Viazhi Soutruth.", "subject": null, "relation": null, "object": null}
+{"seq": 163, "day": 4, "text": "Rotrax Brozer lives in Poubrustiax.", "subject": null, "relation": null, "object": null}
+{"seq": 164, "day": 4, "text": "Taegen Systems was founded in 1938.", "subject": "Taegen Systems", "relation": "founded", "object": "1938"}
+{"seq": 165, "day": 4, "text": "Soto Maemak's occupation is salt trader.", "subject": "Soto Maemak", "relation": "role", "object": "salt trader"}
+{"seq": 166, "day": 4, "text": "By trade, Vuvek Laepria is a ink maker.", "subject": "Vuvek Laepria", "relation": "role", "object": "ink maker"}
+{"seq": 167, "day": 4, "text": "Kashun Thonith works as a net mender.", "subject": "Kashun Thonith", "relation": "role", "object": "net mender"}
+{"seq": 168, "day": 4, "text": "By trade, Rotrax Brozer is a violin maker.", "subject": "Rotrax Brozer", "relation": "role", "object": "violin maker"}
+{"seq": 169, "day": 4, "text": "Zoutriam Kriaglaes resides in Poubrustiax.", "subject": null, "relation": null, "object": null}
+{"seq": 170, "day": 5, "text": "Brinam Zabo is on the staff of Drezhaem Systems.", "subject": "Brinam Zabo", "relation": "employer", "object": "Drezhaem Systems"}
+{"seq": 171, "day": 5, "text": "Zhoutrum Saedaen was born in 1969.", "subject": "Zhoutrum Saedaen", "relation": "birth_year", "object": "1969"}
+{"seq": 172, "day": 5, "text": "1970 is the year Mekrix Thomux was born.", "subject": "Mekrix Thomux", "relation": "birth_year", "object": "1970"}
+{"seq": 173, "day": 5, "text": "Shomial Kraezhis works at Drezhaem Systems.", "subject": null, "relation": null, "object": null}
+{"seq": 174, "day": 5, "text": "Loudrek Industries employs Braezhour Gliaprith.", "subject": null, "relation": null, "object": null}
+{"seq": 175, "day": 5, "text": "Shikouth Systems makes a product called Staesias-3.", "subject": "Shikouth Systems", "relation": "product", "object": "Staesias-3"}
+{"seq": 176, "day": 5, "text": "Shoupax Kriabrex resides in Fevutis.", "subject": null, "relation": null, "object": null}
+{"seq": 177, "day": 5, "text": "The headquarters of Shikouth Systems are in Staenafour.", "subject": "Shikouth Systems", "relation": "hq", "object": "Staenafour"}
+{"seq": 178, "day": 5, "text": "1984 is the year Shomial Kraezhis was born.", "subject": "Shomial Kraezhis", "relation": "birth_year", "object": "1984"}
+{"seq": 179, "day": 5, "text": "Brakrifuth is the home city of Liadouth Trolil.", "subject": "Brakrifuth", "relation": "home_city", "object": "Liadouth Trolil"}
+{"seq": 180, "day": 5, "text": "1954 is the year Brinam Zabo was born.", "subject": "Brinam Zabo", "relation": "birth_year", "object": "1954"}
+{"seq": 181, "day": 5, "text": "Mekrix Thomux works at Drezhaem Systems.", "subject": null, "relation": null, "object": null}
+{"seq": 182, "day": 5, "text": "Shikouth Systems is led by its chief executive, Shoupax Kriabrex.", "subject": "Shikouth Systems", "relation": "ceo", "object": "Shoupax Kriabrex"}
+{"seq": 183, "day": 5, "text": "Shomial Kraezhis's occupation is kiln operator.", "subject": "Shomial Kraezhis", "relation": "role", "object": "kiln operator"}
+{"seq": 184, "day": 5, "text": "Trizian Systems is best known for Zizhiam-71.", "subject": "Trizian Systems", "relation": "role", "object": "Zizhiam-71"}
+{"seq": 185, "day": 5, "text": "Mekrix Thomux's occupation is harbor pilot.", "subject": "Mekrix Thomux", "relation": "role", "object": "harbor pilot"}
+{"seq": 186, "day": 5, "text": "Kriader Fadouk works at Saemem Corp.", "subject": "Kriader Fadouk", "relation": "employer", "object": "Saemem Corp"}
+{"seq": 187, "day": 5, "text": "Mekrix Thomux resides in Brakrifuth.", "subject": null, "relation": null, "object": null}
+{"seq": 188, "day": 5, "text": "By trade, Shoupax Kriabrex is a glassblower.", "subject": "Shoupax Kriabrex", "relation": "role", "object": "glassblower"}
+{"seq": 189, "day": 5, "text": "Brinam Zabo's occupation is stonemason.", "subject": "Brinam Zabo", "relation": "role", "object": "stonemason"}
+{"seq": 190, "day": 5, "text": "Shomial Kraezhis resides in Listelouth.", "subject": null, "relation": null, "object": null}
+{"seq": 191, "day": 5, "text": "Brinam Zabo lives in Brakrifuth.", "subject": null, "relation": null, "object": null}
+{"seq": 192, "day": 5, "text": "Fevutis is the home city of Braezhour Gliaprith.", "subject": "Fevutis", "relation": "home_city", "object": "Braezhour Gliaprith"}
+{"seq": 193, "day": 5, "text": "By trade, Kriader Fadouk is a ink maker.", "subject": "Kriader Fadouk", "relation": "role", "object": "ink maker"}
+{"seq": 194, "day": 5, "text": "Shoupax Kriabrex works at Thiapras Works.", "subject": "Shoupax Kriabrex", "relation": "employer", "object": "Thiapras Works"}
+{"seq": 195, "day": 5, "text": "Mouzour Industries employs Doduth Pribria.", "subject": null, "relation": null, "object": null}
+{"seq": 196, "day": 5, "text": "1996 is the year Braezhour Gliaprith was born.", "subject": "Braezhour Gliaprith", "relation": "birth_year", "object": "1996"}
+{"seq": 197, "day": 5, "text": "Braezhour Gliaprith works as a stonemason.", "subject": "Braezhour Gliaprith", "relation": "role", "object": "stonemason"}
+{"seq": 198, "day": 5, "text": "Shikouth Systems was founded in 1903.", "subject": "Shikouth Systems", "relation": "founded", "object": "1903"}
+{"seq": 199, "day": 5, "text": "Trizian Systems began operating in 1971.", "subject": "Trizian Systems", "relation": "founded", "object": "1971"}
+{"seq": 200, "day": 5, "text": "The founding year of Mouzour Industries is 1986.", "subject": "Mouzour Industries", "relation": "founded", "object": "1986"}
+{"seq": 201, "day": 5, "text": "The headquarters of Trizian Systems are in Brakrifuth.", "subject": "Trizian Systems", "relation": "hq", "object": "Brakrifuth"}
+{"seq": 202, "day": 5, "text": "The head of Trizian Systems is Viazhi Soutruth.", "subject": "Trizian Systems", "relation": "role", "object": "head of..."}
+{"seq": 203, "day": 6, "text": "Rodriax Krozal works as a tea taster.", "subject": "Rodriax Krozal", "relation": "role", "object": "tea taster"}
+{"seq": 204, "day": 6, "text": "The founding year of Trugour Labs is 1926.", "subject": "Trugour Labs", "relation": "founded", "object": "1926"}
+{"seq": 205, "day": 6, "text": "Faebiazhul is the home city of Moufux Zhivix.", "subject": "Faebiazhul", "relation": "home_city", "object": "Moufux Zhivix"}
+{"seq": 206, "day": 6, "text": "Touprus Works makes a product called Zhounia-73.", "subject": "Touprus Works", "relation": "product", "object": "Zhounia-73"}
+{"seq": 207, "day": 6, "text": "Moufux Zhivix was born in 1960.", "subject": "Moufux Zhivix", "relation": "birth_year", "object": "1960"}
+{"seq": 208, "day": 6, "text": "Bouthus Systems is led by its chief executive, Brinam Zabo.", "subject": "Bouthus Systems", "relation": "ceo", "object": "Brinam Zabo"}
+{"seq": 209, "day": 6, "text": "Zhozaem Botros resides in Staenafour.", "subject": null, "relation": null, "object": null}
+{"seq": 210, "day": 6, "text": "Zhitrek Holdings began operating in 1970.", "subject": null, "relation": null, "object": null}
+{"seq": 211, "day": 6, "text": "1977 is the year Krounaen Lasas was born.", "subject": "Krounaen Lasas", "relation": "birth_year", "object": "1977"}
+{"seq": 212, "day": 6, "text": "Taegen Systems employs Kriader Fadouk.", "subject": null, "relation": null, "object": null}
+{"seq": 213, "day": 6, "text": "The flagship product of Taegen Systems is Shatrar-46.", "subject": "Taegen Systems", "relation": "product", "object": "Shatrar-46"}
+{"seq": 214, "day": 6, "text": "The founding year of Bouthus Systems is 1981.", "subject": "Bouthus Systems", "relation": "founded", "object": "1981"}
+{"seq": 215, "day": 6, "text": "Roshiak Theglim's occupation is falconer.", "subject": null, "relation": null, "object": null}
+{"seq": 216, "day": 6, "text": "Zoutham Nitruth works as a net mender.", "subject": "Zoutham Nitruth", "relation": "role", "object": "net mender"}
+{"seq": 217, "day": 6, "text": "Zhozaem Botros was born in 1986.", "subject": "Zhozaem Botros", "relation": "birth_year", "object": "1986"}
+{"seq": 218, "day": 6, "text": "Zhozaem Botros's occupation is beekeeper.", "subject": "Zhozaem Botros", "relation": "role", "object": "beekeeper"}
+{"seq": 219, "day": 6, "text": "Fadaeth Beglek lives in Lianostis.", "subject": "Fadaeth Beglek", "relation": "home_city", "object": "Lianostis"}
+{"seq": 220, "day": 6, "text": "Loudrek Industries makes a product called Draekaer-21.", "subject": "Loudrek Industries", "relation": "product", "object": "Draekaer-21"}
+{"seq": 221, "day": 6, "text": "Roshiak Theglim works at Siastu Dynamics.", "subject": "Roshiak Theglim", "relation": "employer", "object": "Siastu Dynamics"}
+{"seq": 222, "day": 6, "text": "Zhozaem Botros works at Saemem Corp.", "subject": "Zhozaem Botros", "relation": "employer", "object": "Saemem Corp"}
+{"seq": 223, "day": 6, "text": "Sutrifak is the home city of Krounaen Lasas.", "subject": "Sutrifak", "relation": "home_city", "object": "Krounaen Lasas"}
+{"seq": 224, "day": 6, "text": "The head of Taegen Systems is Vuvek Laepria.", "subject": null, "relation": null, "object": null}
+{"seq": 225, "day": 6, "text": "Bouthus Systems is headquartered in Staenafour.", "subject": "Bouthus Systems", "relation": "hq", "object": "Staenafour"}
+{"seq": 226, "day": 6, "text": "1983 is the year Zoutham Nitruth was born.", "subject": "Zoutham Nitruth", "relation": "birth_year", "object": "1983"}
+{"seq": 227, "day": 6, "text": "Zoutham Nitruth resides in Sutrifak.", "subject": null, "relation": null, "object": null}
+{"seq": 228, "day": 6, "text": "Zoutham Nitruth works at Drezhaem Systems.", "subject": "Zoutham Nitruth", "relation": "employer", "object": "Drezhaem Systems"}
+{"seq": 229, "day": 6, "text": "Krounaen Lasas's occupation is falconer.", "subject": "Krounaen Lasas", "relation": "role", "object": "falconer"}
+{"seq": 230, "day": 6, "text": "1951 is the year Fadaeth Beglek was born.", "subject": "Fadaeth Beglek", "relation": "birth_year", "object": "1951"}
+{"seq": 231, "day": 6, "text": "Zhitrek Holdings makes a product called Maeglour-2.", "subject": null, "relation": null, "object": null}
+{"seq": 232, "day": 6, "text": "Zhitrek Holdings has its main office in Faebiazhul.", "subject": null, "relation": null, "object": null}
+{"seq": 233, "day": 6, "text": "Krounaen Lasas is on the staff of Thiapras Works.", "subject": "Krounaen Lasas", "relation": "employer", "object": "Thiapras Works"}
+{"seq": 234, "day": 6, "text": "Touprus Works began operating in 1919.", "subject": "Touprus Works", "relation": "founded", "object": "1919"}
+{"seq": 235, "day": 6, "text": "Bouthus Systems makes a product called Vobaek-22.", "subject": "Bouthus Systems", "relation": "product", "object": "Vobaek-22"}
+{"seq": 236, "day": 6, "text": "Drouraex Labs employs Moufux Zhivix.", "subject": "Drouraex Labs", "relation": "employer", "object": "Moufux Zhivix"}
+{"seq": 237, "day": 6, "text": "Moufux Zhivix's occupation is harbor pilot.", "subject": "Moufux Zhivix", "relation": "role", "object": "harbor pilot"}
+{"seq": 238, "day": 6, "text": "1968 is the year Nalar Douzhox was born.", "subject": "Nalar Douzhox", "relation": "birth_year", "object": "1968"}
+{"seq": 239, "day": 6, "text": "Roshiak Theglim resides in Staenafour.", "subject": null, "relation": null, "object": null}
+{"seq": 240, "day": 6, "text": "The headquarters of Touprus Works are in Faebiazhul.", "subject": "Touprus Works", "relation": "hq", "object": "Faebiazhul"}
+{"seq": 241, "day": 6, "text": "Roshiak Theglim came into the world in 1967.", "subject": null, "relation": null, "object": null}
+{"seq": 242, "day": 6, "text": "Fadaeth Beglek's occupation is stonemason.", "subject": "Fadaeth Beglek", "relation": "role", "object": "stonemason"}
+{"seq": 243, "day": 6, "text": "The head of Touprus Works is Viazhi Soutruth.", "subject": "Touprus Works", "relation": "role", "object": "head of Touprus Works"}
+{"seq": 244, "day": 6, "text": "Bouthus Systems employs Fadaeth Beglek.", "subject": null, "relation": null, "object": null}
+{"seq": 245, "day": 6, "text": "Kashun Thonith lives in Listelouth.", "subject": null, "relation": null, "object": null}
+{"seq": 246, "day": 6, "text": "Viazhi Soutruth is the CEO of Zhitrek Holdings.", "subject": null, "relation": null, "object": null}
+{"seq": 247, "day": 7, "text": "Bama Bretrir works as a cheesemaker.", "subject": "Bama Bretrir", "relation": "role", "object": "cheesemaker"}
+{"seq": 248, "day": 7, "text": "Zubrax Works is headquartered in Giadrianur.", "subject": "Zubrax Works", "relation": "employer", "object": "Giadrianur"}
+{"seq": 249, "day": 7, "text": "Gigir Holdings makes a product called Zumil-47.", "subject": "Gigir Holdings", "relation": "product", "object": "Zumil-47"}
+{"seq": 250, "day": 7, "text": "Zubrax Works is best known for Vaebiax-7.", "subject": "Zubrax Works", "relation": "product", "object": "Vaebiax-7"}
+{"seq": 251, "day": 7, "text": "Fadaeth Beglek works as a weaver.", "subject": "Fadaeth Beglek", "relation": "role", "object": "weaver"}
+{"seq": 252, "day": 7, "text": "Neproul Soukoul was born in 1954.", "subject": "Neproul Soukoul", "relation": "birth_year", "object": "1954"}
+{"seq": 253, "day": 7, "text": "Gigir Holdings is led by its chief executive, Rodriax Krozal.", "subject": "Gigir Holdings", "relation": "ceo", "object": "Rodriax Krozal"}
+{"seq": 254, "day": 7, "text": "By trade, Traethor Notoun is a kiln operator.", "subject": "Traethor Notoun", "relation": "role", "object": "kiln operator"}
+{"seq": 255, "day": 7, "text": "Drezhaem Systems employs Kipriath Tripar.", "subject": null, "relation": null, "object": null}
+{"seq": 256, "day": 7, "text": "Bama Bretrir works at Trizian Systems.", "subject": null, "relation": null, "object": null}
+{"seq": 257, "day": 7, "text": "Kipriath Tripar resides in Sutrifak.", "subject": null, "relation": null, "object": null}
+{"seq": 258, "day": 7, "text": "By trade, Zoutham Nitruth is a cartographer.", "subject": "Zoutham Nitruth", "relation": "role", "object": "cartographer"}
+{"seq": 259, "day": 7, "text": "Traethor Notoun resides in Staenafour.", "subject": null, "relation": null, "object": null}
+{"seq": 260, "day": 7, "text": "Krustaek Biaku works as a cartographer.", "subject": "Krustaek Biaku", "relation": "role", "object": "cartographer"}
+{"seq": 261, "day": 7, "text": "Bouthus Systems employs Neproul Soukoul.", "subject": null, "relation": null, "object": null}
+{"seq": 262, "day": 7, "text": "Krustaek Biaku came into the world in 1984.", "subject": "Krustaek Biaku", "relation": "birth_year", "object": "1984"}
+{"seq": 263, "day": 7, "text": "Meveth Miamu came into the world in 1975.", "subject": "Meveth Miamu", "relation": "birth_year", "object": "1975"}
+{"seq": 264, "day": 7, "text": "Zubrax Works was founded in 2020.", "subject": "Zubrax Works", "relation": "founded", "object": "2020"}
+{"seq": 265, "day": 7, "text": "Didrun Tithiax works at Drezhaem Systems.", "subject": "Didrun Tithiax", "relation": "employer", "object": "Drezhaem Systems"}
+{"seq": 266, "day": 7, "text": "Kraeshiar Thobrir was born in 1951.", "subject": "Kraeshiar Thobrir", "relation": "birth_year", "object": "1951"}
+{"seq": 267, "day": 7, "text": "Krustaek Biaku works at Mouzour Industries.", "subject": "Krustaek Biaku", "relation": "employer", "object": "Mouzour Industries"}
+{"seq": 268, "day": 7, "text": "Rodriax Krozal is the CEO of Zubrax Works.", "subject": "Rodriax Krozal", "relation": "ceo", "object": "Zubrax Works"}
+{"seq": 269, "day": 7, "text": "Kipriath Tripar works as a violin maker.", "subject": "Kipriath Tripar", "relation": "role", "object": "violin maker"}
+{"seq": 270, "day": 7, "text": "Brithou Prouprem is on the staff of Touprus Works.", "subject": "Brithou Prouprem", "relation": "employer", "object": "Touprus Works"}
+{"seq": 271, "day": 7, "text": "Bama Bretrir was born in 1977.", "subject": "Bama Bretrir", "relation": "birth_year", "object": "1977"}
+{"seq": 272, "day": 7, "text": "Saemem Corp employs Brinam Zabo.", "subject": null, "relation": null, "object": null}
+{"seq": 273, "day": 7, "text": "By trade, Neproul Soukoul is a kiln operator.", "subject": "Neproul Soukoul", "relation": "role", "object": "kiln operator"}
+{"seq": 274, "day": 7, "text": "The founding year of Gigir Holdings is 1930.", "subject": "Gigir Holdings", "relation": "founded", "object": "1930"}
+{"seq": 275, "day": 7, "text": "Mouzour Industries is led by its chief executive, Kriader Fadouk.", "subject": "Mouzour Industries", "relation": "ceo", "object": "Kriader Fadouk"}
+{"seq": 276, "day": 7, "text": "1959 is the year Kipriath Tripar was born.", "subject": "Kipriath Tripar", "relation": "birth_year", "object": "1959"}
+{"seq": 277, "day": 7, "text": "Traethor Notoun came into the world in 1992.", "subject": "Traethor Notoun", "relation": "role", "object": "notoun"}
+{"seq": 278, "day": 7, "text": "Bama Bretrir lives in Poubrustiax.", "subject": null, "relation": null, "object": null}
+{"seq": 279, "day": 7, "text": "The headquarters of Gigir Holdings are in Giadrianur.", "subject": "Gigir Holdings", "relation": "hq", "object": "Giadrianur"}
+{"seq": 280, "day": 7, "text": "Sutrifak is the home city of Neproul Soukoul.", "subject": "Sutrifak", "relation": "home_city", "object": "Neproul Soukoul"}
+{"seq": 281, "day": 7, "text": "Sutrifak is the home city of Krustaek Biaku.", "subject": "Sutrifak", "relation": "home_city", "object": "Krustaek Biaku"}
+{"seq": 282, "day": 7, "text": "Traethor Notoun is on the staff of Loudrek Industries.", "subject": "Traethor Notoun", "relation": "employer", "object": "Loudrek Industries"}
+{"seq": 283, "day": 8, "text": "1984 is the year Briaves Stiatoum was born.", "subject": "Briaves Stiatoum", "relation": "birth_year", "object": "1984"}
+{"seq": 284, "day": 8, "text": "Krobiath Staedes works as a clock repairer.", "subject": "Krobiath Staedes", "relation": "role", "object": "clock repairer"}
+{"seq": 285, "day": 8, "text": "Nilim Desoux works at Gigir Holdings.", "subject": "Nilim Desoux", "relation": "employer", "object": "Gigir Holdings"}
+{"seq": 286, "day": 8, "text": "Thefous Toushix came into the world in 1969.", "subject": "Thefous Toushix", "relation": "birth_year", "object": "1969"}
+{"seq": 287, "day": 8, "text": "1969 is the year Broutian Saeme was born.", "subject": "Broutian Saeme", "relation": "birth_year", "object": "1969"}
+{"seq": 288, "day": 8, "text": "Niamem Works employs Kelith Drizhar.", "subject": "Niamem Works", "relation": "employer", "object": "Kelith Drizhar"}
+{"seq": 289, "day": 8, "text": "Kriader Fadouk came into the world in 1997.", "subject": "Kriader Fadouk", "relation": "birth_year", "object": "1997"}
+{"seq": 290, "day": 8, "text": "The headquarters of Truzhial Labs are in Toukrazen.", "subject": "Truzhial Labs", "relation": "hq", "object": "Toukrazen"}
+{"seq": 291, "day": 8, "text": "Kelith Drizhar came into the world in 1950.", "subject": "Kelith Drizhar", "relation": "birth_year", "object": "1950"}
+{"seq": 292, "day": 8, "text": "Roshiak Theglim was born in 1985.", "subject": null, "relation": null, "object": null}
+{"seq": 293, "day": 8, "text": "By trade, Kelith Drizhar is a salt trader.", "subject": "Kelith Drizhar", "relation": "role", "object": "salt trader"}
+{"seq": 294, "day": 8, "text": "Trugour Labs employs Briaves Stiatoum.", "subject": "Trugour Labs", "relation": "employer", "object": "Briaves Stiatoum"}
+{"seq": 295, "day": 8, "text": "By trade, Nilim Desoux is a lighthouse keeper.", "subject": "Nilim Desoux", "relation": "role", "object": "lighthouse keeper"}
+{"seq": 296, "day": 8, "text": "Trizian Systems employs Traethor Notoun.", "subject": "Trizian Systems", "relation": "employer", "object": "Traethor Notoun"}
+{"seq": 297, "day": 8, "text": "Liadouth Trolil was born in 1972.", "subject": "Liadouth Trolil", "relation": "birth_year", "object": "1972"}
+{"seq": 298, "day": 8, "text": "Niamem Works began operating in 1970.", "subject": "Niamem Works", "relation": "employer", "object": "Niamem Works"}
+{"seq": 299, "day": 8, "text": "Tripim Trapex is on the staff of Mouzour Industries.", "subject": "Tripim Trapex", "relation": "employer", "object": "Mouzour Industries"}
+{"seq": 300, "day": 8, "text": "Krobiath Staedes lives in Staenafour.", "subject": "Krobiath Staedes", "relation": "home_city", "object": "Staenafour"}
+{"seq": 301, "day": 8, "text": "Broutian Saeme works as a net mender.", "subject": "Broutian Saeme", "relation": "role", "object": "net mender"}
+{"seq": 302, "day": 8, "text": "The headquarters of Niamem Works are in Doukristin.", "subject": "Niamem Works", "relation": "hq", "object": "Doukristin"}
+{"seq": 303, "day": 8, "text": "Tripim Trapex's occupation is ink maker.", "subject": "Tripim Trapex", "relation": "role", "object": "ink maker"}
+{"seq": 304, "day": 8, "text": "1979 is the year Tripim Trapex was born.", "subject": "Tripim Trapex", "relation": "birth_year", "object": "1979"}
+{"seq": 305, "day": 8, "text": "Truzhial Labs began operating in 1984.", "subject": "Truzhial Labs", "relation": "founded", "object": "1984"}
+{"seq": 306, "day": 8, "text": "Broutian Saeme works at Taegen Systems.", "subject": null, "relation": null, "object": null}
+{"seq": 307, "day": 8, "text": "Dostael Gluzhus resides in Giadrianur.", "subject": "Dostael Gluzhus", "relation": "home_city", "object": "Giadrianur"}
+{"seq": 308, "day": 8, "text": "Truzhial Labs is led by its chief executive, Vuvek Laepria.", "subject": "Truzhial Labs", "relation": "ceo", "object": "Vuvek Laepria"}
+{"seq": 309, "day": 8, "text": "Kelith Drizhar lives in Doukristin.", "subject": "Kelith Drizhar", "relation": "home_city", "object": "Doukristin"}
+{"seq": 310, "day": 8, "text": "Sutrifak is the home city of Zoutriam Kriaglaes.", "subject": "Sutrifak", "relation": "home_city", "object": "Zoutriam Kriaglaes"}
+{"seq": 311, "day": 8, "text": "By trade, Briaves Stiatoum is a clock repairer.", "subject": "Briaves Stiatoum", "relation": "role", "object": "clock repairer"}
+{"seq": 312, "day": 8, "text": "Niamem Works employs Krobiath Staedes.", "subject": "Niamem Works", "relation": "employer", "object": "Krobiath Staedes"}
+{"seq": 313, "day": 8, "text": "Nilim Desoux is the CEO of Niamem Works.", "subject": "Nilim Desoux", "relation": "ceo", "object": "Niamem Works"}
+{"seq": 314, "day": 8, "text": "Nilim Desoux lives in Fevutis.", "subject": null, "relation": null, "object": null}
+{"seq": 315, "day": 8, "text": "Broutian Saeme resides in Giadrianur.", "subject": "Broutian Saeme", "relation": "home_city", "object": "Giadrianur"}
+{"seq": 316, "day": 8, "text": "The flagship product of Truzhial Labs is Gliathous-4.", "subject": "Truzhial Labs", "relation": "product", "object": "Gliathous-4"}
+{"seq": 317, "day": 8, "text": "Briaves Stiatoum lives in Listelouth.", "subject": null, "relation": null, "object": null}
+{"seq": 318, "day": 8, "text": "Tripim Trapex lives in Giadrianur.", "subject": "Tripim Trapex", "relation": "home_city", "object": "Giadrianur"}
+{"seq": 319, "day": 8, "text": "Niamem Works makes a product called Dibik-54.", "subject": "Niamem Works", "relation": "employer", "object": "Dibik-54"}
+{"seq": 320, "day": 8, "text": "Nilim Desoux came into the world in 1980.", "subject": "Nilim Desoux", "relation": "birth_year", "object": "1980"}
+{"seq": 321, "day": 9, "text": "Krethes Corp was founded in 1965.", "subject": "Krethes Corp", "relation": "founded", "object": "1965"}
+{"seq": 322, "day": 9, "text": "Trizian Systems employs Stiasim Taefous.", "subject": "Trizian Systems", "relation": "employer", "object": "Stiasim Taefous"}
+{"seq": 323, "day": 9, "text": "By trade, Stiasim Taefous is a kiln operator.", "subject": "Stiasim Taefous", "relation": "role", "object": "kiln operator"}
+{"seq": 324, "day": 9, "text": "Zhiazik Corp has its main office in Bethoves.", "subject": "Zhiazik Corp", "relation": "employer", "object": "Bethoves"}
+{"seq": 325, "day": 9, "text": "Moroth Soubia came into the world in 1964.", "subject": "Moroth Soubia", "relation": "birth_year", "object": "1964"}
+{"seq": 326, "day": 9, "text": "Sutrifak is the home city of Moroth Soubia.", "subject": "Sutrifak", "relation": "home_city", "object": "Moroth Soubia"}
+{"seq": 327, "day": 9, "text": "Stiasim Taefous lives in Fevutis.", "subject": "Stiasim Taefous", "relation": "home_city", "object": "Fevutis"}
+{"seq": 328, "day": 9, "text": "Prokriam Foruth resides in Pougafam.", "subject": "Prokriam Foruth", "relation": "employer", "object": "Pougafam"}
+{"seq": 329, "day": 9, "text": "Krethes Corp has its main office in Staenafour.", "subject": "Krethes Corp", "relation": "employer", "object": "Staenafour"}
+{"seq": 330, "day": 9, "text": "Moroth Soubia is on the staff of Gigir Holdings.", "subject": "Moroth Soubia", "relation": "employer", "object": "Gigir Holdings"}
+{"seq": 331, "day": 9, "text": "Prokriam Foruth is on the staff of Zhiazik Corp.", "subject": "Prokriam Foruth", "relation": "employer", "object": "Zhiazik Corp"}
+{"seq": 332, "day": 9, "text": "1982 is the year Stiasim Taefous was born.", "subject": "Stiasim Taefous", "relation": "birth_year", "object": "1982"}
+{"seq": 333, "day": 9, "text": "Foutrum Destan came into the world in 1997.", "subject": "Foutrum Destan", "relation": "birth_year", "object": "1997"}
+{"seq": 334, "day": 9, "text": "The founding year of Zhiazik Corp is 1918.", "subject": "Zhiazik Corp", "relation": "founded", "object": "1918"}
+{"seq": 335, "day": 9, "text": "The head of Zhiazik Corp is Moufux Zhivix.", "subject": null, "relation": null, "object": null}
+{"seq": 336, "day": 9, "text": "Fadaeth Beglek is on the staff of Touprus Works.", "subject": "Fadaeth Beglek", "relation": "employer", "object": "Touprus Works"}
+{"seq": 337, "day": 9, "text": "Doduth Pribria is on the staff of Drezhaem Systems.", "subject": "Doduth Pribria", "relation": "employer", "object": "Drezhaem Systems"}
+{"seq": 338, "day": 9, "text": "Daekur Pronen is the CEO of Krethes Corp.", "subject": "Daekur Pronen", "relation": "ceo", "object": "Krethes Corp"}
+{"seq": 339, "day": 9, "text": "Krethes Corp is best known for Stetem-17.", "subject": "Krethes Corp", "relation": "role", "object": "Stetem-17"}
+{"seq": 340, "day": 9, "text": "Zhiazik Corp makes a product called Vipoth-27.", "subject": null, "relation": null, "object": null}
+{"seq": 341, "day": 9, "text": "Krobiath Staedes works as a salt trader.", "subject": "Krobiath Staedes", "relation": "role", "object": "salt trader"}
+{"seq": 342, "day": 9, "text": "Moroth Soubia's occupation is bell ringer.", "subject": "Moroth Soubia", "relation": "role", "object": "bell ringer"}
+{"seq": 343, "day": 10, "text": "Lianostis is the home city of Faedroun Krester.", "subject": "Lianostis", "relation": "home_city", "object": "Faedroun Krester"}
+{"seq": 344, "day": 10, "text": "Zoshath Stagia works at Zhiazik Corp.", "subject": "Zoshath Stagia", "relation": "employer", "object": "Zhiazik Corp"}
+{"seq": 345, "day": 10, "text": "Kaedror Thopom resides in Listelouth.", "subject": null, "relation": null, "object": null}
+{"seq": 346, "day": 10, "text": "Triakrox Paekun works at Draeprael Systems.", "subject": "Triakrox Paekun", "relation": "employer", "object": "Draeprael Systems"}
+{"seq": 347, "day": 10, "text": "Triadiax Moushan resides in Toukrazen.", "subject": null, "relation": null, "object": null}
+{"seq": 348, "day": 10, "text": "Nogliath Futan's occupation is stonemason.", "subject": "Nogliath Futan", "relation": "role", "object": "stonemason"}
+{"seq": 349, "day": 10, "text": "Prouto Holdings began operating in 1946.", "subject": "Prouto Holdings", "relation": "founded", "object": "1946"}
+{"seq": 350, "day": 10, "text": "Kaedror Thopom was born in 1996.", "subject": "Kaedror Thopom", "relation": "birth_year", "object": "1996"}
+{"seq": 351, "day": 10, "text": "Faedroun Krester was born in 2000.", "subject": "Faedroun Krester", "relation": "birth_year", "object": "2000"}
+{"seq": 352, "day": 10, "text": "1998 is the year Bama Bretrir was born.", "subject": "Bama Bretrir", "relation": "birth_year", "object": "1998"}
+{"seq": 353, "day": 10, "text": "Nogliath Futan lives in Vubaethaeth.", "subject": null, "relation": null, "object": null}
+{"seq": 354, "day": 10, "text": "Triadiax Moushan works at Zhitrek Holdings.", "subject": null, "relation": null, "object": null}
+{"seq": 355, "day": 10, "text": "The headquarters of Prouto Holdings are in Stoudikox.", "subject": "Prouto Holdings", "relation": "hq", "object": "Stoudikox"}
+{"seq": 356, "day": 10, "text": "Maedriabrik is the home city of Foutrum Destan.", "subject": "Maedriabrik", "relation": "home_city", "object": "Foutrum Destan"}
+{"seq": 357, "day": 10, "text": "Thaboul Corp is best known for Viabox-80.", "subject": "Thaboul Corp", "relation": "ceo", "object": "Viabox-80"}
+{"seq": 358, "day": 10, "text": "1990 is the year Triakrox Paekun was born.", "subject": "Triakrox Paekun", "relation": "birth_year", "object": "1990"}
+{"seq": 359, "day": 10, "text": "The head of Prouto Holdings is Rotrax Brozer.", "subject": "Head of Prouto Holdings", "relation": "role", "object": "Rotrax Brozer"}
+{"seq": 360, "day": 10, "text": "Briaves Stiatoum works as a ink maker.", "subject": "Briaves Stiatoum", "relation": "role", "object": "ink maker"}
+{"seq": 361, "day": 10, "text": "The headquarters of Fialouk Systems are in Sogaetaem.", "subject": "Fialouk Systems", "relation": "hq", "object": "Sogaetaem"}
+{"seq": 362, "day": 10, "text": "Krethes Corp employs Nogliath Futan.", "subject": "Krethes Corp", "relation": "employer", "object": "Nogliath Futan"}
+{"seq": 363, "day": 10, "text": "1969 is the year Nogliath Futan was born.", "subject": "Nogliath Futan", "relation": "birth_year", "object": "1969"}
+{"seq": 364, "day": 10, "text": "Krustaek Biaku's occupation is stonemason.", "subject": "Krustaek Biaku", "relation": "role", "object": "stonemason"}
+{"seq": 365, "day": 10, "text": "1989 is the year Fadroul Brukroun was born.", "subject": "Fadroul Brukroun", "relation": "birth_year", "object": "1989"}
+{"seq": 366, "day": 10, "text": "Fialouk Systems was founded in 1903.", "subject": "Fialouk Systems", "relation": "founded", "object": "1903"}
+{"seq": 367, "day": 10, "text": "Triadiax Moushan works as a locksmith.", "subject": "Triadiax Moushan", "relation": "role", "object": "locksmith"}
+{"seq": 368, "day": 10, "text": "Thaboul Corp has its main office in Fevutis.", "subject": "Thaboul Corp", "relation": "employer", "object": "Fevutis"}
+{"seq": 369, "day": 10, "text": "By trade, Triakrox Paekun is a stonemason.", "subject": "Triakrox Paekun", "relation": "role", "object": "stonemason"}
+{"seq": 370, "day": 10, "text": "Zoshath Stagia's occupation is lighthouse keeper.", "subject": "Zoshath Stagia", "relation": "role", "object": "lighthouse keeper"}
+{"seq": 371, "day": 10, "text": "Traethor Notoun works at Drouraex Labs.", "subject": "Traethor Notoun", "relation": "employer", "object": "Drouraex Labs"}
+{"seq": 372, "day": 10, "text": "Faedroun Krester works at Bouthus Systems.", "subject": "Faedroun Krester", "relation": "employer", "object": "Bouthus Systems"}
+{"seq": 373, "day": 10, "text": "Kaedror Thopom works at Shikouth Systems.", "subject": null, "relation": null, "object": null}
+{"seq": 374, "day": 10, "text": "Raezax Prapraem works at Krethes Corp.", "subject": "Raezax Prapraem", "relation": "employer", "object": "Krethes Corp"}
+{"seq": 375, "day": 10, "text": "Krustaek Biaku is the CEO of Zubrax Works.", "subject": "Krustaek Biaku", "relation": "ceo", "object": "Zubrax Works"}
+{"seq": 376, "day": 10, "text": "Kriader Fadouk came into the world in 1956.", "subject": "Kriader Fadouk", "relation": "birth_year", "object": "1956"}
+{"seq": 377, "day": 10, "text": "Kaedror Thopom's occupation is lighthouse keeper.", "subject": "Kaedror Thopom", "relation": "role", "object": "lighthouse keeper"}
+{"seq": 378, "day": 10, "text": "Fadroul Brukroun works at Shikouth Systems.", "subject": null, "relation": null, "object": null}
+{"seq": 379, "day": 10, "text": "Prouto Holdings makes a product called Leshal-80.", "subject": "Prouto Holdings", "relation": "product", "object": "Leshal-80"}
+{"seq": 380, "day": 10, "text": "Fialouk Systems makes a product called Traefias-16.", "subject": "Fialouk Systems", "relation": "product", "object": "Traefias-16"}
+{"seq": 381, "day": 10, "text": "The founding year of Thaboul Corp is 1910.", "subject": "Thaboul Corp", "relation": "founded", "object": "1910"}
+{"seq": 382, "day": 10, "text": "Pileso is the home city of Triakrox Paekun.", "subject": "Pileso", "relation": "home_city", "object": "Triakrox Paekun"}
+{"seq": 383, "day": 10, "text": "Fadroul Brukroun works as a weaver.", "subject": "Fadroul Brukroun", "relation": "role", "object": "weaver"}
+{"seq": 384, "day": 10, "text": "Faedroun Krester works as a ink maker.", "subject": "Faedroun Krester", "relation": "role", "object": "ink maker"}
+{"seq": 385, "day": 10, "text": "The head of Thaboul Corp is Krounaen Lasas.", "subject": null, "relation": null, "object": null}
+{"seq": 386, "day": 10, "text": "Mekrix Thomux works at Zhiazik Corp.", "subject": "Mekrix Thomux", "relation": "employer", "object": "Zhiazik Corp"}
+{"seq": 387, "day": 10, "text": "Thaebre Legul is on the staff of Zubrax Works.", "subject": "Thaebre Legul", "relation": "employer", "object": "Zubrax Works"}
+{"seq": 388, "day": 10, "text": "Zoshath Stagia was born in 1971.", "subject": "Zoshath Stagia", "relation": "birth_year", "object": "1971"}
+{"seq": 389, "day": 10, "text": "Zoshath Stagia resides in Sogaetaem.", "subject": null, "relation": null, "object": null}
+{"seq": 390, "day": 10, "text": "Triadiax Moushan was born in 1998.", "subject": "Triadiax Moushan", "relation": "birth_year", "object": "1998"}
+{"seq": 391, "day": 10, "text": "By trade, Broutian Saeme is a cheesemaker.", "subject": "Broutian Saeme", "relation": "role", "object": "cheesemaker"}
+{"seq": 392, "day": 10, "text": "Soubezhex is the home city of Fadroul Brukroun.", "subject": "Soubezhex", "relation": "home_city", "object": "Fadroul Brukroun"}
+{"seq": 393, "day": 11, "text": "Gustuth Diakrux works at Siastu Dynamics.", "subject": "Gustuth Diakrux", "relation": "employer", "object": "Siastu Dynamics"}
+{"seq": 394, "day": 11, "text": "By trade, Mothath Faezhum is a lighthouse keeper.", "subject": "Mothath Faezhum", "relation": "role", "object": "lighthouse keeper"}
+{"seq": 395, "day": 11, "text": "Prokriam Foruth is the CEO of Vubith Holdings.", "subject": "Prokriam Foruth", "relation": "ceo", "object": "Vubith Holdings"}
+{"seq": 396, "day": 11, "text": "Diagek Krouviax resides in Baebrevas.", "subject": null, "relation": null, "object": null}
+{"seq": 397, "day": 11, "text": "Mothath Faezhum lives in Suproudrir.", "subject": null, "relation": null, "object": null}
+{"seq": 398, "day": 11, "text": "Biamir Zianouk is the CEO of Sovouth Industries.", "subject": "Biamir Zianouk", "relation": "ceo", "object": "Sovouth Industries"}
+{"seq": 399, "day": 11, "text": "Mothath Faezhum was born in 1991.", "subject": "Mothath Faezhum", "relation": "birth_year", "object": "1991"}
+{"seq": 400, "day": 11, "text": "Tiamux Liazal came into the world in 1951.", "subject": "Tiamux Liazal", "relation": "birth_year", "object": "1951"}
+{"seq": 401, "day": 11, "text": "Giadrianur is the home city of Rotrax Brozer.", "subject": "Giadrianur", "relation": "home_city", "object": "Rotrax Brozer"}
+{"seq": 402, "day": 11, "text": "Kefouroth is the home city of Tiamux Liazal.", "subject": "Kefouroth", "relation": "home_city", "object": "Tiamux Liazal"}
+{"seq": 403, "day": 11, "text": "The flagship product of Naelur Corp is Trouthul-26.", "subject": "Naelur Corp", "relation": "product", "object": "Trouthul-26"}
+{"seq": 404, "day": 11, "text": "Vubith Holdings is headquartered in Toukrazen.", "subject": "Vubith Holdings", "relation": "hq", "object": "Toukrazen"}
+{"seq": 405, "day": 11, "text": "Vubith Holdings employs Gukoum Shaenex.", "subject": null, "relation": null, "object": null}
+{"seq": 406, "day": 11, "text": "Glekral Gizhaes resides in Lianostis.", "subject": null, "relation": null, "object": null}
+{"seq": 407, "day": 11, "text": "By trade, Diagek Krouviax is a seed broker.", "subject": "Diagek Krouviax", "relation": "role", "object": "seed broker"}
+{"seq": 408, "day": 11, "text": "Diagek Krouviax works at Krethes Corp.", "subject": "Diagek Krouviax", "relation": "employer", "object": "Krethes Corp"}
+{"seq": 409, "day": 11, "text": "Taegen Systems has its main office in Sutrifak.", "subject": "Taegen Systems", "relation": "employer", "object": "Sutrifak"}
+{"seq": 410, "day": 11, "text": "Mothath Faezhum works at Bouthus Systems.", "subject": "Mothath Faezhum", "relation": "employer", "object": "Bouthus Systems"}
+{"seq": 411, "day": 11, "text": "Glekral Gizhaes came into the world in 1988.", "subject": "Glekral Gizhaes", "relation": "birth_year", "object": "1988"}
+{"seq": 412, "day": 11, "text": "Foutro Brouvar's occupation is cheesemaker.", "subject": "Foutro Brouvar", "relation": "role", "object": "cheesemaker"}
+{"seq": 413, "day": 11, "text": "Gukoum Shaenex was born in 1999.", "subject": "Gukoum Shaenex", "relation": "birth_year", "object": "1999"}
+{"seq": 414, "day": 11, "text": "By trade, Tiamux Liazal is a beekeeper.", "subject": "Tiamux Liazal", "relation": "role", "object": "beekeeper"}
+{"seq": 415, "day": 11, "text": "Vubith Holdings was founded in 1956.", "subject": "Vubith Holdings", "relation": "founded", "object": "1956"}
+{"seq": 416, "day": 11, "text": "Zushoful is the home city of Gavuth Shopoth.", "subject": "Zushoful", "relation": "home_city", "object": "Gavuth Shopoth"}
+{"seq": 417, "day": 11, "text": "Sovouth Industries is headquartered in Sogaetaem.", "subject": "Sovouth Industries", "relation": "hq", "object": "Sogaetaem"}
+{"seq": 418, "day": 11, "text": "Naelur Corp has its main office in Stoudikox.", "subject": "Naelur Corp", "relation": "employer", "object": "Stoudikox"}
+{"seq": 419, "day": 11, "text": "Naelur Corp was founded in 1950.", "subject": "Naelur Corp", "relation": "founded", "object": "1950"}
+{"seq": 420, "day": 11, "text": "Broutian Saeme's occupation is ink maker.", "subject": "Broutian Saeme", "relation": "role", "object": "ink maker"}
+{"seq": 421, "day": 11, "text": "By trade, Gukoum Shaenex is a glassblower.", "subject": "Gukoum Shaenex", "relation": "role", "object": "glassblower"}
+{"seq": 422, "day": 11, "text": "Foutro Brouvar lives in Listelouth.", "subject": null, "relation": null, "object": null}
+{"seq": 423, "day": 11, "text": "Glekral Gizhaes's occupation is glassblower.", "subject": "Glekral Gizhaes", "relation": "role", "object": "glassblower"}
+{"seq": 424, "day": 11, "text": "Gavuth Shopoth was born in 1992.", "subject": "Gavuth Shopoth", "relation": "birth_year", "object": "1992"}
+{"seq": 425, "day": 11, "text": "Kiamith Resos's occupation is rope walker.", "subject": "Kiamith Resos", "relation": "role", "object": "rope walker"}
+{"seq": 426, "day": 11, "text": "Boles Tiprian's occupation is salt trader.", "subject": "Boles Tiprian", "relation": "role", "object": "salt trader"}
+{"seq": 427, "day": 11, "text": "Shikouth Systems is best known for Sefek-3.", "subject": "Shikouth Systems", "relation": "role", "object": "Sefek-3"}
+{"seq": 428, "day": 11, "text": "Zubrax Works employs Foutro Brouvar.", "subject": null, "relation": null, "object": null}
+{"seq": 429, "day": 11, "text": "Gavuth Shopoth's occupation is net mender.", "subject": "Gavuth Shopoth", "relation": "role", "object": "net mender"}
+{"seq": 430, "day": 11, "text": "Glekral Gizhaes is on the staff of Drezhaem Systems.", "subject": "Glekral Gizhaes", "relation": "employer", "object": "Drezhaem Systems"}
+{"seq": 431, "day": 11, "text": "Gustuth Diakrux is the CEO of Naelur Corp.", "subject": "Gustuth Diakrux", "relation": "ceo", "object": "Naelur Corp"}
+{"seq": 432, "day": 11, "text": "Sovouth Industries makes a product called Kristik-98.", "subject": "Sovouth Industries", "relation": "product", "object": "Kristik-98"}
+{"seq": 433, "day": 11, "text": "Sovouth Industries began operating in 1927.", "subject": "Sovouth Industries", "relation": "founded", "object": "1927"}
+{"seq": 434, "day": 11, "text": "Giadrianur is the home city of Gukoum Shaenex.", "subject": "Giadrianur", "relation": "home_city", "object": "Gukoum Shaenex"}
+{"seq": 435, "day": 11, "text": "Roshiak Theglim's occupation is glassblower.", "subject": null, "relation": null, "object": null}
+{"seq": 436, "day": 11, "text": "Tiamux Liazal is on the staff of Trugour Labs.", "subject": "Tiamux Liazal", "relation": "employer", "object": "Trugour Labs"}
+{"seq": 437, "day": 11, "text": "Saemem Corp employs Gavuth Shopoth.", "subject": null, "relation": null, "object": null}
+{"seq": 438, "day": 11, "text": "Vubith Holdings is best known for Fialaeth-83.", "subject": "Vubith Holdings", "relation": "product", "object": "Fialaeth-83"}
+{"seq": 439, "day": 11, "text": "Triadiax Moushan is on the staff of Prouto Holdings.", "subject": "Triadiax Moushan", "relation": "employer", "object": "Prouto Holdings"}
+{"seq": 440, "day": 11, "text": "Foutro Brouvar was born in 1969.", "subject": "Foutro Brouvar", "relation": "birth_year", "object": "1969"}
+{"seq": 441, "day": 12, "text": "By trade, Giaduk Liapraex is a harbor pilot.", "subject": "Giaduk Liapraex", "relation": "role", "object": "harbor pilot"}
+{"seq": 442, "day": 12, "text": "Kriasou Dynamics makes a product called Triaglam-81.", "subject": "Kriasou Dynamics", "relation": "product", "object": "Triaglam-81"}
+{"seq": 443, "day": 12, "text": "Zestak Metro lives in Bunavor.", "subject": null, "relation": null, "object": null}
+{"seq": 444, "day": 12, "text": "Draeprael Systems employs Giaduk Liapraex.", "subject": null, "relation": null, "object": null}
+{"seq": 445, "day": 12, "text": "Terial Thivael's occupation is rope walker.", "subject": "Terial Thivael", "relation": "role", "object": "rope walker"}
+{"seq": 446, "day": 12, "text": "Niamem Works employs Trouthik Glulir.", "subject": "Niamem Works", "relation": "employer", "object": "Trouthik Glulir"}
+{"seq": 447, "day": 12, "text": "Traebraer Works has its main office in Baebrevas.", "subject": "Traebraer Works", "relation": "employer", "object": "Baebrevas"}
+{"seq": 448, "day": 12, "text": "Trouthik Glulir resides in Gefosol.", "subject": null, "relation": null, "object": null}
+{"seq": 449, "day": 12, "text": "Nogliath Futan's occupation is beekeeper.", "subject": "Nogliath Futan", "relation": "role", "object": "beekeeper"}
+{"seq": 450, "day": 12, "text": "Listelouth is the home city of Guvias Tousael.", "subject": "Listelouth", "relation": "home_city", "object": "Guvias Tousael"}
+{"seq": 451, "day": 12, "text": "Giaduk Liapraex resides in Giadrianur.", "subject": null, "relation": null, "object": null}
+{"seq": 452, "day": 12, "text": "1955 is the year Zestak Metro was born.", "subject": "Zestak Metro", "relation": "birth_year", "object": "1955"}
+{"seq": 453, "day": 12, "text": "Traeroth Vimor lives in Faebiazhul.", "subject": null, "relation": null, "object": null}
+{"seq": 454, "day": 12, "text": "Traeroth Vimor's occupation is rope walker.", "subject": "Traeroth Vimor", "relation": "role", "object": "rope walker"}
+{"seq": 455, "day": 12, "text": "Glupuk Glaeprae works as a salt trader.", "subject": "Glupuk Glaeprae", "relation": "role", "object": "salt trader"}
+{"seq": 456, "day": 12, "text": "Zistoux Kaepul resides in Faebiazhul.", "subject": null, "relation": null, "object": null}
+{"seq": 457, "day": 12, "text": "Guvias Tousael works as a beekeeper.", "subject": "Guvias Tousael", "relation": "role", "object": "beekeeper"}
+{"seq": 458, "day": 12, "text": "By trade, Zistoux Kaepul is a clock repairer.", "subject": "Zistoux Kaepul", "relation": "role", "object": "clock repairer"}
+{"seq": 459, "day": 12, "text": "Zoziath Holdings makes a product called Raetraex-74.", "subject": "Zoziath Holdings", "relation": "product", "object": "Raetraex-74"}
+{"seq": 460, "day": 12, "text": "Fialouk Systems is best known for Truniax-77.", "subject": "Fialouk Systems", "relation": "role", "object": "Truniax-77"}
+{"seq": 461, "day": 12, "text": "Tadou Systems was founded in 1967.", "subject": "Tadou Systems", "relation": "founded", "object": "1967"}
+{"seq": 462, "day": 12, "text": "Stoudikox is the home city of Kashun Thonith.", "subject": "Stoudikox", "relation": "home_city", "object": "Kashun Thonith"}
+{"seq": 463, "day": 12, "text": "Naelur Corp employs Diagek Krouviax.", "subject": "Naelur Corp", "relation": "employer", "object": "Diagek Krouviax"}
+{"seq": 464, "day": 12, "text": "Giaduk Liapraex came into the world in 1971.", "subject": "Giaduk Liapraex", "relation": "birth_year", "object": "1971"}
+{"seq": 465, "day": 12, "text": "Glupuk Glaeprae lives in Sutrifak.", "subject": null, "relation": null, "object": null}
+{"seq": 466, "day": 12, "text": "Terial Thivael works at Thaboul Corp.", "subject": "Terial Thivael", "relation": "employer", "object": "Thaboul Corp"}
+{"seq": 467, "day": 12, "text": "By trade, Zestak Metro is a tea taster.", "subject": "Zestak Metro", "relation": "role", "object": "tea taster"}
+{"seq": 468, "day": 12, "text": "Glupuk Glaeprae was born in 1988.", "subject": "Glupuk Glaeprae", "relation": "birth_year", "object": "1988"}
+{"seq": 469, "day": 12, "text": "Sovouth Industries employs Traeroth Vimor.", "subject": null, "relation": null, "object": null}
+{"seq": 470, "day": 12, "text": "Listelouth is the home city of Terial Thivael.", "subject": "Listelouth", "relation": "home_city", "object": "Terial Thivael"}
+{"seq": 471, "day": 12, "text": "Giadrianur is the home city of Vuvek Laepria.", "subject": "Giadrianur", "relation": "home_city", "object": "Vuvek Laepria"}
+{"seq": 472, "day": 12, "text": "Guvias Tousael came into the world in 2000.", "subject": "Guvias Tousael", "relation": "birth_year", "object": "2000"}
+{"seq": 473, "day": 12, "text": "Zestak Metro works at Draeprael Systems.", "subject": null, "relation": null, "object": null}
+{"seq": 474, "day": 12, "text": "1981 is the year Terial Thivael was born.", "subject": "Terial Thivael", "relation": "birth_year", "object": "1981"}
+{"seq": 475, "day": 12, "text": "Zistoux Kaepul came into the world in 1984.", "subject": "Zistoux Kaepul", "relation": "birth_year", "object": "1984"}
+{"seq": 476, "day": 12, "text": "The founding year of Fialouk Systems is 1982.", "subject": "Fialouk Systems", "relation": "founded", "object": "1982"}
+{"seq": 477, "day": 12, "text": "The flagship product of Traebraer Works is Briastix-91.", "subject": "Traebraer Works", "relation": "product", "object": "Briastix-91"}
+{"seq": 478, "day": 12, "text": "Traebraer Works was founded in 2018.", "subject": "Traebraer Works", "relation": "founded", "object": "2018"}
+{"seq": 479, "day": 12, "text": "Traeroth Vimor came into the world in 1961.", "subject": "Traeroth Vimor", "relation": "birth_year", "object": "1961"}
+{"seq": 480, "day": 12, "text": "The head of Traebraer Works is Thefous Toushix.", "subject": null, "relation": null, "object": null}
+{"seq": 481, "day": 12, "text": "By trade, Mekrix Thomux is a lighthouse keeper.", "subject": "Mekrix Thomux", "relation": "role", "object": "lighthouse keeper"}
+{"seq": 482, "day": 12, "text": "Kriasou Dynamics has its main office in Miatiase.", "subject": "Kriasou Dynamics", "relation": "employer", "object": "Miatiase"}
+{"seq": 483, "day": 12, "text": "The founding year of Zoziath Holdings is 1978.", "subject": "Zoziath Holdings", "relation": "founded", "object": "1978"}
+{"seq": 484, "day": 12, "text": "Guvias Tousael works at Zoziath Holdings.", "subject": "Guvias Tousael", "relation": "employer", "object": "Zoziath Holdings"}
+{"seq": 485, "day": 12, "text": "Kefouroth is the home city of Braezhour Gliaprith.", "subject": "Kefouroth", "relation": "home_city", "object": "Braezhour Gliaprith"}
+{"seq": 486, "day": 12, "text": "Thiapras Works employs Zistoux Kaepul.", "subject": "Thiapras Works", "relation": "employer", "object": "Zistoux Kaepul"}
+{"seq": 487, "day": 12, "text": "Glupuk Glaeprae is on the staff of Draeprael Systems.", "subject": "Glupuk Glaeprae", "relation": "employer", "object": "Draeprael Systems"}
+{"seq": 488, "day": 12, "text": "Zoziath Holdings has its main office in Zushoful.", "subject": "Zoziath Holdings", "relation": "employer", "object": "Zushoful"}
+{"seq": 489, "day": 12, "text": "Kriasou Dynamics began operating in 1987.", "subject": "Kriasou Dynamics", "relation": "founded", "object": "1987"}
+{"seq": 490, "day": 12, "text": "Fobre Drovex works as a stonemason.", "subject": "Fobre Drovex", "relation": "role", "object": "stonemason"}
+{"seq": 491, "day": 13, "text": "Saefix Krodrir came into the world in 1961.", "subject": "Saefix Krodrir", "relation": "birth_year", "object": "1961"}
+{"seq": 492, "day": 13, "text": "Saefix Krodrir is the CEO of Glaglial Systems.", "subject": null, "relation": null, "object": null}
+{"seq": 493, "day": 13, "text": "Glaglial Systems is headquartered in Fotouvous.", "subject": "Glaglial Systems", "relation": "hq", "object": "Fotouvous"}
+{"seq": 494, "day": 13, "text": "Saefix Krodrir lives in Makeseth.", "subject": "Saefix Krodrir", "relation": "home_city", "object": "Makeseth"}
+{"seq": 495, "day": 13, "text": "Thouzoux Brires resides in Staekashouth.", "subject": null, "relation": null, "object": null}
+{"seq": 496, "day": 13, "text": "Desaen Kipro works at Zhiazath Works.", "subject": "Desaen Kipro", "relation": "employer", "object": "Zhiazath Works"}
+{"seq": 497, "day": 13, "text": "Desaen Kipro was born in 1983.", "subject": "Desaen Kipro", "relation": "birth_year", "object": "1983"}
+{"seq": 498, "day": 13, "text": "Glaglial Systems is best known for Zupaes-87.", "subject": "Glaglial Systems", "relation": "role", "object": "Zupaes-87"}
+{"seq": 499, "day": 13, "text": "Zhiazath Works is headquartered in Staenafour.", "subject": "Zhiazath Works", "relation": "employer", "object": "Staenafour"}
+{"seq": 500, "day": 13, "text": "Drouraex Labs employs Thouzoux Brires.", "subject": "Drouraex Labs", "relation": "employer", "object": "Thouzoux Brires"}
+{"seq": 501, "day": 13, "text": "Nalar Douzhox was born in 1993.", "subject": "Nalar Douzhox", "relation": "birth_year", "object": "1993"}
+{"seq": 502, "day": 13, "text": "Glaglial Systems began operating in 1935.", "subject": "Glaglial Systems", "relation": "founded", "object": "1935"}
+{"seq": 503, "day": 13, "text": "Zhiazath Works is led by its chief executive, Glekral Gizhaes.", "subject": "Zhiazath Works", "relation": "ceo", "object": "Glekral Gizhaes"}
+{"seq": 504, "day": 13, "text": "Fadaeth Beglek is on the staff of Taegen Systems.", "subject": "Fadaeth Beglek", "relation": "employer", "object": "Taegen Systems"}
+{"seq": 505, "day": 13, "text": "By trade, Bruseth Zedrial is a kiln operator.", "subject": "Bruseth Zedrial", "relation": "role", "object": "kiln operator"}
+{"seq": 506, "day": 13, "text": "Zaeshin Staemeth works at Trizian Systems.", "subject": "Zaeshin Staemeth", "relation": "employer", "object": "Trizian Systems"}
+{"seq": 507, "day": 13, "text": "Rushuk Pikek is on the staff of Mouzour Industries.", "subject": "Rushuk Pikek", "relation": "employer", "object": "Mouzour Industries"}
+{"seq": 508, "day": 13, "text": "Thouzoux Brires's occupation is salt trader.", "subject": "Thouzoux Brires", "relation": "role", "object": "salt trader"}
+{"seq": 509, "day": 13, "text": "Bruseth Zedrial is on the staff of Siastu Dynamics.", "subject": "Bruseth Zedrial", "relation": "employer", "object": "Siastu Dynamics"}
+{"seq": 510, "day": 13, "text": "The founding year of Zhiazath Works is 2005.", "subject": "Zhiazath Works", "relation": "founded", "object": "2005"}
+{"seq": 511, "day": 13, "text": "The head of Draeprael Systems is Boles Tiprian.", "subject": "Draeprael Systems", "relation": "role", "object": "head of..."}
+{"seq": 512, "day": 13, "text": "Touprus Works employs Doduth Pribria.", "subject": "Touprus Works", "relation": "employer", "object": "Doduth Pribria"}
+{"seq": 513, "day": 13, "text": "Neproul Soukoul works at Taegen Systems.", "subject": null, "relation": null, "object": null}
+{"seq": 514, "day": 13, "text": "Zaeshin Staemeth works as a tea taster.", "subject": "Zaeshin Staemeth", "relation": "role", "object": "tea taster"}
+{"seq": 515, "day": 13, "text": "Sutrifak is the home city of Zaeshin Staemeth.", "subject": "Sutrifak", "relation": "home_city", "object": "Zaeshin Staemeth"}
+{"seq": 516, "day": 13, "text": "Saefix Krodrir is on the staff of Traebraer Works.", "subject": "Saefix Krodrir", "relation": "employer", "object": "Traebraer Works"}
+{"seq": 517, "day": 13, "text": "Thouzoux Brires came into the world in 1988.", "subject": "Thouzoux Brires", "relation": "birth_year", "object": "1988"}
+{"seq": 518, "day": 13, "text": "Bruseth Zedrial lives in Lianostis.", "subject": "Bruseth Zedrial", "relation": "home_city", "object": "Lianostis"}
+{"seq": 519, "day": 13, "text": "Stiasim Taefous resides in Sutrifak.", "subject": null, "relation": null, "object": null}
+{"seq": 520, "day": 13, "text": "1983 is the year Zaeshin Staemeth was born.", "subject": "Zaeshin Staemeth", "relation": "birth_year", "object": "1983"}
+{"seq": 521, "day": 13, "text": "Saefix Krodrir's occupation is cheesemaker.", "subject": "Saefix Krodrir", "relation": "role", "object": "cheesemaker"}
+{"seq": 522, "day": 13, "text": "1955 is the year Bruseth Zedrial was born.", "subject": "Bruseth Zedrial", "relation": "birth_year", "object": "1955"}
+{"seq": 523, "day": 13, "text": "Zhiazath Works makes a product called Bikiam-13.", "subject": "Zhiazath Works", "relation": "employer", "object": "Zhiazath Works"}
+{"seq": 524, "day": 13, "text": "Miatiase is the home city of Desaen Kipro.", "subject": "Miatiase", "relation": "home_city", "object": "Desaen Kipro"}
+{"seq": 525, "day": 13, "text": "1982 is the year Glupuk Glaeprae was born.", "subject": "Glupuk Glaeprae", "relation": "birth_year", "object": "1982"}
+{"seq": 526, "day": 13, "text": "By trade, Desaen Kipro is a locksmith.", "subject": "Desaen Kipro", "relation": "role", "object": "locksmith"}
+{"seq": 527, "day": 14, "text": "The head of Zhiazik Corp is Zaeshin Staemeth.", "subject": null, "relation": null, "object": null}
+{"seq": 528, "day": 14, "text": "Sutrifak is the home city of Thouzoux Brires.", "subject": "Sutrifak", "relation": "home_city", "object": "Thouzoux Brires"}
+{"seq": 529, "day": 14, "text": "Krirou Dradrael is on the staff of Truzhial Labs.", "subject": "Krirou Dradrael", "relation": "employer", "object": "Truzhial Labs"}
+{"seq": 530, "day": 14, "text": "Thouzial Pepras works at Mouzour Industries.", "subject": "Thouzial Pepras", "relation": "employer", "object": "Mouzour Industries"}
+{"seq": 531, "day": 14, "text": "Thouzial Pepras was born in 1983.", "subject": "Thouzial Pepras", "relation": "birth_year", "object": "1983"}
+{"seq": 532, "day": 14, "text": "Bouthus Systems employs Draebi Daemial.", "subject": "Bouthus Systems", "relation": "employer", "object": "Draebi Daemial"}
+{"seq": 533, "day": 14, "text": "The flagship product of Fekaem Industries is Tiafe-69.", "subject": "Fekaem Industries", "relation": "product", "object": "Tiafe-69"}
+{"seq": 534, "day": 14, "text": "Tiamux Liazal's occupation is bell ringer.", "subject": "Tiamux Liazal", "relation": "role", "object": "bell ringer"}
+{"seq": 535, "day": 14, "text": "Thouzial Pepras's occupation is lighthouse keeper.", "subject": "Thouzial Pepras", "relation": "role", "object": "lighthouse keeper"}
+{"seq": 536, "day": 14, "text": "Zhiazath Works was founded in 2007.", "subject": "Zhiazath Works", "relation": "founded", "object": "2007"}
+{"seq": 537, "day": 14, "text": "Kipriath Tripar came into the world in 1986.", "subject": "Kipriath Tripar", "relation": "birth_year", "object": "1986"}
+{"seq": 538, "day": 14, "text": "Ledru Kezhim was born in 1966.", "subject": "Ledru Kezhim", "relation": "birth_year", "object": "1966"}
+{"seq": 539, "day": 14, "text": "The flagship product of Prumoth Industries is Nouprouth-76.", "subject": "Prumoth Industries", "relation": "product", "object": "Nouprouth-76"}
+{"seq": 540, "day": 14, "text": "Shomial Kraezhis is the CEO of Fekaem Industries.", "subject": "Shomial Kraezhis", "relation": "ceo", "object": "Fekaem Industries"}
+{"seq": 541, "day": 14, "text": "By trade, Draebi Daemial is a kiln operator.", "subject": "Draebi Daemial", "relation": "role", "object": "kiln operator"}
+{"seq": 542, "day": 14, "text": "By trade, Brinam Zabo is a cheesemaker.", "subject": "Brinam Zabo", "relation": "role", "object": "cheesemaker"}
+{"seq": 543, "day": 14, "text": "Fekaem Industries has its main office in Bunavor.", "subject": "Fekaem Industries", "relation": "employer", "object": "Bunavor"}
+{"seq": 544, "day": 14, "text": "Ledru Kezhim resides in Baebrevas.", "subject": "Ledru Kezhim", "relation": "home_city", "object": "Baebrevas"}
+{"seq": 545, "day": 14, "text": "Prumoth Industries has its main office in Zushoful.", "subject": "Prumoth Industries", "relation": "employer", "object": "Zushoful"}
+{"seq": 546, "day": 14, "text": "Thirak Padres's occupation is falconer.", "subject": "Thirak Padres", "relation": "role", "object": "falconer"}
+{"seq": 547, "day": 14, "text": "Saefix Krodrir resides in Staekashouth.", "subject": null, "relation": null, "object": null}
+{"seq": 548, "day": 14, "text": "Mouzour Industries employs Ledru Kezhim.", "subject": null, "relation": null, "object": null}
+{"seq": 549, "day": 14, "text": "Fekaem Industries was founded in 1911.", "subject": "Fekaem Industries", "relation": "founded", "object": "1911"}
+{"seq": 550, "day": 14, "text": "Prumoth Industries began operating in 1987.", "subject": "Prumoth Industries", "relation": "founded", "object": "1987"}
+{"seq": 551, "day": 14, "text": "Desaen Kipro is the CEO of Prumoth Industries.", "subject": "Desaen Kipro", "relation": "ceo", "object": "Prumoth Industries"}
+{"seq": 552, "day": 14, "text": "Thirak Padres is on the staff of Saemem Corp.", "subject": "Thirak Padres", "relation": "employer", "object": "Saemem Corp"}
+{"seq": 553, "day": 14, "text": "Thouzial Pepras resides in Toukrazen.", "subject": null, "relation": null, "object": null}
+{"seq": 554, "day": 14, "text": "By trade, Krirou Dradrael is a cartographer.", "subject": "Krirou Dradrael", "relation": "role", "object": "cartographer"}
+{"seq": 555, "day": 14, "text": "1982 is the year Krirou Dradrael was born.", "subject": "1982", "relation": "birth_year", "object": "Krirou Dradrael"}
+{"seq": 556, "day": 14, "text": "By trade, Ledru Kezhim is a bell ringer.", "subject": "Ledru Kezhim", "relation": "role", "object": "bell ringer"}
+{"seq": 557, "day": 14, "text": "Kroukiak Taegou works at Naelur Corp.", "subject": "Kroukiak Taegou", "relation": "employer", "object": "Naelur Corp"}
+{"seq": 558, "day": 14, "text": "Thirak Padres resides in Siakroufias.", "subject": null, "relation": null, "object": null}
+{"seq": 559, "day": 14, "text": "1979 is the year Draebi Daemial was born.", "subject": "Draebi Daemial", "relation": "birth_year", "object": "1979"}
+{"seq": 560, "day": 14, "text": "1963 is the year Thirak Padres was born.", "subject": "Thirak Padres", "relation": "birth_year", "object": "1963"}
+{"seq": 561, "day": 14, "text": "Krirou Dradrael resides in Makeseth.", "subject": null, "relation": null, "object": null}
+{"seq": 562, "day": 14, "text": "Draebi Daemial resides in Thipebran.", "subject": null, "relation": null, "object": null}
+{"seq": 563, "day": 15, "text": "Drival Holdings has its main office in Pruzhiafoux.", "subject": "Drival Holdings", "relation": "employer", "object": "Drival Holdings"}
+{"seq": 564, "day": 15, "text": "Brumian Brukias resides in Staenafour.", "subject": "Brumian Brukias", "relation": "home_city", "object": "Staenafour"}
+{"seq": 565, "day": 15, "text": "Kefouth Shunae works as a locksmith.", "subject": "Kefouth Shunae", "relation": "role", "object": "locksmith"}
+{"seq": 566, "day": 15, "text": "1969 is the year Dashon Shounaek was born.", "subject": "Dashon Shounaek", "relation": "birth_year", "object": "1969"}
+{"seq": 567, "day": 15, "text": "Viser Bidren resides in Sutrifak.", "subject": null, "relation": null, "object": null}
+{"seq": 568, "day": 15, "text": "Liadouth Trolil is on the staff of Vubith Holdings.", "subject": "Liadouth Trolil", "relation": "employer", "object": "Vubith Holdings"}
+{"seq": 569, "day": 15, "text": "Prabreth Bula works at Siastu Dynamics.", "subject": "Prabreth Bula", "relation": "employer", "object": "Siastu Dynamics"}
+{"seq": 570, "day": 15, "text": "Dashon Shounaek's occupation is falconer.", "subject": "Dashon Shounaek", "relation": "role", "object": "falconer"}
+{"seq": 571, "day": 15, "text": "Brumian Brukias works as a falconer.", "subject": "Brumian Brukias", "relation": "role", "object": "falconer"}
+{"seq": 572, "day": 15, "text": "By trade, Kashun Thonith is a falconer.", "subject": "Kashun Thonith", "relation": "role", "object": "falconer"}
+{"seq": 573, "day": 15, "text": "Kefouth Shunae is on the staff of Drezhaem Systems.", "subject": "Kefouth Shunae", "relation": "employer", "object": "Drezhaem Systems"}
+{"seq": 574, "day": 15, "text": "Briaves Stiatoum was born in 1991.", "subject": "Briaves Stiatoum", "relation": "birth_year", "object": "1991"}
+{"seq": 575, "day": 15, "text": "Vaefim Corp is led by its chief executive, Thefous Toushix.", "subject": "Vaefim Corp", "relation": "ceo", "object": "Thefous Toushix"}
+{"seq": 576, "day": 15, "text": "Zhiazath Works employs Krobiath Staedes.", "subject": "Zhiazath Works", "relation": "employer", "object": "Krobiath Staedes"}
+{"seq": 577, "day": 15, "text": "Predriam Stiter is on the staff of Prouto Holdings.", "subject": "Predriam Stiter", "relation": "employer", "object": "Prouto Holdings"}
+{"seq": 578, "day": 15, "text": "Vaefim Corp makes a product called Lagiar-15.", "subject": null, "relation": null, "object": null}
+{"seq": 579, "day": 15, "text": "Makeseth is the home city of Dashon Shounaek.", "subject": "Makeseth", "relation": "home_city", "object": "Dashon Shounaek"}
+{"seq": 580, "day": 15, "text": "Prabreth Bula works as a harbor pilot.", "subject": "Prabreth Bula", "relation": "role", "object": "harbor pilot"}
+{"seq": 581, "day": 15, "text": "Kefouth Shunae lives in Poubrustiax.", "subject": null, "relation": null, "object": null}
+{"seq": 582, "day": 15, "text": "Zhomox Corp is best known for Zouzhour-39.", "subject": null, "relation": null, "object": null}
+{"seq": 583, "day": 15, "text": "2000 is the year Bruseth Zedrial was born.", "subject": "Bruseth Zedrial", "relation": "birth_year", "object": "2000"}
+{"seq": 584, "day": 15, "text": "Predriam Stiter lives in Sogaetaem.", "subject": "Predriam Stiter", "relation": "home_city", "object": "Sogaetaem"}
+{"seq": 585, "day": 15, "text": "Zhomox Corp employs Brumian Brukias.", "subject": "Zhomox Corp", "relation": "employer", "object": "Brumian Brukias"}
+{"seq": 586, "day": 15, "text": "Viser Bidren came into the world in 1981.", "subject": "Viser Bidren", "relation": "birth_year", "object": "1981"}
+{"seq": 587, "day": 15, "text": "By trade, Viser Bidren is a cartographer.", "subject": "Viser Bidren", "relation": "role", "object": "cartographer"}
+{"seq": 588, "day": 15, "text": "Zhomox Corp is headquartered in Zushoful.", "subject": "Zhomox Corp", "relation": "hq", "object": "Zushoful"}
+{"seq": 589, "day": 15, "text": "Diagek Krouviax is on the staff of Touprus Works.", "subject": "Diagek Krouviax", "relation": "employer", "object": "Touprus Works"}
+{"seq": 590, "day": 15, "text": "Prabreth Bula came into the world in 1959.", "subject": "Prabreth Bula", "relation": "birth_year", "object": "1959"}
+{"seq": 591, "day": 15, "text": "Dashon Shounaek works at Vaefim Corp.", "subject": "Dashon Shounaek", "relation": "employer", "object": "Vaefim Corp"}
+{"seq": 592, "day": 15, "text": "Viser Bidren is on the staff of Taegen Systems.", "subject": "Viser Bidren", "relation": "employer", "object": "Taegen Systems"}
+{"seq": 593, "day": 15, "text": "The head of Drival Holdings is Vaglin Sosha.", "subject": "Drival Holdings", "relation": "role", "object": "head of..."}
+{"seq": 594, "day": 15, "text": "Drival Holdings began operating in 1914.", "subject": "Drival Holdings", "relation": "founded", "object": "1914"}
+{"seq": 595, "day": 15, "text": "Moroth Soubia resides in Siakroufias.", "subject": null, "relation": null, "object": null}
+{"seq": 596, "day": 15, "text": "1966 is the year Kefouth Shunae was born.", "subject": "Kefouth Shunae", "relation": "birth_year", "object": "1966"}
+{"seq": 597, "day": 15, "text": "Gigir Holdings employs Shozir Driashiar.", "subject": "Gigir Holdings", "relation": "employer", "object": "Shozir Driashiar"}
+{"seq": 598, "day": 15, "text": "The flagship product of Drival Holdings is Sushus-52.", "subject": "Drival Holdings", "relation": "product", "object": "Sushus-52"}
+{"seq": 599, "day": 15, "text": "Zhomox Corp was founded in 1901.", "subject": "Zhomox Corp", "relation": "founded", "object": "1901"}
+{"seq": 600, "day": 15, "text": "Predriam Stiter works as a ink maker.", "subject": "Predriam Stiter", "relation": "role", "object": "ink maker"}
+{"seq": 601, "day": 15, "text": "1958 is the year Predriam Stiter was born.", "subject": "Predriam Stiter", "relation": "birth_year", "object": "1958"}
+{"seq": 602, "day": 15, "text": "Thaebre Legul works at Drezhaem Systems.", "subject": "Thaebre Legul", "relation": "employer", "object": "Drezhaem Systems"}
+{"seq": 603, "day": 15, "text": "Vaefim Corp began operating in 1956.", "subject": "Vaefim Corp", "relation": "founded", "object": "1956"}
+{"seq": 604, "day": 15, "text": "Brumian Brukias was born in 1954.", "subject": "Brumian Brukias", "relation": "birth_year", "object": "1954"}
+{"seq": 605, "day": 15, "text": "Prabreth Bula resides in Gakrepul.", "subject": null, "relation": null, "object": null}
+{"seq": 606, "day": 15, "text": "The head of Zhomox Corp is Zhozaem Botros.", "subject": null, "relation": null, "object": null}
+{"seq": 607, "day": 15, "text": "Vaefim Corp has its main office in Piabouglou.", "subject": "Vaefim Corp", "relation": "employer", "object": "Piabouglou"}
+{"seq": 608, "day": 16, "text": "Thouzoux Brires works at Trizian Systems.", "subject": null, "relation": null, "object": null}
+{"seq": 609, "day": 16, "text": "Kaedror Thopom is the CEO of Tousian Works.", "subject": "Kaedror Thopom", "relation": "ceo", "object": "Tousian Works"}
+{"seq": 610, "day": 16, "text": "Baeglux Dodrim lives in Bonaesus.", "subject": "Baeglux Dodrim", "relation": "home_city", "object": "Bonaesus"}
+{"seq": 611, "day": 16, "text": "Velik Fidael lives in Lianostis.", "subject": "Velik Fidael", "relation": "home_city", "object": "Lianostis"}
+{"seq": 612, "day": 16, "text": "The head of Vaekrus Industries is Gustuth Diakrux.", "subject": "Vaekrus Industries", "relation": "role", "object": "head of..."}
+{"seq": 613, "day": 16, "text": "1980 is the year Velik Fidael was born.", "subject": "Velik Fidael", "relation": "birth_year", "object": "1980"}
+{"seq": 614, "day": 16, "text": "The founding year of Vasox Works is 1960.", "subject": "Vasox Works", "relation": "founded", "object": "1960"}
+{"seq": 615, "day": 16, "text": "Dafiar Truduth works as a weaver.", "subject": "Dafiar Truduth", "relation": "role", "object": "weaver"}
+{"seq": 616, "day": 16, "text": "Risum Mobraek lives in Piabouglou.", "subject": "Risum Mobraek", "relation": "home_city", "object": "Piabouglou"}
+{"seq": 617, "day": 16, "text": "The founding year of Vaekrus Industries is 1991.", "subject": "Vaekrus Industries", "relation": "founded", "object": "1991"}
+{"seq": 618, "day": 16, "text": "The head of Siastu Dynamics is Shozir Driashiar.", "subject": "Siastu Dynamics", "relation": "role", "object": "head of..."}
+{"seq": 619, "day": 16, "text": "Saefix Krodrir works as a violin maker.", "subject": "Saefix Krodrir", "relation": "role", "object": "violin maker"}
+{"seq": 620, "day": 16, "text": "Podous Souzhiax came into the world in 1998.", "subject": "Podous Souzhiax", "relation": "birth_year", "object": "1998"}
+{"seq": 621, "day": 16, "text": "Traebraer Works began operating in 1985.", "subject": "Traebraer Works", "relation": "employer", "object": "Traebraer Works"}
+{"seq": 622, "day": 16, "text": "Trugour Labs employs Dafiar Truduth.", "subject": "Trugour Labs", "relation": "employer", "object": "Dafiar Truduth"}
+{"seq": 623, "day": 16, "text": "Vasox Works has its main office in Protaste.", "subject": "Vasox Works", "relation": "employer", "object": "Protaste"}
+{"seq": 624, "day": 16, "text": "1952 is the year Dafiar Truduth was born.", "subject": "Dafiar Truduth", "relation": "birth_year", "object": "1952"}
+{"seq": 625, "day": 16, "text": "Baeglux Dodrim is on the staff of Vasox Works.", "subject": "Baeglux Dodrim", "relation": "employer", "object": "Vasox Works"}
+{"seq": 626, "day": 16, "text": "Medres Zhutraer's occupation is net mender.", "subject": "Medres Zhutraer", "relation": "role", "object": "net mender"}
+{"seq": 627, "day": 16, "text": "Risum Mobraek came into the world in 1991.", "subject": "Risum Mobraek", "relation": "birth_year", "object": "1991"}
+{"seq": 628, "day": 16, "text": "Medres Zhutraer lives in Pruzhiafoux.", "subject": null, "relation": null, "object": null}
+{"seq": 629, "day": 16, "text": "The head of Vasox Works is Prabreth Bula.", "subject": "Vasox Works", "relation": "employer", "object": "Prabreth Bula"}
+{"seq": 630, "day": 16, "text": "Pougafam is the home city of Prokrer Raenum.", "subject": "Pougafam", "relation": "home_city", "object": "Prokrer Raenum"}
+{"seq": 631, "day": 16, "text": "Zhiazik Corp is headquartered in Poubrustiax.", "subject": "Zhiazik Corp", "relation": "hq", "object": "Poubrustiax"}
+{"seq": 632, "day": 16, "text": "Velik Fidael works at Siastu Dynamics.", "subject": null, "relation": null, "object": null}
+{"seq": 633, "day": 16, "text": "By trade, Prokrer Raenum is a violin maker.", "subject": "Prokrer Raenum", "relation": "role", "object": "violin maker"}
+{"seq": 634, "day": 16, "text": "Podous Souzhiax lives in Sogaetaem.", "subject": null, "relation": null, "object": null}
+{"seq": 635, "day": 16, "text": "By trade, Risum Mobraek is a rope walker.", "subject": "Risum Mobraek", "relation": "role", "object": "rope walker"}
+{"seq": 636, "day": 16, "text": "Prokrer Raenum is on the staff of Krethes Corp.", "subject": "Prokrer Raenum", "relation": "employer", "object": "Krethes Corp"}
+{"seq": 637, "day": 16, "text": "Vaekrus Industries has its main office in Doukristin.", "subject": "Vaekrus Industries", "relation": "employer", "object": "Doukristin"}
+{"seq": 638, "day": 16, "text": "The head of Zhiazath Works is Zaeshin Staemeth.", "subject": "Zhiazath Works", "relation": "role", "object": "head of Zhiazath Works"}
+{"seq": 639, "day": 16, "text": "Vubith Holdings employs Traethor Notoun.", "subject": "Vubith Holdings", "relation": "employer", "object": "Traethor Notoun"}
+{"seq": 640, "day": 16, "text": "Risum Mobraek is on the staff of Zubrax Works.", "subject": "Risum Mobraek", "relation": "employer", "object": "Zubrax Works"}
+{"seq": 641, "day": 16, "text": "The flagship product of Vasox Works is Stiatiar-77.", "subject": "Vasox Works", "relation": "product", "object": "Stiatiar-77"}
+{"seq": 642, "day": 16, "text": "The founding year of Tousian Works is 1983.", "subject": "Tousian Works", "relation": "founded", "object": "1983"}
+{"seq": 643, "day": 16, "text": "Podous Souzhiax's occupation is salt trader.", "subject": "Podous Souzhiax", "relation": "role", "object": "salt trader"}
+{"seq": 644, "day": 16, "text": "1981 is the year Zhoutrum Saedaen was born.", "subject": "Zhoutrum Saedaen", "relation": "birth_year", "object": "1981"}
+{"seq": 645, "day": 16, "text": "Tousian Works makes a product called Prabouk-12.", "subject": "Tousian Works", "relation": "employer", "object": "Tousian Works"}
+{"seq": 646, "day": 16, "text": "Baeglux Dodrim works as a net mender.", "subject": "Baeglux Dodrim", "relation": "role", "object": "net mender"}
+{"seq": 647, "day": 16, "text": "Velik Fidael's occupation is net mender.", "subject": "Velik Fidael", "relation": "role", "object": "net mender"}
+{"seq": 648, "day": 16, "text": "Drouraex Labs employs Podous Souzhiax.", "subject": "Drouraex Labs", "relation": "employer", "object": "Podous Souzhiax"}
+{"seq": 649, "day": 16, "text": "Medres Zhutraer was born in 1975.", "subject": "Medres Zhutraer", "relation": "birth_year", "object": "1975"}
+{"seq": 650, "day": 16, "text": "Medres Zhutraer works at Drezhaem Systems.", "subject": null, "relation": null, "object": null}
+{"seq": 651, "day": 16, "text": "Krounaen Lasas was born in 1976.", "subject": "Krounaen Lasas", "relation": "birth_year", "object": "1976"}
+{"seq": 652, "day": 16, "text": "The headquarters of Tousian Works are in Ditralin.", "subject": "Tousian Works", "relation": "hq", "object": "Ditralin"}
+{"seq": 653, "day": 16, "text": "Kefouroth is the home city of Dafiar Truduth.", "subject": "Kefouroth", "relation": "home_city", "object": "Dafiar Truduth"}
+{"seq": 654, "day": 16, "text": "The flagship product of Vaekrus Industries is Basouk-46.", "subject": "Vaekrus Industries", "relation": "product", "object": "Basouk-46"}
+{"seq": 655, "day": 16, "text": "Baeglux Dodrim was born in 1970.", "subject": "Baeglux Dodrim", "relation": "birth_year", "object": "1970"}
+{"seq": 656, "day": 17, "text": "Zhaeprox Shavo came into the world in 1976.", "subject": null, "relation": null, "object": null}
+{"seq": 657, "day": 17, "text": "Zhaeprox Shavo works at Traebraer Works.", "subject": null, "relation": null, "object": null}
+{"seq": 658, "day": 17, "text": "Fodith Kruraek resides in Kregosho.", "subject": "Fodith Kruraek", "relation": "home_city", "object": "Kregosho"}
+{"seq": 659, "day": 17, "text": "Fodith Kruraek works as a stonemason.", "subject": "Fodith Kruraek", "relation": "role", "object": "stonemason"}
+{"seq": 660, "day": 17, "text": "The founding year of Glaglial Systems is 2010.", "subject": "Glaglial Systems", "relation": "founded", "object": "2010"}
+{"seq": 661, "day": 17, "text": "Mothath Faezhum is on the staff of Drival Holdings.", "subject": "Mothath Faezhum", "relation": "employer", "object": "Drival Holdings"}
+{"seq": 662, "day": 17, "text": "Saefix Krodrir works as a net mender.", "subject": "Saefix Krodrir", "relation": "role", "object": "net mender"}
+{"seq": 663, "day": 17, "text": "Miafam Dynamics is best known for Muzhon-88.", "subject": "Miafam Dynamics", "relation": "product", "object": "Muzhon-88"}
+{"seq": 664, "day": 17, "text": "Fadar Dynamics makes a product called Kinouk-81.", "subject": "Fadar Dynamics", "relation": "product", "object": "Kinouk-81"}
+{"seq": 665, "day": 17, "text": "The founding year of Fadar Dynamics is 1997.", "subject": "Fadar Dynamics", "relation": "founded", "object": "1997"}
+{"seq": 666, "day": 17, "text": "Sturaex Zhaepu works at Zhitrek Holdings.", "subject": null, "relation": null, "object": null}
+{"seq": 667, "day": 17, "text": "Fugoukrouth is the home city of Zhaeprox Shavo.", "subject": "Fugoukrouth", "relation": "home_city", "object": "Zhaeprox Shavo"}
+{"seq": 668, "day": 17, "text": "The headquarters of Fadar Dynamics are in Brakrifuth.", "subject": "Fadar Dynamics", "relation": "hq", "object": "Brakrifuth"}
+{"seq": 669, "day": 17, "text": "Sturaex Zhaepu was born in 1998.", "subject": "Sturaex Zhaepu", "relation": "birth_year", "object": "1998"}
+{"seq": 670, "day": 17, "text": "Stiasim Taefous is the CEO of Fadar Dynamics.", "subject": "Stiasim Taefous", "relation": "ceo", "object": "Fadar Dynamics"}
+{"seq": 671, "day": 17, "text": "Krethes Corp employs Kroukiak Taegou.", "subject": "Krethes Corp", "relation": "employer", "object": "Kroukiak Taegou"}
+{"seq": 672, "day": 17, "text": "Fodith Kruraek was born in 1967.", "subject": "Fodith Kruraek", "relation": "birth_year", "object": "1967"}
+{"seq": 673, "day": 17, "text": "Foupiashos is the home city of Sturaex Zhaepu.", "subject": "Foupiashos", "relation": "home_city", "object": "Sturaex Zhaepu"}
+{"seq": 674, "day": 17, "text": "The founding year of Miafam Dynamics is 1907.", "subject": "Miafam Dynamics", "relation": "founded", "object": "1907"}
+{"seq": 675, "day": 17, "text": "Fodith Kruraek is on the staff of Naelur Corp.", "subject": "Fodith Kruraek", "relation": "employer", "object": "Naelur Corp"}
+{"seq": 676, "day": 17, "text": "Miafam Dynamics has its main office in Giadrianur.", "subject": "Miafam Dynamics", "relation": "employer", "object": "Giadrianur"}
+{"seq": 677, "day": 17, "text": "Rounin Viafoux was born in 1990.", "subject": "Rounin Viafoux", "relation": "birth_year", "object": "1990"}
+{"seq": 678, "day": 17, "text": "By trade, Sturaex Zhaepu is a bell ringer.", "subject": "Sturaex Zhaepu", "relation": "role", "object": "bell ringer"}
+{"seq": 679, "day": 17, "text": "Miafam Dynamics is led by its chief executive, Moufux Zhivix.", "subject": "Miafam Dynamics", "relation": "ceo", "object": "Moufux Zhivix"}
+{"seq": 680, "day": 17, "text": "By trade, Zhaeprox Shavo is a glassblower.", "subject": "Zhaeprox Shavo", "relation": "role", "object": "glassblower"}
+{"seq": 681, "day": 18, "text": "By trade, Visia Vaefou is a kiln operator.", "subject": "Visia Vaefou", "relation": "role", "object": "kiln operator"}
+{"seq": 682, "day": 18, "text": "Visia Vaefou came into the world in 1960.", "subject": "Visia Vaefou", "relation": "birth_year", "object": "1960"}
+{"seq": 683, "day": 18, "text": "Doustiak Zipraer lives in Protaste.", "subject": null, "relation": null, "object": null}
+{"seq": 684, "day": 18, "text": "Suproudrir is the home city of Gedon Gliatho.", "subject": "Suproudrir", "relation": "home_city", "object": "Gedon Gliatho"}
+{"seq": 685, "day": 18, "text": "The headquarters of Kriabir Holdings are in Stoudikox.", "subject": "Kriabir Holdings", "relation": "hq", "object": "Stoudikox"}
+{"seq": 686, "day": 18, "text": "Taezhian Dynamics is best known for Refuth-40.", "subject": "Taezhian Dynamics", "relation": "product", "object": "Refuth-40"}
+{"seq": 687, "day": 18, "text": "Tripim Trapex is the CEO of Kriabir Holdings.", "subject": "Tripim Trapex", "relation": "ceo", "object": "Kriabir Holdings"}
+{"seq": 688, "day": 18, "text": "Kriabir Holdings began operating in 2004.", "subject": "Kriabir Holdings", "relation": "founded", "object": "2004"}
+{"seq": 689, "day": 18, "text": "Truras Roukia works at Prumoth Industries.", "subject": null, "relation": null, "object": null}
+{"seq": 690, "day": 18, "text": "By trade, Doustiak Zipraer is a weaver.", "subject": "Doustiak Zipraer", "relation": "role", "object": "weaver"}
+{"seq": 691, "day": 18, "text": "Gigir Holdings makes a product called Kruzhaer-59.", "subject": "Gigir Holdings", "relation": "product", "object": "Kruzhaer-59"}
+{"seq": 692, "day": 18, "text": "Truras Roukia works as a seed broker.", "subject": "Truras Roukia", "relation": "role", "object": "seed broker"}
+{"seq": 693, "day": 18, "text": "Kraeshiar Thobrir works as a glassblower.", "subject": "Kraeshiar Thobrir", "relation": "role", "object": "glassblower"}
+{"seq": 694, "day": 18, "text": "Taegen Systems employs Paeglaes Gishul.", "subject": null, "relation": null, "object": null}
+{"seq": 695, "day": 18, "text": "The founding year of Taezhian Dynamics is 2015.", "subject": "Taezhian Dynamics", "relation": "founded", "object": "2015"}
+{"seq": 696, "day": 18, "text": "Doustiak Zipraer works at Taezhian Dynamics.", "subject": "Doustiak Zipraer", "relation": "employer", "object": "Taezhian Dynamics"}
+{"seq": 697, "day": 18, "text": "Fialouk Systems employs Gedon Gliatho.", "subject": "Fialouk Systems", "relation": "employer", "object": "Gedon Gliatho"}
+{"seq": 698, "day": 18, "text": "Visia Vaefou resides in Zushoful.", "subject": null, "relation": null, "object": null}
+{"seq": 699, "day": 18, "text": "Truras Roukia came into the world in 1996.", "subject": "Truras Roukia", "relation": "birth_year", "object": "1996"}
+{"seq": 700, "day": 18, "text": "Gedon Gliatho came into the world in 1972.", "subject": "Gedon Gliatho", "relation": "birth_year", "object": "1972"}
+{"seq": 701, "day": 18, "text": "Traebraer Works makes a product called Thaeten-52.", "subject": "Traebraer Works", "relation": "product", "object": "Thaeten-52"}
+{"seq": 702, "day": 18, "text": "Fadar Dynamics is led by its chief executive, Kroukiak Taegou.", "subject": "Fadar Dynamics", "relation": "ceo", "object": "Kroukiak Taegou"}
+{"seq": 703, "day": 18, "text": "The head of Taezhian Dynamics is Kefouth Shunae.", "subject": null, "relation": null, "object": null}
+{"seq": 704, "day": 18, "text": "Kiamith Resos was born in 1962.", "subject": "Kiamith Resos", "relation": "birth_year", "object": "1962"}
+{"seq": 705, "day": 18, "text": "1987 is the year Doustiak Zipraer was born.", "subject": "Doustiak Zipraer", "relation": "birth_year", "object": "1987"}
+{"seq": 706, "day": 18, "text": "By trade, Gedon Gliatho is a lighthouse keeper.", "subject": "Gedon Gliatho", "relation": "role", "object": "lighthouse keeper"}
+{"seq": 707, "day": 18, "text": "The flagship product of Kriabir Holdings is Krialax-5.", "subject": "Kriabir Holdings", "relation": "product", "object": "Krialax-5"}
+{"seq": 708, "day": 18, "text": "Truras Roukia resides in Diavialox.", "subject": null, "relation": null, "object": null}
+{"seq": 709, "day": 18, "text": "Taezhian Dynamics is headquartered in Moukaepreth.", "subject": "Taezhian Dynamics", "relation": "hq", "object": "Moukaepreth"}
+{"seq": 710, "day": 18, "text": "Tadou Systems employs Gavuth Shopoth.", "subject": null, "relation": null, "object": null}
+{"seq": 711, "day": 18, "text": "Visia Vaefou works at Truzhial Labs.", "subject": "Visia Vaefou", "relation": "employer", "object": "Truzhial Labs"}
+{"seq": 712, "day": 19, "text": "The flagship product of Pugou Holdings is Bromiar-74.", "subject": "Pugou Holdings", "relation": "product", "object": "Bromiar-74"}
+{"seq": 713, "day": 19, "text": "Krianu Krenul's occupation is clock repairer.", "subject": "Krianu Krenul", "relation": "role", "object": "clock repairer"}
+{"seq": 714, "day": 19, "text": "Thouzial Pepras came into the world in 1986.", "subject": null, "relation": null, "object": null}
+{"seq": 715, "day": 19, "text": "The headquarters of Pugou Holdings are in Brethiakiar.", "subject": "Pugou Holdings", "relation": "hq", "object": "Brethiakiar"}
+{"seq": 716, "day": 19, "text": "Petriar Poprour lives in Siakroufias.", "subject": "Petriar Poprour", "relation": "home_city", "object": "Siakroufias"}
+{"seq": 717, "day": 19, "text": "1989 is the year Petriar Poprour was born.", "subject": "Petriar Poprour", "relation": "birth_year", "object": "1989"}
+{"seq": 718, "day": 19, "text": "Moustok Dynamics makes a product called Brodruth-44.", "subject": "Moustok Dynamics", "relation": "product", "object": "Brodruth-44"}
+{"seq": 719, "day": 19, "text": "The flagship product of Nozhax Industries is Fitrous-9.", "subject": "Nozhax Industries", "relation": "product", "object": "Fitrous-9"}
+{"seq": 720, "day": 19, "text": "Shikouth Systems makes a product called Faebrax-3.", "subject": "Shikouth Systems", "relation": "product", "object": "Faebrax-3"}
+{"seq": 721, "day": 19, "text": "The headquarters of Nozhax Industries are in Ditralin.", "subject": "Nozhax Industries", "relation": "hq", "object": "Ditralin"}
+{"seq": 722, "day": 19, "text": "Neproul Soukoul is on the staff of Sovouth Industries.", "subject": "Neproul Soukoul", "relation": "employer", "object": "Sovouth Industries"}
+{"seq": 723, "day": 19, "text": "Krianu Krenul was born in 1962.", "subject": "Krianu Krenul", "relation": "birth_year", "object": "1962"}
+{"seq": 724, "day": 19, "text": "Krianu Krenul works at Krethes Corp.", "subject": "Krianu Krenul", "relation": "employer", "object": "Krethes Corp"}
+{"seq": 725, "day": 19, "text": "Krethes Corp employs Brothias Prakul.", "subject": "Krethes Corp", "relation": "employer", "object": "Brothias Prakul"}
+{"seq": 726, "day": 19, "text": "Shoupax Kriabrex is the CEO of Nozhax Industries.", "subject": "Shoupax Kriabrex", "relation": "ceo", "object": "Nozhax Industries"}
+{"seq": 727, "day": 19, "text": "Fekaem Industries employs Thaebrol Stouson.", "subject": null, "relation": null, "object": null}
+{"seq": 728, "day": 19, "text": "Dostael Gluzhus lives in Sogaetaem.", "subject": "Dostael Gluzhus", "relation": "home_city", "object": "Sogaetaem"}
+{"seq": 729, "day": 19, "text": "Pugou Holdings is led by its chief executive, Thirak Padres.", "subject": "Pugou Holdings", "relation": "ceo", "object": "Thirak Padres"}
+{"seq": 730, "day": 19, "text": "Petriar Poprour is on the staff of Zhomox Corp.", "subject": "Petriar Poprour", "relation": "employer", "object": "Zhomox Corp"}
+{"seq": 731, "day": 19, "text": "Prabreth Bula is on the staff of Niamem Works.", "subject": "Prabreth Bula", "relation": "employer", "object": "Niamem Works"}
+{"seq": 732, "day": 19, "text": "Sulavis is the home city of Lamer Vitous.", "subject": "Lamer Vitous", "relation": "home_city", "object": "Sulavis"}
+{"seq": 733, "day": 19, "text": "Nozhax Industries was founded in 1939.", "subject": "Nozhax Industries", "relation": "founded", "object": "1939"}
+{"seq": 734, "day": 19, "text": "Gloudrur Noubak is on the staff of Sovouth Industries.", "subject": "Gloudrur Noubak", "relation": "employer", "object": "Sovouth Industries"}
+{"seq": 735, "day": 19, "text": "Lamer Vitous was born in 1958.", "subject": "Lamer Vitous", "relation": "birth_year", "object": "1958"}
+{"seq": 736, "day": 19, "text": "1960 is the year Thaebrol Stouson was born.", "subject": "Thaebrol Stouson", "relation": "birth_year", "object": "1960"}
+{"seq": 737, "day": 19, "text": "Krianu Krenul resides in Gefosol.", "subject": null, "relation": null, "object": null}
+{"seq": 738, "day": 19, "text": "Brothias Prakul resides in Pruzhiafoux.", "subject": "Brothias Prakul", "relation": "home_city", "object": "Pruzhiafoux"}
+{"seq": 739, "day": 19, "text": "Thaebrol Stouson's occupation is locksmith.", "subject": "Thaebrol Stouson", "relation": "role", "object": "locksmith"}
+{"seq": 740, "day": 19, "text": "Brothias Prakul works as a cartographer.", "subject": "Brothias Prakul", "relation": "role", "object": "cartographer"}
+{"seq": 741, "day": 19, "text": "Rodriax Krozal works at Touprus Works.", "subject": "Rodriax Krozal", "relation": "employer", "object": "Touprus Works"}
+{"seq": 742, "day": 19, "text": "Lamer Vitous is on the staff of Drezhaem Systems.", "subject": "Lamer Vitous", "relation": "employer", "object": "Drezhaem Systems"}
+{"seq": 743, "day": 19, "text": "The founding year of Pugou Holdings is 1980.", "subject": "Pugou Holdings", "relation": "founded", "object": "1980"}
+{"seq": 744, "day": 19, "text": "Moustok Dynamics is headquartered in Sutrifak.", "subject": "Moustok Dynamics", "relation": "hq", "object": "Sutrifak"}
+{"seq": 745, "day": 19, "text": "Thaebrol Stouson resides in Giadrianur.", "subject": "Thaebrol Stouson", "relation": "home_city", "object": "Giadrianur"}
+{"seq": 746, "day": 19, "text": "By trade, Lamer Vitous is a weaver.", "subject": "Lamer Vitous", "relation": "role", "object": "weaver"}
+{"seq": 747, "day": 19, "text": "Biamir Zianouk is the CEO of Moustok Dynamics.", "subject": "Biamir Zianouk", "relation": "ceo", "object": "Moustok Dynamics"}
+{"seq": 748, "day": 19, "text": "Fadar Dynamics began operating in 1959.", "subject": "Fadar Dynamics", "relation": "founded", "object": "1959"}
+{"seq": 749, "day": 19, "text": "Droupretok is the home city of Saefix Krodrir.", "subject": "Droupretok", "relation": "home_city", "object": "Saefix Krodrir"}
+{"seq": 750, "day": 19, "text": "By trade, Petriar Poprour is a bell ringer.", "subject": "Petriar Poprour", "relation": "role", "object": "bell ringer"}
+{"seq": 751, "day": 19, "text": "Brothias Prakul was born in 1994.", "subject": "Brothias Prakul", "relation": "birth_year", "object": "1994"}
+{"seq": 752, "day": 19, "text": "Moustok Dynamics was founded in 1927.", "subject": "Moustok Dynamics", "relation": "founded", "object": "1927"}
+{"seq": 753, "day": 20, "text": "Prumoth Industries began operating in 1913.", "subject": "Prumoth Industries", "relation": "founded", "object": "1913"}
+{"seq": 754, "day": 20, "text": "Tropuk Zhusheth's occupation is lighthouse keeper.", "subject": "Tropuk Zhusheth", "relation": "role", "object": "lighthouse keeper"}
+{"seq": 755, "day": 20, "text": "Giabi Gadae was born in 1981.", "subject": "Giabi Gadae", "relation": "birth_year", "object": "1981"}
+{"seq": 756, "day": 20, "text": "Vaglin Sosha came into the world in 1980.", "subject": "Vaglin Sosha", "relation": "birth_year", "object": "1980"}
+{"seq": 757, "day": 20, "text": "1998 is the year Dridrak Douriax was born.", "subject": "Dridrak Douriax", "relation": "birth_year", "object": "1998"}
+{"seq": 758, "day": 20, "text": "1956 is the year Sturian Trumex was born.", "subject": "Sturian Trumex", "relation": "birth_year", "object": "1956"}
+{"seq": 759, "day": 20, "text": "Fadar Dynamics employs Giabi Gadae.", "subject": null, "relation": null, "object": null}
+{"seq": 760, "day": 20, "text": "Krutraek Miaval is on the staff of Trugour Labs.", "subject": "Krutraek Miaval", "relation": "employer", "object": "Trugour Labs"}
+{"seq": 761, "day": 20, "text": "Thumum Corp is led by its chief executive, Biamir Zianouk.", "subject": "Thumum Corp", "relation": "ceo", "object": "Biamir Zianouk"}
+{"seq": 762, "day": 20, "text": "Sturian Trumex works as a glassblower.", "subject": "Sturian Trumex", "relation": "role", "object": "glassblower"}
+{"seq": 763, "day": 20, "text": "Zaethor Vutux's occupation is harbor pilot.", "subject": "Zaethor Vutux", "relation": "role", "object": "harbor pilot"}
+{"seq": 764, "day": 20, "text": "Zaethor Vutux lives in Staekashouth.", "subject": null, "relation": null, "object": null}
+{"seq": 765, "day": 20, "text": "The headquarters of Maezoth Holdings are in Maedriabrik.", "subject": "Maezoth Holdings", "relation": "hq", "object": "Maedriabrik"}
+{"seq": 766, "day": 20, "text": "Thaetrek Glabas works at Nozhax Industries.", "subject": null, "relation": null, "object": null}
+{"seq": 767, "day": 20, "text": "Siakroufias is the home city of Dozhouth Zubem.", "subject": "Siakroufias", "relation": "home_city", "object": "Dozhouth Zubem"}
+{"seq": 768, "day": 20, "text": "By trade, Krutraek Miaval is a salt trader.", "subject": "Krutraek Miaval", "relation": "role", "object": "salt trader"}
+{"seq": 769, "day": 20, "text": "Krethes Corp employs Sturian Trumex.", "subject": "Krethes Corp", "relation": "employer", "object": "Sturian Trumex"}
+{"seq": 770, "day": 20, "text": "Tropuk Zhusheth is on the staff of Vaefim Corp.", "subject": "Tropuk Zhusheth", "relation": "employer", "object": "Vaefim Corp"}
+{"seq": 771, "day": 20, "text": "Fugoukrouth is the home city of Sturian Trumex.", "subject": "Fugoukrouth", "relation": "home_city", "object": "Sturian Trumex"}
+{"seq": 772, "day": 20, "text": "Braezhour Gliaprith works as a rope walker.", "subject": "Braezhour Gliaprith", "relation": "role", "object": "rope walker"}
+{"seq": 773, "day": 20, "text": "Gigir Holdings began operating in 1994.", "subject": "Gigir Holdings", "relation": "founded", "object": "1994"}
+{"seq": 774, "day": 20, "text": "Zaethor Vutux works at Tousian Works.", "subject": "Zaethor Vutux", "relation": "employer", "object": "Tousian Works"}
+{"seq": 775, "day": 20, "text": "Gefosol is the home city of Giabi Gadae.", "subject": "Gefosol", "relation": "home_city", "object": "Giabi Gadae"}
+{"seq": 776, "day": 20, "text": "Thumum Corp was founded in 1980.", "subject": "Thumum Corp", "relation": "founded", "object": "1980"}
+{"seq": 777, "day": 20, "text": "Thirak Padres is the CEO of Fadar Dynamics.", "subject": "Thirak Padres", "relation": "ceo", "object": "Fadar Dynamics"}
+{"seq": 778, "day": 20, "text": "Maezoth Holdings was founded in 1903.", "subject": "Maezoth Holdings", "relation": "founded", "object": "1903"}
+{"seq": 779, "day": 20, "text": "Foupiashos is the home city of Tropuk Zhusheth.", "subject": "Foupiashos", "relation": "home_city", "object": "Tropuk Zhusheth"}
+{"seq": 780, "day": 20, "text": "Fugoukrouth is the home city of Kashun Thonith.", "subject": "Fugoukrouth", "relation": "home_city", "object": "Kashun Thonith"}
+{"seq": 781, "day": 20, "text": "1965 is the year Kelith Drizhar was born.", "subject": "Kelith Drizhar", "relation": "birth_year", "object": "1965"}
+{"seq": 782, "day": 20, "text": "Dozhouth Zubem came into the world in 1963.", "subject": "Dozhouth Zubem", "relation": "birth_year", "object": "1963"}
+{"seq": 783, "day": 20, "text": "Thumum Corp is headquartered in Piabouglou.", "subject": "Thumum Corp", "relation": "hq", "object": "Piabouglou"}
+{"seq": 784, "day": 20, "text": "Thiapras Works employs Prokriam Foruth.", "subject": "Thiapras Works", "relation": "employer", "object": "Prokriam Foruth"}
+{"seq": 785, "day": 20, "text": "Naethoul Corp makes a product called Lozael-74.", "subject": null, "relation": null, "object": null}
+{"seq": 786, "day": 20, "text": "The founding year of Zoziath Holdings is 1940.", "subject": "Zoziath Holdings", "relation": "founded", "object": "1940"}
+{"seq": 787, "day": 20, "text": "Dozhouth Zubem works as a falconer.", "subject": "Dozhouth Zubem", "relation": "role", "object": "falconer"}
+{"seq": 788, "day": 20, "text": "Kefouroth is the home city of Thaetrek Glabas.", "subject": "Kefouroth", "relation": "home_city", "object": "Thaetrek Glabas"}
+{"seq": 789, "day": 20, "text": "Krutraek Miaval was born in 1964.", "subject": "Krutraek Miaval", "relation": "birth_year", "object": "1964"}
+{"seq": 790, "day": 20, "text": "Krutraek Miaval resides in Fugoukrouth.", "subject": null, "relation": null, "object": null}
+{"seq": 791, "day": 20, "text": "Zaethor Vutux was born in 1979.", "subject": "Zaethor Vutux", "relation": "birth_year", "object": "1979"}
+{"seq": 792, "day": 20, "text": "Giabi Gadae works as a clock repairer.", "subject": "Giabi Gadae", "relation": "role", "object": "clock repairer"}
+{"seq": 793, "day": 20, "text": "Thumum Corp is best known for Trupak-17.", "subject": "Thumum Corp", "relation": "role", "object": "Trupak-17"}
+{"seq": 794, "day": 20, "text": "Naethoul Corp has its main office in Broukraekaes.", "subject": "Naethoul Corp", "relation": "employer", "object": "Broukraekaes"}
+{"seq": 795, "day": 20, "text": "Gigir Holdings employs Dozhouth Zubem.", "subject": "Gigir Holdings", "relation": "role", "object": "Dozhouth Zubem"}
+{"seq": 796, "day": 20, "text": "Dridrak Douriax lives in Fugoukrouth.", "subject": null, "relation": null, "object": null}
+{"seq": 797, "day": 20, "text": "Naethoul Corp began operating in 1971.", "subject": "Naethoul Corp", "relation": "founded", "object": "1971"}
+{"seq": 798, "day": 20, "text": "Maezoth Holdings makes a product called Pridi-86.", "subject": "Maezoth Holdings", "relation": "product", "object": "Pridi-86"}
+{"seq": 799, "day": 20, "text": "Dridrak Douriax works at Drezhaem Systems.", "subject": "Dridrak Douriax", "relation": "employer", "object": "Drezhaem Systems"}
+{"seq": 800, "day": 20, "text": "Zoziath Holdings is headquartered in Fotouvous.", "subject": "Zoziath Holdings", "relation": "hq", "object": "Fotouvous"}
+{"seq": 801, "day": 20, "text": "1994 is the year Tropuk Zhusheth was born.", "subject": "Tropuk Zhusheth", "relation": "birth_year", "object": "1994"}
+{"seq": 802, "day": 20, "text": "Dridrak Douriax's occupation is seed broker.", "subject": "Dridrak Douriax", "relation": "role", "object": "seed broker"}
+{"seq": 803, "day": 21, "text": "Goupraen Mikrith was born in 1973.", "subject": "Goupraen Mikrith", "relation": "birth_year", "object": "1973"}
+{"seq": 804, "day": 21, "text": "1995 is the year Nuzhaer Proglim was born.", "subject": "Nuzhaer Proglim", "relation": "birth_year", "object": "1995"}
+{"seq": 805, "day": 21, "text": "Petriar Poprour works at Traebraer Works.", "subject": "Petriar Poprour", "relation": "employer", "object": "Traebraer Works"}
+{"seq": 806, "day": 21, "text": "1978 is the year Gisteth Trevith was born.", "subject": "Gisteth Trevith", "relation": "birth_year", "object": "1978"}
+{"seq": 807, "day": 21, "text": "Drival Holdings employs Fiprou Nunal.", "subject": "Drival Holdings", "relation": "employer", "object": "Fiprou Nunal"}
+{"seq": 808, "day": 21, "text": "Naedaeth Douglaes came into the world in 1983.", "subject": "Naedaeth Douglaes", "relation": "birth_year", "object": "1983"}
+{"seq": 809, "day": 21, "text": "Didrun Tithiax lives in Gefosol.", "subject": "Didrun Tithiax", "relation": "home_city", "object": "Gefosol"}
+{"seq": 810, "day": 21, "text": "Gisteth Trevith works as a lighthouse keeper.", "subject": "Gisteth Trevith", "relation": "role", "object": "lighthouse keeper"}
+{"seq": 811, "day": 21, "text": "Giakri Works was founded in 1900.", "subject": "Giakri Works", "relation": "founded", "object": "1900"}
+{"seq": 812, "day": 21, "text": "Zhushaes Labs began operating in 2001.", "subject": "Zhushaes Labs", "relation": "founded", "object": "2001"}
+{"seq": 813, "day": 21, "text": "Naedaeth Douglaes works at Giakri Works.", "subject": "Naedaeth Douglaes", "relation": "employer", "object": "Giakri Works"}
+{"seq": 814, "day": 21, "text": "Zubrax Works employs Gisteth Trevith.", "subject": null, "relation": null, "object": null}
+{"seq": 815, "day": 21, "text": "Gisteth Trevith resides in Kefouroth.", "subject": null, "relation": null, "object": null}
+{"seq": 816, "day": 21, "text": "The head of Zhushaes Labs is Paeglaes Gishul.", "subject": null, "relation": null, "object": null}
+{"seq": 817, "day": 21, "text": "By trade, Fiprou Nunal is a glassblower.", "subject": "Fiprou Nunal", "relation": "role", "object": "glassblower"}
+{"seq": 818, "day": 21, "text": "Thumum Corp is headquartered in Fugoukrouth.", "subject": "Thumum Corp", "relation": "hq", "object": "Fugoukrouth"}
+{"seq": 819, "day": 21, "text": "Giakri Works is headquartered in Piabouglou.", "subject": "Giakri Works", "relation": "employer", "object": "Piabouglou"}
+{"seq": 820, "day": 21, "text": "Sogaetaem is the home city of Nuzhaer Proglim.", "subject": "Sogaetaem", "relation": "home_city", "object": "Nuzhaer Proglim"}
+{"seq": 821, "day": 21, "text": "Naedaeth Douglaes resides in Soubezhex.", "subject": null, "relation": null, "object": null}
+{"seq": 822, "day": 21, "text": "Kani Routre is on the staff of Fialouk Systems.", "subject": "Kani Routre", "relation": "employer", "object": "Fialouk Systems"}
+{"seq": 823, "day": 21, "text": "Giakri Works is led by its chief executive, Stiasim Taefous.", "subject": "Giakri Works", "relation": "ceo", "object": "Stiasim Taefous"}
+{"seq": 824, "day": 21, "text": "Naedaeth Douglaes's occupation is salt trader.", "subject": "Naedaeth Douglaes", "relation": "role", "object": "salt trader"}
+{"seq": 825, "day": 21, "text": "Fiprou Nunal came into the world in 1973.", "subject": "Fiprou Nunal", "relation": "birth_year", "object": "1973"}
+{"seq": 826, "day": 21, "text": "Nozhax Industries began operating in 1906.", "subject": "Nozhax Industries", "relation": "founded", "object": "1906"}
+{"seq": 827, "day": 21, "text": "Zhushaes Labs has its main office in Fevutis.", "subject": "Zhushaes Labs", "relation": "employer", "object": "Fevutis"}
+{"seq": 828, "day": 21, "text": "Goupraen Mikrith lives in Gleliage.", "subject": null, "relation": null, "object": null}
+{"seq": 829, "day": 21, "text": "Zaethor Vutux lives in Pougafam.", "subject": null, "relation": null, "object": null}
+{"seq": 830, "day": 21, "text": "Giakri Works is best known for Brefaer-4.", "subject": "Giakri Works", "relation": "role", "object": "Brefaer-4"}
+{"seq": 831, "day": 21, "text": "Miafam Dynamics has its main office in Suproudrir.", "subject": "Miafam Dynamics", "relation": "employer", "object": "Suproudrir"}
+{"seq": 832, "day": 21, "text": "Zhushaes Labs is best known for Titrin-19.", "subject": "Zhushaes Labs", "relation": "role", "object": "Titrin-19"}
+{"seq": 833, "day": 21, "text": "Tousian Works employs Nuzhaer Proglim.", "subject": "Tousian Works", "relation": "employer", "object": "Nuzhaer Proglim"}
+{"seq": 834, "day": 21, "text": "Kani Routre's occupation is seed broker.", "subject": "Kani Routre", "relation": "role", "object": "seed broker"}
+{"seq": 835, "day": 21, "text": "Goupraen Mikrith's occupation is beekeeper.", "subject": "Goupraen Mikrith", "relation": "role", "object": "beekeeper"}
+{"seq": 836, "day": 21, "text": "Miatiase is the home city of Kani Routre.", "subject": "Miatiase", "relation": "home_city", "object": "Kani Routre"}
+{"seq": 837, "day": 21, "text": "Nuzhaer Proglim's occupation is kiln operator.", "subject": "Nuzhaer Proglim", "relation": "role", "object": "kiln operator"}
+{"seq": 838, "day": 21, "text": "Traebraer Works employs Goupraen Mikrith.", "subject": null, "relation": null, "object": null}
+{"seq": 839, "day": 21, "text": "Fiprou Nunal resides in Broukraekaes.", "subject": null, "relation": null, "object": null}
+{"seq": 840, "day": 21, "text": "Zaeshin Staemeth resides in Faebiazhul.", "subject": null, "relation": null, "object": null}
+{"seq": 841, "day": 22, "text": "Glekral Gizhaes works as a salt trader.", "subject": "Glekral Gizhaes", "relation": "role", "object": "salt trader"}
+{"seq": 842, "day": 22, "text": "Proglak Krouthok was born in 1966.", "subject": "Proglak Krouthok", "relation": "birth_year", "object": "1966"}
+{"seq": 843, "day": 22, "text": "Treproth Deshis lives in Suproudrir.", "subject": null, "relation": null, "object": null}
+{"seq": 844, "day": 22, "text": "Gakraen Industries is best known for Mouviath-87.", "subject": "Gakraen Industries", "relation": "role", "object": "Mouviath-87"}
+{"seq": 845, "day": 22, "text": "Nibrar Paebaeth was born in 1995.", "subject": "Nibrar Paebaeth", "relation": "birth_year", "object": "1995"}
+{"seq": 846, "day": 22, "text": "Moukaepreth is the home city of Nibrar Paebaeth.", "subject": "Moukaepreth", "relation": "home_city", "object": "Nibrar Paebaeth"}
+{"seq": 847, "day": 22, "text": "Tadou Systems began operating in 1904.", "subject": "Tadou Systems", "relation": "founded", "object": "1904"}
+{"seq": 848, "day": 22, "text": "The head of Kraethun Systems is Kaedror Thopom.", "subject": "Kraethun Systems", "relation": "role", "object": "head of..."}
+{"seq": 849, "day": 22, "text": "Nibrar Paebaeth works at Prumoth Industries.", "subject": "Nibrar Paebaeth", "relation": "employer", "object": "Prumoth Industries"}
+{"seq": 850, "day": 22, "text": "Foupiashos is the home city of Drevol Moufan.", "subject": "Foupiashos", "relation": "home_city", "object": "Drevol Moufan"}
+{"seq": 851, "day": 22, "text": "Treproth Deshis works at Bouthus Systems.", "subject": null, "relation": null, "object": null}
+{"seq": 852, "day": 22, "text": "Sturaex Zhaepu works at Niamem Works.", "subject": "Sturaex Zhaepu", "relation": "employer", "object": "Niamem Works"}
+{"seq": 853, "day": 22, "text": "The founding year of Kraethun Systems is 1915.", "subject": "Kraethun Systems", "relation": "founded", "object": "1915"}
+{"seq": 854, "day": 22, "text": "Drevol Moufan's occupation is salt trader.", "subject": "Drevol Moufan", "relation": "role", "object": "salt trader"}
+{"seq": 855, "day": 22, "text": "Gakraen Industries is headquartered in Giadrianur.", "subject": "Gakraen Industries", "relation": "hq", "object": "Giadrianur"}
+{"seq": 856, "day": 22, "text": "Kraethun Systems is best known for Prouzhes-71.", "subject": "Kraethun Systems", "relation": "product", "object": "Prouzhes-71"}
+{"seq": 857, "day": 22, "text": "Proglak Krouthok works at Thiapras Works.", "subject": null, "relation": null, "object": null}
+{"seq": 858, "day": 22, "text": "Ditralin is the home city of Proglak Krouthok.", "subject": "Ditralin", "relation": "home_city", "object": "Proglak Krouthok"}
+{"seq": 859, "day": 22, "text": "1974 is the year Treproth Deshis was born.", "subject": "Treproth Deshis", "relation": "birth_year", "object": "1974"}
+{"seq": 860, "day": 22, "text": "Nibrar Paebaeth works as a rope walker.", "subject": "Nibrar Paebaeth", "relation": "role", "object": "rope walker"}
+{"seq": 861, "day": 22, "text": "The headquarters of Kraethun Systems are in Kefouroth.", "subject": "Kraethun Systems", "relation": "hq", "object": "Kefouroth"}
+{"seq": 862, "day": 22, "text": "Staekashouth is the home city of Thirak Padres.", "subject": "Staekashouth", "relation": "home_city", "object": "Thirak Padres"}
+{"seq": 863, "day": 22, "text": "Treproth Deshis's occupation is salt trader.", "subject": "Treproth Deshis", "relation": "role", "object": "salt trader"}
+{"seq": 864, "day": 22, "text": "Proglak Krouthok works as a stonemason.", "subject": "Proglak Krouthok", "relation": "role", "object": "stonemason"}
+{"seq": 865, "day": 22, "text": "Guvias Tousael's occupation is cheesemaker.", "subject": "Guvias Tousael", "relation": "role", "object": "cheesemaker"}
+{"seq": 866, "day": 22, "text": "Kani Routre is the CEO of Gakraen Industries.", "subject": "Kani Routre", "relation": "ceo", "object": "Gakraen Industries"}
+{"seq": 867, "day": 22, "text": "The founding year of Gakraen Industries is 1903.", "subject": "Gakraen Industries", "relation": "founded", "object": "1903"}
+{"seq": 868, "day": 22, "text": "Drevol Moufan was born in 1976.", "subject": "Drevol Moufan", "relation": "birth_year", "object": "1976"}
+{"seq": 869, "day": 22, "text": "Drevol Moufan is on the staff of Siastu Dynamics.", "subject": "Drevol Moufan", "relation": "employer", "object": "Siastu Dynamics"}
+{"seq": 870, "day": 23, "text": "Tadou Systems employs Votak Thoufiar.", "subject": null, "relation": null, "object": null}
+{"seq": 871, "day": 23, "text": "1996 is the year Siavouth Zoduk was born.", "subject": "Siavouth Zoduk", "relation": "birth_year", "object": "1996"}
+{"seq": 872, "day": 23, "text": "Krama Works has its main office in Sogaetaem.", "subject": "Krama Works", "relation": "employer", "object": "Sogaetaem"}
+{"seq": 873, "day": 23, "text": "1966 is the year Kipian Kodrix was born.", "subject": "Kipian Kodrix", "relation": "birth_year", "object": "1966"}
+{"seq": 874, "day": 23, "text": "Votak Thoufiar's occupation is falconer.", "subject": "Votak Thoufiar", "relation": "role", "object": "falconer"}
+{"seq": 875, "day": 23, "text": "Gakraen Industries employs Lostous Loumael.", "subject": null, "relation": null, "object": null}
+{"seq": 876, "day": 23, "text": "Votak Thoufiar came into the world in 1987.", "subject": null, "relation": null, "object": null}
+{"seq": 877, "day": 23, "text": "Lostous Loumael resides in Sutrifak.", "subject": null, "relation": null, "object": null}
+{"seq": 878, "day": 23, "text": "Neproul Soukoul was born in 1996.", "subject": "Neproul Soukoul", "relation": "birth_year", "object": "1996"}
+{"seq": 879, "day": 23, "text": "Kipian Kodrix lives in Thotriatiax.", "subject": null, "relation": null, "object": null}
+{"seq": 880, "day": 23, "text": "Giabi Gadae works as a lighthouse keeper.", "subject": "Giabi Gadae", "relation": "role", "object": "lighthouse keeper"}
+{"seq": 881, "day": 23, "text": "Siavouth Zoduk works at Glaglial Systems.", "subject": null, "relation": null, "object": null}
+{"seq": 882, "day": 23, "text": "Votak Thoufiar resides in Gakrepul.", "subject": null, "relation": null, "object": null}
+{"seq": 883, "day": 23, "text": "Roshiak Theglim works as a seed broker.", "subject": null, "relation": null, "object": null}
+{"seq": 884, "day": 23, "text": "Lostous Loumael works as a tea taster.", "subject": "Lostous Loumael", "relation": "role", "object": "tea taster"}
+{"seq": 885, "day": 23, "text": "Fialouk Systems has its main office in Poubrustiax.", "subject": "Fialouk Systems", "relation": "employer", "object": "Poubrustiax"}
+{"seq": 886, "day": 23, "text": "Prabreth Bula's occupation is kiln operator.", "subject": "Prabreth Bula", "relation": "role", "object": "kiln operator"}
+{"seq": 887, "day": 23, "text": "Broutian Saeme is the CEO of Matoun Industries.", "subject": "Broutian Saeme", "relation": "ceo", "object": "Matoun Industries"}
+{"seq": 888, "day": 23, "text": "The head of Krama Works is Meveth Miamu.", "subject": "Krama Works", "relation": "role", "object": "head of..."}
+{"seq": 889, "day": 23, "text": "Kipian Kodrix's occupation is cheesemaker.", "subject": "Kipian Kodrix", "relation": "role", "object": "cheesemaker"}
+{"seq": 890, "day": 23, "text": "The flagship product of Kriasou Dynamics is Tiadroth-89.", "subject": "Kriasou Dynamics", "relation": "product", "object": "Tiadroth-89"}
+{"seq": 891, "day": 23, "text": "Dritol Supo is on the staff of Prumoth Industries.", "subject": "Dritol Supo", "relation": "employer", "object": "Prumoth Industries"}
+{"seq": 892, "day": 23, "text": "Krama Works makes a product called Troukren-25.", "subject": "Krama Works", "relation": "employer", "object": "Troukren-25"}
+{"seq": 893, "day": 23, "text": "Matoun Industries employs Kipian Kodrix.", "subject": null, "relation": null, "object": null}
+{"seq": 894, "day": 23, "text": "Matoun Industries is best known for Thazek-6.", "subject": "Matoun Industries", "relation": "product", "object": "Thazek-6"}
+{"seq": 895, "day": 23, "text": "Matoun Industries was founded in 1979.", "subject": "Matoun Industries", "relation": "founded", "object": "1979"}
+{"seq": 896, "day": 23, "text": "Dritol Supo works as a net mender.", "subject": "Dritol Supo", "relation": "role", "object": "net mender"}
+{"seq": 897, "day": 23, "text": "Siavouth Zoduk lives in Shourupraex.", "subject": null, "relation": null, "object": null}
+{"seq": 898, "day": 23, "text": "Dritol Supo resides in Baebroushak.", "subject": null, "relation": null, "object": null}
+{"seq": 899, "day": 23, "text": "Matoun Industries is headquartered in Pougafam.", "subject": "Matoun Industries", "relation": "employer", "object": "Pougafam"}
+{"seq": 900, "day": 23, "text": "1969 is the year Lostous Loumael was born.", "subject": "Lostous Loumael", "relation": "birth_year", "object": "1969"}
+{"seq": 901, "day": 23, "text": "Krama Works began operating in 1975.", "subject": "Krama Works", "relation": "employer", "object": "Krama Works"}
+{"seq": 902, "day": 23, "text": "By trade, Siavouth Zoduk is a stonemason.", "subject": "Siavouth Zoduk", "relation": "role", "object": "stonemason"}
+{"seq": 903, "day": 23, "text": "Dritol Supo came into the world in 1954.", "subject": "Dritol Supo", "relation": "birth_year", "object": "1954"}
+{"seq": 904, "day": 24, "text": "Vabro Traekrias works at Gigir Holdings.", "subject": "Vabro Traekrias", "relation": "employer", "object": "Gigir Holdings"}
+{"seq": 905, "day": 24, "text": "The head of Shikouth Systems is Daekur Pronen.", "subject": "Shikouth Systems", "relation": "role", "object": "head of..."}
+{"seq": 906, "day": 24, "text": "Vamun Holdings has its main office in Bethoves.", "subject": "Vamun Holdings", "relation": "employer", "object": "Bethoves"}
+{"seq": 907, "day": 24, "text": "The head of Gloumul Holdings is Doustiak Zipraer.", "subject": null, "relation": null, "object": null}
+{"seq": 908, "day": 24, "text": "Shaezaes Stastex resides in Gefosol.", "subject": null, "relation": null, "object": null}
+{"seq": 909, "day": 24, "text": "Vabro Traekrias lives in Baebroushak.", "subject": null, "relation": null, "object": null}
+{"seq": 910, "day": 24, "text": "1966 is the year Feziak Drefith was born.", "subject": "Feziak Drefith", "relation": "birth_year", "object": "1966"}
+{"seq": 911, "day": 24, "text": "The head of Vamun Holdings is Dozhouth Zubem.", "subject": null, "relation": null, "object": null}
+{"seq": 912, "day": 24, "text": "Vamun Holdings is best known for Thigoul-40.", "subject": "Vamun Holdings", "relation": "product", "object": "Thigoul-40"}
+{"seq": 913, "day": 24, "text": "Shaezaes Stastex is on the staff of Fadar Dynamics.", "subject": "Shaezaes Stastex", "relation": "employer", "object": "Fadar Dynamics"}
+{"seq": 914, "day": 24, "text": "The flagship product of Gloumul Holdings is Rasaes-57.", "subject": "Gloumul Holdings", "relation": "product", "object": "Rasaes-57"}
+{"seq": 915, "day": 24, "text": "Feziak Drefith works as a rope walker.", "subject": "Feziak Drefith", "relation": "role", "object": "rope walker"}
+{"seq": 916, "day": 24, "text": "By trade, Nibrar Paebaeth is a violin maker.", "subject": "Nibrar Paebaeth", "relation": "role", "object": "violin maker"}
+{"seq": 917, "day": 24, "text": "Vamun Holdings was founded in 1904.", "subject": "Vamun Holdings", "relation": "founded", "object": "1904"}
+{"seq": 918, "day": 24, "text": "Feziak Drefith resides in Sogaetaem.", "subject": null, "relation": null, "object": null}
+{"seq": 919, "day": 24, "text": "Vabro Traekrias was born in 1973.", "subject": "Vabro Traekrias", "relation": "birth_year", "object": "1973"}
+{"seq": 920, "day": 24, "text": "Gloumul Holdings began operating in 1913.", "subject": "Gloumul Holdings", "relation": "founded", "object": "1913"}
+{"seq": 921, "day": 24, "text": "By trade, Vabro Traekrias is a stonemason.", "subject": "Vabro Traekrias", "relation": "role", "object": "stonemason"}
+{"seq": 922, "day": 24, "text": "The headquarters of Gloumul Holdings are in Thipebran.", "subject": "Gloumul Holdings", "relation": "hq", "object": "Thipebran"}
+{"seq": 923, "day": 24, "text": "Feziak Drefith works at Naelur Corp.", "subject": "Feziak Drefith", "relation": "employer", "object": "Naelur Corp"}
+{"seq": 924, "day": 24, "text": "Vuvek Laepria came into the world in 1991.", "subject": null, "relation": null, "object": null}
+{"seq": 925, "day": 24, "text": "Vaefim Corp has its main office in Suproudrir.", "subject": "Vaefim Corp", "relation": "employer", "object": "Suproudrir"}
+{"seq": 926, "day": 25, "text": "By trade, Gibian Praeshin is a bell ringer.", "subject": "Gibian Praeshin", "relation": "role", "object": "bell ringer"}
+{"seq": 927, "day": 25, "text": "Vabro Traekrias is on the staff of Zhomox Corp.", "subject": "Vabro Traekrias", "relation": "employer", "object": "Zhomox Corp"}
+{"seq": 928, "day": 25, "text": "Dishak Triatias lives in Poubrustiax.", "subject": null, "relation": null, "object": null}
+{"seq": 929, "day": 25, "text": "Lebex Gliagliak resides in Moukaepreth.", "subject": null, "relation": null, "object": null}
+{"seq": 930, "day": 25, "text": "Gibian Praeshin is on the staff of Vaefim Corp.", "subject": "Gibian Praeshin", "relation": "employer", "object": "Vaefim Corp"}
+{"seq": 931, "day": 25, "text": "Rithiath Duzor resides in Baebroushak.", "subject": null, "relation": null, "object": null}
+{"seq": 932, "day": 25, "text": "Risum Mobraek works at Kriabir Holdings.", "subject": "Risum Mobraek", "relation": "employer", "object": "Kriabir Holdings"}
+{"seq": 933, "day": 25, "text": "By trade, Rithiath Duzor is a tea taster.", "subject": "Rithiath Duzor", "relation": "role", "object": "tea taster"}
+{"seq": 934, "day": 25, "text": "Loubra Kouze is on the staff of Pouprar Systems.", "subject": "Loubra Kouze", "relation": "employer", "object": "Pouprar Systems"}
+{"seq": 935, "day": 25, "text": "Pusaelour is the home city of Gibian Praeshin.", "subject": "Pusaelour", "relation": "home_city", "object": "Gibian Praeshin"}
+{"seq": 936, "day": 25, "text": "Gliazhou Gulux works at Soglur Dynamics.", "subject": null, "relation": null, "object": null}
+{"seq": 937, "day": 25, "text": "Gliazhou Gulux lives in Poubrustiax.", "subject": null, "relation": null, "object": null}
+{"seq": 938, "day": 25, "text": "Giakan Labs is headquartered in Sulavis.", "subject": "Giakan Labs", "relation": "employer", "object": "Sulavis"}
+{"seq": 939, "day": 25, "text": "Lianostis is the home city of Krutraek Miaval.", "subject": "Lianostis", "relation": "home_city", "object": "Krutraek Miaval"}
+{"seq": 940, "day": 25, "text": "Sushiak Niaves works as a bell ringer.", "subject": "Sushiak Niaves", "relation": "role", "object": "bell ringer"}
+{"seq": 941, "day": 25, "text": "1954 is the year Gliazhou Gulux was born.", "subject": null, "relation": null, "object": null}
+{"seq": 942, "day": 25, "text": "Fadar Dynamics employs Rithiath Duzor.", "subject": null, "relation": null, "object": null}
+{"seq": 943, "day": 25, "text": "Kriabir Holdings employs Lebex Gliagliak.", "subject": null, "relation": null, "object": null}
+{"seq": 944, "day": 25, "text": "1989 is the year Gibian Praeshin was born.", "subject": "Gibian Praeshin", "relation": "birth_year", "object": "1989"}
+{"seq": 945, "day": 25, "text": "The founding year of Fekaem Industries is 1905.", "subject": "Fekaem Industries", "relation": "founded", "object": "1905"}
+{"seq": 946, "day": 25, "text": "Dishak Triatias was born in 1972.", "subject": "Dishak Triatias", "relation": "birth_year", "object": "1972"}
+{"seq": 947, "day": 25, "text": "Dishak Triatias works as a cheesemaker.", "subject": "Dishak Triatias", "relation": "role", "object": "cheesemaker"}
+{"seq": 948, "day": 25, "text": "1972 is the year Sushiak Niaves was born.", "subject": "Sushiak Niaves", "relation": "birth_year", "object": "1972"}
+{"seq": 949, "day": 25, "text": "Sushiak Niaves lives in Thanaegek.", "subject": null, "relation": null, "object": null}
+{"seq": 950, "day": 25, "text": "Giakan Labs makes a product called Vaediath-30.", "subject": "Giakan Labs", "relation": "product", "object": "Vaediath-30"}
+{"seq": 951, "day": 25, "text": "Rithiath Duzor was born in 1991.", "subject": "Rithiath Duzor", "relation": "birth_year", "object": "1991"}
+{"seq": 952, "day": 25, "text": "Gloseglek is the home city of Krirou Dradrael.", "subject": "Gloseglek", "relation": "home_city", "object": "Krirou Dradrael"}
+{"seq": 953, "day": 25, "text": "Lebex Gliagliak was born in 1980.", "subject": "Lebex Gliagliak", "relation": "birth_year", "object": "1980"}
+{"seq": 954, "day": 25, "text": "The head of Giakan Labs is Dridrak Douriax.", "subject": null, "relation": null, "object": null}
+{"seq": 955, "day": 25, "text": "Pouprar Systems is led by its chief executive, Prokriam Foruth.", "subject": "Pouprar Systems", "relation": "ceo", "object": "Prokriam Foruth"}
+{"seq": 956, "day": 25, "text": "By trade, Lebex Gliagliak is a ink maker.", "subject": "Lebex Gliagliak", "relation": "role", "object": "ink maker"}
+{"seq": 957, "day": 25, "text": "Pouprar Systems has its main office in Poukraeglo.", "subject": null, "relation": null, "object": null}
+{"seq": 958, "day": 25, "text": "The founding year of Giakan Labs is 1914.", "subject": "Giakan Labs", "relation": "founded", "object": "1914"}
+{"seq": 959, "day": 25, "text": "Soglur Dynamics began operating in 1990.", "subject": "Soglur Dynamics", "relation": "founded", "object": "1990"}
+{"seq": 960, "day": 25, "text": "Gliazhou Gulux works as a net mender.", "subject": null, "relation": null, "object": null}
+{"seq": 961, "day": 25, "text": "Soglur Dynamics is headquartered in Droupretok.", "subject": "Soglur Dynamics", "relation": "hq", "object": "Droupretok"}
+{"seq": 962, "day": 25, "text": "Pouprar Systems was founded in 1905.", "subject": "Pouprar Systems", "relation": "founded", "object": "1905"}
+{"seq": 963, "day": 25, "text": "Baeglux Dodrim is the CEO of Soglur Dynamics.", "subject": null, "relation": null, "object": null}
+{"seq": 964, "day": 25, "text": "Glaglial Systems was founded in 1955.", "subject": "Glaglial Systems", "relation": "founded", "object": "1955"}
+{"seq": 965, "day": 25, "text": "Sovouth Industries employs Broutian Saeme.", "subject": "Sovouth Industries", "relation": "role", "object": "Broutian Saeme"}
+{"seq": 966, "day": 25, "text": "Dishak Triatias is on the staff of Shikouth Systems.", "subject": "Dishak Triatias", "relation": "employer", "object": "Shikouth Systems"}
+{"seq": 967, "day": 25, "text": "Sushiak Niaves is on the staff of Zhitrek Holdings.", "subject": null, "relation": null, "object": null}
+{"seq": 968, "day": 25, "text": "Soglur Dynamics is best known for Latros-64.", "subject": "Soglur Dynamics", "relation": "product", "object": "Latros-64"}
+{"seq": 969, "day": 25, "text": "Niamem Works is headquartered in Poubrustiax.", "subject": "Niamem Works", "relation": "employer", "object": "Poubrustiax"}
+{"seq": 970, "day": 25, "text": "The flagship product of Pouprar Systems is Draezhial-41.", "subject": "Pouprar Systems", "relation": "product", "object": "Draezhial-41"}
+{"seq": 971, "day": 25, "text": "Suproudrir is the home city of Glupuk Glaeprae.", "subject": "Suproudrir", "relation": "home_city", "object": "Glupuk Glaeprae"}
+{"seq": 972, "day": 26, "text": "Gobraex Zedrath works at Truzhial Labs.", "subject": "Gobraex Zedrath", "relation": "employer", "object": "Truzhial Labs"}
+{"seq": 973, "day": 26, "text": "Norom Systems is led by its chief executive, Kiamith Resos.", "subject": "Norom Systems", "relation": "ceo", "object": "Kiamith Resos"}
+{"seq": 974, "day": 26, "text": "Kipriath Tripar works at Prouto Holdings.", "subject": "Kipriath Tripar", "relation": "employer", "object": "Prouto Holdings"}
+{"seq": 975, "day": 26, "text": "Driazo Riadon works as a seed broker.", "subject": "Driazo Riadon", "relation": "role", "object": "seed broker"}
+{"seq": 976, "day": 26, "text": "Naedrar Thaemon lives in Ditralin.", "subject": "Naedrar Thaemon", "relation": "home_city", "object": "Ditralin"}
+{"seq": 977, "day": 26, "text": "Norom Systems has its main office in Dounegil.", "subject": "Norom Systems", "relation": "employer", "object": "Dounegil"}
+{"seq": 978, "day": 26, "text": "Telou Holdings began operating in 2016.", "subject": "Telou Holdings", "relation": "founded", "object": "2016"}
+{"seq": 979, "day": 26, "text": "Praeluth Pririm's occupation is rope walker.", "subject": "Praeluth Pririm", "relation": "role", "object": "rope walker"}
+{"seq": 980, "day": 26, "text": "Kraeshiar Thobrir's occupation is weaver.", "subject": "Kraeshiar Thobrir", "relation": "role", "object": "weaver"}
+{"seq": 981, "day": 26, "text": "Naebus Zhamath is on the staff of Krethes Corp.", "subject": "Naebus Zhamath", "relation": "employer", "object": "Krethes Corp"}
+{"seq": 982, "day": 26, "text": "Drival Holdings employs Naedrar Thaemon.", "subject": "Drival Holdings", "relation": "employer", "object": "Naedrar Thaemon"}
+{"seq": 983, "day": 26, "text": "Suproudrir is the home city of Gobraex Zedrath.", "subject": "Suproudrir", "relation": "home_city", "object": "Gobraex Zedrath"}
+{"seq": 984, "day": 26, "text": "The head of Telou Holdings is Sturaex Zhaepu.", "subject": null, "relation": null, "object": null}
+{"seq": 985, "day": 26, "text": "Praeluth Pririm came into the world in 1990.", "subject": "Praeluth Pririm", "relation": "birth_year", "object": "1990"}
+{"seq": 986, "day": 26, "text": "Praeluth Pririm is on the staff of Gigir Holdings.", "subject": "Praeluth Pririm", "relation": "employer", "object": "Gigir Holdings"}
+{"seq": 987, "day": 26, "text": "Guvias Tousael came into the world in 1957.", "subject": "Guvias Tousael", "relation": "birth_year", "object": "1957"}
+{"seq": 988, "day": 26, "text": "Praekith Pouthul works at Naelur Corp.", "subject": "Praekith Pouthul", "relation": "employer", "object": "Naelur Corp"}
+{"seq": 989, "day": 26, "text": "Gobraex Zedrath works as a weaver.", "subject": "Gobraex Zedrath", "relation": "role", "object": "weaver"}
+{"seq": 990, "day": 26, "text": "Norom Systems is best known for Bouzeth-51.", "subject": "Norom Systems", "relation": "role", "object": "Bouzeth-51"}
+{"seq": 991, "day": 26, "text": "Nuzhaer Proglim is on the staff of Fekaem Industries.", "subject": "Nuzhaer Proglim", "relation": "employer", "object": "Fekaem Industries"}
+{"seq": 992, "day": 26, "text": "Zoshath Stagia resides in Gefosol.", "subject": null, "relation": null, "object": null}
+{"seq": 993, "day": 26, "text": "Praekith Pouthul came into the world in 1963.", "subject": "Praekith Pouthul", "relation": "birth_year", "object": "1963"}
+{"seq": 994, "day": 26, "text": "Telou Holdings is headquartered in Staenafour.", "subject": "Telou Holdings", "relation": "hq", "object": "Staenafour"}
+{"seq": 995, "day": 26, "text": "1953 is the year Naedrar Thaemon was born.", "subject": "Naedrar Thaemon", "relation": "birth_year", "object": "1953"}
+{"seq": 996, "day": 26, "text": "Diavialox is the home city of Praeluth Pririm.", "subject": "Diavialox", "relation": "home_city", "object": "Praeluth Pririm"}
+{"seq": 997, "day": 26, "text": "Praekith Pouthul's occupation is falconer.", "subject": "Praekith Pouthul", "relation": "role", "object": "falconer"}
+{"seq": 998, "day": 26, "text": "Bonaesus is the home city of Praekith Pouthul.", "subject": "Bonaesus", "relation": "home_city", "object": "Praekith Pouthul"}
+{"seq": 999, "day": 26, "text": "Dritol Supo was born in 1958.", "subject": "Dritol Supo", "relation": "birth_year", "object": "1958"}
+{"seq": 1000, "day": 26, "text": "Driazo Riadon was born in 1962.", "subject": "Driazo Riadon", "relation": "birth_year", "object": "1962"}
+{"seq": 1001, "day": 26, "text": "The founding year of Norom Systems is 1979.", "subject": "Norom Systems", "relation": "founded", "object": "1979"}
+{"seq": 1002, "day": 26, "text": "Dashon Shounaek's occupation is kiln operator.", "subject": "Dashon Shounaek", "relation": "role", "object": "kiln operator"}
+{"seq": 1003, "day": 26, "text": "1979 is the year Gobraex Zedrath was born.", "subject": "Gobraex Zedrath", "relation": "birth_year", "object": "1979"}
+{"seq": 1004, "day": 26, "text": "Vubaethaeth is the home city of Driazo Riadon.", "subject": "Vubaethaeth", "relation": "home_city", "object": "Driazo Riadon"}
+{"seq": 1005, "day": 26, "text": "Driazo Riadon works at Naelur Corp.", "subject": "Driazo Riadon", "relation": "employer", "object": "Naelur Corp"}
+{"seq": 1006, "day": 26, "text": "Telou Holdings is best known for Ronaeth-93.", "subject": "Telou Holdings", "relation": "role", "object": "Ronaeth-93"}
+{"seq": 1007, "day": 26, "text": "Naedrar Thaemon works as a seed broker.", "subject": "Naedrar Thaemon", "relation": "role", "object": "seed broker"}
+{"seq": 1008, "day": 27, "text": "Gigir Holdings is led by its chief executive, Zestak Metro.", "subject": "Gigir Holdings", "relation": "ceo", "object": "Zestak Metro"}
+{"seq": 1009, "day": 27, "text": "Ruglith Ligaex was born in 1980.", "subject": "Ruglith Ligaex", "relation": "birth_year", "object": "1980"}
+{"seq": 1010, "day": 27, "text": "Privial Krouzoum works as a net mender.", "subject": "Privial Krouzoum", "relation": "role", "object": "net mender"}
+{"seq": 1011, "day": 27, "text": "Tiamux Liazal was born in 1959.", "subject": "Tiamux Liazal", "relation": "birth_year", "object": "1959"}
+{"seq": 1012, "day": 27, "text": "Taegen Systems employs Privial Krouzoum.", "subject": "Taegen Systems", "relation": "employer", "object": "Privial Krouzoum"}
+{"seq": 1013, "day": 27, "text": "1977 is the year Zamiath Ziadek was born.", "subject": "Zamiath Ziadek", "relation": "birth_year", "object": "1977"}
+{"seq": 1014, "day": 27, "text": "The headquarters of Giakri Works are in Zhadipour.", "subject": "Giakri Works", "relation": "hq", "object": "Zhadipour"}
+{"seq": 1015, "day": 27, "text": "Gloseglek is the home city of Zamiath Ziadek.", "subject": "Gloseglek", "relation": "home_city", "object": "Zamiath Ziadek"}
+{"seq": 1016, "day": 27, "text": "Siastu Dynamics employs Drakraeth Briazhik.", "subject": null, "relation": null, "object": null}
+{"seq": 1017, "day": 27, "text": "Taezhian Dynamics employs Miadraem Zoutax.", "subject": null, "relation": null, "object": null}
+{"seq": 1018, "day": 27, "text": "Zoume Labs is headquartered in Liagloukuth.", "subject": "Zoume Labs", "relation": "employer", "object": "Liagloukuth"}
+{"seq": 1019, "day": 27, "text": "Biastoul Zhalok came into the world in 1975.", "subject": "Biastoul Zhalok", "relation": "birth_year", "object": "1975"}
+{"seq": 1020, "day": 27, "text": "The flagship product of Glianon Works is Gludor-32.", "subject": "Glianon Works", "relation": "product", "object": "Gludor-32"}
+{"seq": 1021, "day": 27, "text": "Zhozaem Botros resides in Babrouvum.", "subject": null, "relation": null, "object": null}
+{"seq": 1022, "day": 27, "text": "The head of Bouprox Labs is Naebus Zhamath.", "subject": null, "relation": null, "object": null}
+{"seq": 1023, "day": 27, "text": "Privial Krouzoum lives in Pusaelour.", "subject": "Privial Krouzoum", "relation": "home_city", "object": "Pusaelour"}
+{"seq": 1024, "day": 27, "text": "Bouprox Labs is best known for Praelil-85.", "subject": "Bouprox Labs", "relation": "product", "object": "Praelil-85"}
+{"seq": 1025, "day": 27, "text": "Sturaex Zhaepu's occupation is rope walker.", "subject": "Sturaex Zhaepu", "relation": "role", "object": "rope walker"}
+{"seq": 1026, "day": 27, "text": "Prouto Holdings employs Ledru Kezhim.", "subject": "Prouto Holdings", "relation": "employer", "object": "Ledru Kezhim"}
+{"seq": 1027, "day": 27, "text": "Biastoul Zhalok works at Sovouth Industries.", "subject": "Biastoul Zhalok", "relation": "employer", "object": "Sovouth Industries"}
+{"seq": 1028, "day": 27, "text": "Biastoul Zhalok resides in Gefosol.", "subject": null, "relation": null, "object": null}
+{"seq": 1029, "day": 27, "text": "The head of Glianon Works is Naedrar Thaemon.", "subject": "Glianon Works", "relation": "role", "object": "head of Glianon Works"}
+{"seq": 1030, "day": 27, "text": "Bouprox Labs began operating in 1989.", "subject": "Bouprox Labs", "relation": "founded", "object": "1989"}
+{"seq": 1031, "day": 27, "text": "The founding year of Glianon Works is 1909.", "subject": "Glianon Works", "relation": "founded", "object": "1909"}
+{"seq": 1032, "day": 27, "text": "Vaefim Corp employs Zamiath Ziadek.", "subject": "Vaefim Corp", "relation": "employer", "object": "Zamiath Ziadek"}
+{"seq": 1033, "day": 27, "text": "The head of Zoume Labs is Ruglith Ligaex.", "subject": null, "relation": null, "object": null}
+{"seq": 1034, "day": 27, "text": "The headquarters of Glianon Works are in Fotouvous.", "subject": "Glianon Works", "relation": "hq", "object": "Fotouvous"}
+{"seq": 1035, "day": 27, "text": "1971 is the year Privial Krouzoum was born.", "subject": "Privial Krouzoum", "relation": "birth_year", "object": "1971"}
+{"seq": 1036, "day": 27, "text": "Miadraem Zoutax came into the world in 1999.", "subject": "Miadraem Zoutax", "relation": "birth_year", "object": "1999"}
+{"seq": 1037, "day": 27, "text": "The head of Vaefim Corp is Dostael Gluzhus.", "subject": null, "relation": null, "object": null}
+{"seq": 1038, "day": 27, "text": "Miadraem Zoutax lives in Poubrustiax.", "subject": null, "relation": null, "object": null}
+{"seq": 1039, "day": 27, "text": "Zoume Labs makes a product called Bise-41.", "subject": "Zoume Labs", "relation": "product", "object": "Bise-41"}
+{"seq": 1040, "day": 27, "text": "Bouprox Labs is headquartered in Nishemo.", "subject": "Bouprox Labs", "relation": "employer", "object": "Nishemo"}
+{"seq": 1041, "day": 27, "text": "Ruglith Ligaex's occupation is bell ringer.", "subject": "Ruglith Ligaex", "relation": "role", "object": "bell ringer"}
+{"seq": 1042, "day": 27, "text": "Zoume Labs was founded in 1963.", "subject": "Zoume Labs", "relation": "founded", "object": "1963"}
+{"seq": 1043, "day": 27, "text": "By trade, Biastoul Zhalok is a ink maker.", "subject": "Biastoul Zhalok", "relation": "role", "object": "ink maker"}
+{"seq": 1044, "day": 27, "text": "Ruglith Ligaex lives in Napriarun.", "subject": null, "relation": null, "object": null}
+{"seq": 1045, "day": 27, "text": "By trade, Miadraem Zoutax is a weaver.", "subject": "Miadraem Zoutax", "relation": "role", "object": "weaver"}
+{"seq": 1046, "day": 27, "text": "Ruglith Ligaex is on the staff of Drival Holdings.", "subject": "Ruglith Ligaex", "relation": "employer", "object": "Drival Holdings"}
+{"seq": 1047, "day": 27, "text": "Zamiath Ziadek's occupation is seed broker.", "subject": "Zamiath Ziadek", "relation": "role", "object": "seed broker"}
+{"seq": 1048, "day": 28, "text": "Stedren Bikriak is on the staff of Niamem Works.", "subject": "Stedren Bikriak", "relation": "employer", "object": "Niamem Works"}
+{"seq": 1049, "day": 28, "text": "Stedren Bikriak came into the world in 1986.", "subject": "Stedren Bikriak", "relation": "birth_year", "object": "1986"}
+{"seq": 1050, "day": 28, "text": "Kradiar Dynamics was founded in 2003.", "subject": "Kradiar Dynamics", "relation": "founded", "object": "2003"}
+{"seq": 1051, "day": 28, "text": "Kradiar Dynamics is headquartered in Pougafam.", "subject": "Kradiar Dynamics", "relation": "hq", "object": "Pougafam"}
+{"seq": 1052, "day": 28, "text": "Saglam Bidrik works at Sovouth Industries.", "subject": null, "relation": null, "object": null}
+{"seq": 1053, "day": 28, "text": "The flagship product of Kradiar Dynamics is Staemouth-31.", "subject": "Kradiar Dynamics", "relation": "product", "object": "Staemouth-31"}
+{"seq": 1054, "day": 28, "text": "Ledru Kezhim resides in Stazhoumak.", "subject": "Ledru Kezhim", "relation": "home_city", "object": "Stazhoumak"}
+{"seq": 1055, "day": 28, "text": "Natris Zhimial works as a rope walker.", "subject": "Natris Zhimial", "relation": "role", "object": "rope walker"}
+{"seq": 1056, "day": 28, "text": "Naetrial Routraex resides in Gletobaer.", "subject": null, "relation": null, "object": null}
+{"seq": 1057, "day": 28, "text": "Gakrepul is the home city of Stedren Bikriak.", "subject": "Gakrepul", "relation": "home_city", "object": "Stedren Bikriak"}
+{"seq": 1058, "day": 28, "text": "Tromur Shiagael's occupation is seed broker.", "subject": "Tromur Shiagael", "relation": "role", "object": "seed broker"}
+{"seq": 1059, "day": 28, "text": "Trouthik Glulir works at Zhushaes Labs.", "subject": "Trouthik Glulir", "relation": "employer", "object": "Zhushaes Labs"}
+{"seq": 1060, "day": 28, "text": "Zaeshin Staemeth is the CEO of Suzir Systems.", "subject": "Zaeshin Staemeth", "relation": "ceo", "object": "Suzir Systems"}
+{"seq": 1061, "day": 28, "text": "1960 is the year Naetrial Routraex was born.", "subject": null, "relation": null, "object": null}
+{"seq": 1062, "day": 28, "text": "Dostim Corp is led by its chief executive, Didrun Tithiax.", "subject": "Dostim Corp", "relation": "ceo", "object": "Didrun Tithiax"}
+{"seq": 1063, "day": 28, "text": "Zhiazik Corp began operating in 1952.", "subject": "Zhiazik Corp", "relation": "founded", "object": "1952"}
+{"seq": 1064, "day": 28, "text": "Prouto Holdings is best known for Zhoutron-12.", "subject": "Prouto Holdings", "relation": "product", "object": "Zhoutron-12"}
+{"seq": 1065, "day": 28, "text": "Tromur Shiagael was born in 1975.", "subject": "Tromur Shiagael", "relation": "birth_year", "object": "1975"}
+{"seq": 1066, "day": 28, "text": "The founding year of Dostim Corp is 1943.", "subject": "Dostim Corp", "relation": "founded", "object": "1943"}
+{"seq": 1067, "day": 28, "text": "Saglam Bidrik was born in 1977.", "subject": "Saglam Bidrik", "relation": "birth_year", "object": "1977"}
+{"seq": 1068, "day": 28, "text": "By trade, Viazhi Soutruth is a glassblower.", "subject": "Viazhi Soutruth", "relation": "role", "object": "glassblower"}
+{"seq": 1069, "day": 28, "text": "Suzir Systems makes a product called Priashem-40.", "subject": "Suzir Systems", "relation": "product", "object": "Priashem-40"}
+{"seq": 1070, "day": 28, "text": "The headquarters of Dostim Corp are in Brakrifuth.", "subject": "Dostim Corp", "relation": "hq", "object": "Brakrifuth"}
+{"seq": 1071, "day": 28, "text": "Tromur Shiagael is on the staff of Zoziath Holdings.", "subject": "Tromur Shiagael", "relation": "employer", "object": "Zoziath Holdings"}
+{"seq": 1072, "day": 28, "text": "Natris Zhimial works at Thumum Corp.", "subject": "Natris Zhimial", "relation": "employer", "object": "Thumum Corp"}
+{"seq": 1073, "day": 28, "text": "Viazhi Soutruth resides in Brakrifuth.", "subject": null, "relation": null, "object": null}
+{"seq": 1074, "day": 28, "text": "Kradiar Dynamics is led by its chief executive, Triakrox Paekun.", "subject": "Kradiar Dynamics", "relation": "ceo", "object": "Triakrox Paekun"}
+{"seq": 1075, "day": 28, "text": "1962 is the year Glagour Droumom was born.", "subject": null, "relation": null, "object": null}
+{"seq": 1076, "day": 28, "text": "1995 is the year Moroth Soubia was born.", "subject": "Moroth Soubia", "relation": "birth_year", "object": "1995"}
+{"seq": 1077, "day": 28, "text": "Glagour Droumom works as a cartographer.", "subject": "Glagour Droumom", "relation": "role", "object": "cartographer"}
+{"seq": 1078, "day": 28, "text": "Natris Zhimial lives in Pusaelour.", "subject": null, "relation": null, "object": null}
+{"seq": 1079, "day": 28, "text": "Natris Zhimial was born in 1950.", "subject": "Natris Zhimial", "relation": "birth_year", "object": "1950"}
+{"seq": 1080, "day": 28, "text": "Tromur Shiagael lives in Faebiazhul.", "subject": null, "relation": null, "object": null}
+{"seq": 1081, "day": 28, "text": "Glagour Droumom resides in Gefosol.", "subject": null, "relation": null, "object": null}
+{"seq": 1082, "day": 28, "text": "Naetrial Routraex works at Kraethun Systems.", "subject": null, "relation": null, "object": null}
+{"seq": 1083, "day": 28, "text": "Piabouglou is the home city of Drevol Moufan.", "subject": "Piabouglou", "relation": "home_city", "object": "Drevol Moufan"}
+{"seq": 1084, "day": 28, "text": "The flagship product of Dostim Corp is Tiadrun-80.", "subject": "Dostim Corp", "relation": "product", "object": "Tiadrun-80"}
+{"seq": 1085, "day": 28, "text": "Suzir Systems was founded in 2007.", "subject": "Suzir Systems", "relation": "founded", "object": "2007"}
+{"seq": 1086, "day": 28, "text": "Glagour Droumom works at Taegen Systems.", "subject": "Glagour Droumom", "relation": "employer", "object": "Taegen Systems"}
+{"seq": 1087, "day": 28, "text": "Saglam Bidrik resides in Gefosol.", "subject": null, "relation": null, "object": null}
+{"seq": 1088, "day": 28, "text": "Naetrial Routraex's occupation is salt trader.", "subject": null, "relation": null, "object": null}
+{"seq": 1089, "day": 28, "text": "By trade, Saglam Bidrik is a cartographer.", "subject": "Saglam Bidrik", "relation": "role", "object": "cartographer"}
+{"seq": 1090, "day": 28, "text": "Stedren Bikriak works as a tea taster.", "subject": "Stedren Bikriak", "relation": "role", "object": "tea taster"}
+{"seq": 1091, "day": 28, "text": "Shomial Kraezhis lives in Poukraeglo.", "subject": "Shomial Kraezhis", "relation": "home_city", "object": "Poukraeglo"}
+{"seq": 1092, "day": 28, "text": "Suzir Systems is headquartered in Gefosol.", "subject": "Suzir Systems", "relation": "employer", "object": "Gefosol"}
+{"seq": 1093, "day": 28, "text": "Soubri Lebrou is on the staff of Truzhial Labs.", "subject": "Soubri Lebrou", "relation": "employer", "object": "Truzhial Labs"}
+{"seq": 1094, "day": 29, "text": "Puka Vishiar works at Traebraer Works.", "subject": "Puka Vishiar", "relation": "employer", "object": "Traebraer Works"}
+{"seq": 1095, "day": 29, "text": "Drouraex Labs is led by its chief executive, Meveth Miamu.", "subject": "Drouraex Labs", "relation": "ceo", "object": "Meveth Miamu"}
+{"seq": 1096, "day": 29, "text": "By trade, Puka Vishiar is a stonemason.", "subject": "Puka Vishiar", "relation": "role", "object": "stonemason"}
+{"seq": 1097, "day": 29, "text": "Doulil Holdings is best known for Vaekre-78.", "subject": "Doulil Holdings", "relation": "ceo", "object": "Vaekre-78"}
+{"seq": 1098, "day": 29, "text": "The headquarters of Mibaem Dynamics are in Fevutis.", "subject": "Mibaem Dynamics", "relation": "hq", "object": "Fevutis"}
+{"seq": 1099, "day": 29, "text": "Soubezhex is the home city of Trukuth Stukroum.", "subject": "Soubezhex", "relation": "home_city", "object": "Trukuth Stukroum"}
+{"seq": 1100, "day": 29, "text": "Giaduk Liapraex is on the staff of Moustok Dynamics.", "subject": "Giaduk Liapraex", "relation": "employer", "object": "Moustok Dynamics"}
+{"seq": 1101, "day": 29, "text": "Kraethun Systems employs Praekith Pouthul.", "subject": "Kraethun Systems", "relation": "employer", "object": "Praekith Pouthul"}
+{"seq": 1102, "day": 29, "text": "Braemia Tiashous was born in 1972.", "subject": "Braemia Tiashous", "relation": "birth_year", "object": "1972"}
+{"seq": 1103, "day": 29, "text": "The founding year of Mibaem Dynamics is 1960.", "subject": "Mibaem Dynamics", "relation": "founded", "object": "1960"}
+{"seq": 1104, "day": 29, "text": "Biabrin Brulen was born in 1989.", "subject": "Biabrin Brulen", "relation": "birth_year", "object": "1989"}
+{"seq": 1105, "day": 29, "text": "The head of Doulil Holdings is Stedren Bikriak.", "subject": null, "relation": null, "object": null}
+{"seq": 1106, "day": 29, "text": "Zoustek Sokru lives in Nishemo.", "subject": null, "relation": null, "object": null}
+{"seq": 1107, "day": 29, "text": "The headquarters of Glaglial Systems are in Thoudrukrir.", "subject": "Glaglial Systems", "relation": "hq", "object": "Thoudrukrir"}
+{"seq": 1108, "day": 29, "text": "Braemia Tiashous lives in Shourupraex.", "subject": "Braemia Tiashous", "relation": "home_city", "object": "Shourupraex"}
+{"seq": 1109, "day": 29, "text": "Gobraex Zedrath was born in 1989.", "subject": "Gobraex Zedrath", "relation": "birth_year", "object": "1989"}
+{"seq": 1110, "day": 29, "text": "Miprox Brakros is on the staff of Truzhial Labs.", "subject": "Miprox Brakros", "relation": "employer", "object": "Truzhial Labs"}
+{"seq": 1111, "day": 29, "text": "Mibaem Dynamics makes a product called Drorus-39.", "subject": "Mibaem Dynamics", "relation": "product", "object": "Drorus-39"}
+{"seq": 1112, "day": 29, "text": "By trade, Biabrin Brulen is a kiln operator.", "subject": "Biabrin Brulen", "relation": "role", "object": "kiln operator"}
+{"seq": 1113, "day": 29, "text": "Moustok Dynamics employs Zoustek Sokru.", "subject": null, "relation": null, "object": null}
+{"seq": 1114, "day": 29, "text": "Puka Vishiar lives in Thupodaex.", "subject": null, "relation": null, "object": null}
+{"seq": 1115, "day": 29, "text": "Niamem Works began operating in 2010.", "subject": "Niamem Works", "relation": "employer", "object": "Niamem Works"}
+{"seq": 1116, "day": 29, "text": "The headquarters of Doulil Holdings are in Poubrustiax.", "subject": "Doulil Holdings", "relation": "hq", "object": "Poubrustiax"}
+{"seq": 1117, "day": 29, "text": "Piazhaerer is the home city of Biabrin Brulen.", "subject": "Piazhaerer", "relation": "home_city", "object": "Biabrin Brulen"}
+{"seq": 1118, "day": 29, "text": "Trukuth Stukroum works as a cheesemaker.", "subject": "Trukuth Stukroum", "relation": "role", "object": "cheesemaker"}
+{"seq": 1119, "day": 29, "text": "By trade, Zoustek Sokru is a tea taster.", "subject": "Zoustek Sokru", "relation": "role", "object": "tea taster"}
+{"seq": 1120, "day": 29, "text": "The headquarters of Zubrax Works are in Bounemam.", "subject": "Zubrax Works", "relation": "hq", "object": "Bounemam"}
+{"seq": 1121, "day": 29, "text": "Krobiath Staedes is the CEO of Mibaem Dynamics.", "subject": "Krobiath Staedes", "relation": "ceo", "object": "Mibaem Dynamics"}
+{"seq": 1122, "day": 29, "text": "1996 is the year Miprox Brakros was born.", "subject": "Miprox Brakros", "relation": "birth_year", "object": "1996"}
+{"seq": 1123, "day": 29, "text": "Braemia Tiashous works as a weaver.", "subject": "Braemia Tiashous", "relation": "role", "object": "weaver"}
+{"seq": 1124, "day": 29, "text": "Miprox Brakros lives in Krafiamol.", "subject": "Miprox Brakros", "relation": "employer", "object": "Krafiamol"}
+{"seq": 1125, "day": 29, "text": "2000 is the year Zoustek Sokru was born.", "subject": "Zoustek Sokru", "relation": "birth_year", "object": "2000"}
+{"seq": 1126, "day": 29, "text": "1969 is the year Puka Vishiar was born.", "subject": "Puka Vishiar", "relation": "birth_year", "object": "1969"}
+{"seq": 1127, "day": 29, "text": "Touprus Works employs Trukuth Stukroum.", "subject": "Touprus Works", "relation": "employer", "object": "Trukuth Stukroum"}
+{"seq": 1128, "day": 29, "text": "Miprox Brakros works as a glassblower.", "subject": "Miprox Brakros", "relation": "role", "object": "glassblower"}
+{"seq": 1129, "day": 29, "text": "Braemia Tiashous is on the staff of Tadou Systems.", "subject": "Braemia Tiashous", "relation": "employer", "object": "Tadou Systems"}
+{"seq": 1130, "day": 29, "text": "Mouzour Industries employs Biabrin Brulen.", "subject": null, "relation": null, "object": null}
+{"seq": 1131, "day": 29, "text": "Doulil Holdings began operating in 1990.", "subject": "Doulil Holdings", "relation": "founded", "object": "1990"}
+{"seq": 1132, "day": 30, "text": "The founding year of Sutoth Corp is 1961.", "subject": "Sutoth Corp", "relation": "founded", "object": "1961"}
+{"seq": 1133, "day": 30, "text": "The flagship product of Zhigia Holdings is Ruglael-19.", "subject": "Zhigia Holdings", "relation": "product", "object": "Ruglael-19"}
+{"seq": 1134, "day": 30, "text": "Bavur Dakrae works at Tousian Works.", "subject": "Bavur Dakrae", "relation": "employer", "object": "Tousian Works"}
+{"seq": 1135, "day": 30, "text": "Zhigia Holdings has its main office in Gletobaer.", "subject": "Zhigia Holdings", "relation": "employer", "object": "Gletobaer"}
+{"seq": 1136, "day": 30, "text": "Rousho Krazhia resides in Foutiadrux.", "subject": null, "relation": null, "object": null}
+{"seq": 1137, "day": 30, "text": "Predriam Stiter is on the staff of Thaboul Corp.", "subject": "Predriam Stiter", "relation": "employer", "object": "Thaboul Corp"}
+{"seq": 1138, "day": 30, "text": "The flagship product of Sutoth Corp is Goprous-29.", "subject": "Sutoth Corp", "relation": "product", "object": "Goprous-29"}
+{"seq": 1139, "day": 30, "text": "Praeglor Viapaem is on the staff of Suzir Systems.", "subject": "Praeglor Viapaem", "relation": "employer", "object": "Suzir Systems"}
+{"seq": 1140, "day": 30, "text": "The headquarters of Sutoth Corp are in Sheribrem.", "subject": "Sutoth Corp", "relation": "hq", "object": "Sheribrem"}
+{"seq": 1141, "day": 30, "text": "Stokak Zhotiath lives in Roupraevael.", "subject": "Stokak Zhotiath", "relation": "home_city", "object": "Roupraevael"}
+{"seq": 1142, "day": 30, "text": "By trade, Bavur Dakrae is a cartographer.", "subject": "Bavur Dakrae", "relation": "role", "object": "cartographer"}
+{"seq": 1143, "day": 30, "text": "Zhigia Holdings was founded in 1939.", "subject": "Zhigia Holdings", "relation": "founded", "object": "1939"}
+{"seq": 1144, "day": 30, "text": "Sadrir Zhukril works as a stonemason.", "subject": "Sadrir Zhukril", "relation": "role", "object": "stonemason"}
+{"seq": 1145, "day": 30, "text": "Shurer Lozaex lives in Pruzhiafoux.", "subject": null, "relation": null, "object": null}
+{"seq": 1146, "day": 30, "text": "The head of Sutoth Corp is Naedaeth Douglaes.", "subject": null, "relation": null, "object": null}
+{"seq": 1147, "day": 30, "text": "By trade, Driazo Riadon is a lighthouse keeper.", "subject": "Driazo Riadon", "relation": "role", "object": "lighthouse keeper"}
+{"seq": 1148, "day": 30, "text": "Praeglor Viapaem's occupation is kiln operator.", "subject": "Praeglor Viapaem", "relation": "role", "object": "kiln operator"}
+{"seq": 1149, "day": 30, "text": "Moroth Soubia is the CEO of Glofis Systems.", "subject": "Moroth Soubia", "relation": "ceo", "object": "Glofis Systems"}
+{"seq": 1150, "day": 30, "text": "Glofis Systems makes a product called Liazhix-50.", "subject": "Glofis Systems", "relation": "product", "object": "Liazhix-50"}
+{"seq": 1151, "day": 30, "text": "Bavur Dakrae resides in Roupraevael.", "subject": null, "relation": null, "object": null}
+{"seq": 1152, "day": 30, "text": "Stokak Zhotiath is on the staff of Thaboul Corp.", "subject": "Stokak Zhotiath", "relation": "employer", "object": "Thaboul Corp"}
+{"seq": 1153, "day": 30, "text": "Zoziath Holdings employs Treproth Deshis.", "subject": "Zoziath Holdings", "relation": "employer", "object": "Treproth Deshis"}
+{"seq": 1154, "day": 30, "text": "The flagship product of Gakraen Industries is Dragloth-70.", "subject": "Gakraen Industries", "relation": "product", "object": "Dragloth-70"}
+{"seq": 1155, "day": 30, "text": "1973 is the year Shurer Lozaex was born.", "subject": "Shurer Lozaex", "relation": "birth_year", "object": "1973"}
+{"seq": 1156, "day": 30, "text": "Glofis Systems began operating in 1983.", "subject": "Glofis Systems", "relation": "founded", "object": "1983"}
+{"seq": 1157, "day": 30, "text": "1993 is the year Sadrir Zhukril was born.", "subject": "Sadrir Zhukril", "relation": "birth_year", "object": "1993"}
+{"seq": 1158, "day": 30, "text": "Shurer Lozaex works as a beekeeper.", "subject": null, "relation": null, "object": null}
+{"seq": 1159, "day": 30, "text": "Glufinor is the home city of Braezhour Gliaprith.", "subject": "Glufinor", "relation": "home_city", "object": "Braezhour Gliaprith"}
+{"seq": 1160, "day": 30, "text": "The head of Zhigia Holdings is Dridrak Douriax.", "subject": null, "relation": null, "object": null}
+{"seq": 1161, "day": 30, "text": "Vaekrus Industries employs Kiamith Resos.", "subject": null, "relation": null, "object": null}
+{"seq": 1162, "day": 30, "text": "The flagship product of Thumum Corp is Diadriath-25.", "subject": "Thumum Corp", "relation": "product", "object": "Diadriath-25"}
+{"seq": 1163, "day": 30, "text": "Rousho Krazhia was born in 1961.", "subject": "Rousho Krazhia", "relation": "birth_year", "object": "1961"}
+{"seq": 1164, "day": 30, "text": "Rousho Krazhia works at Zhushaes Labs.", "subject": "Rousho Krazhia", "relation": "employer", "object": "Zhushaes Labs"}
+{"seq": 1165, "day": 30, "text": "Praeglor Viapaem lives in Miatiase.", "subject": "Praeglor Viapaem", "relation": "home_city", "object": "Miatiase"}
+{"seq": 1166, "day": 30, "text": "Sutoth Corp employs Shurer Lozaex.", "subject": null, "relation": null, "object": null}
+{"seq": 1167, "day": 30, "text": "Sadrir Zhukril is on the staff of Zhiazik Corp.", "subject": "Sadrir Zhukril", "relation": "employer", "object": "Zhiazik Corp"}
+{"seq": 1168, "day": 30, "text": "Kelith Drizhar was born in 1973.", "subject": "Kelith Drizhar", "relation": "birth_year", "object": "1973"}
+{"seq": 1169, "day": 30, "text": "Glofis Systems is headquartered in Napriarun.", "subject": "Glofis Systems", "relation": "hq", "object": "Napriarun"}
+{"seq": 1170, "day": 30, "text": "Rousho Krazhia's occupation is seed broker.", "subject": "Rousho Krazhia", "relation": "role", "object": "seed broker"}
+{"seq": 1171, "day": 30, "text": "Bavur Dakrae came into the world in 1974.", "subject": "Bavur Dakrae", "relation": "birth_year", "object": "1974"}
+{"seq": 1172, "day": 30, "text": "Napriarun is the home city of Sadrir Zhukril.", "subject": "Sadrir Zhukril", "relation": "home_city", "object": "Napriarun"}
+{"seq": 1173, "day": 30, "text": "Praeglor Viapaem came into the world in 1956.", "subject": "Praeglor Viapaem", "relation": "birth_year", "object": "1956"}

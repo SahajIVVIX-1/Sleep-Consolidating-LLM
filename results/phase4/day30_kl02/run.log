@@ -1,0 +1,37 @@
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   0%|          | 1/290 [00:00<01:03,  4.53it/s]Loading weights:   6%|5         | 17/290 [00:00<00:04, 65.64it/s]Loading weights:  22%|##1       | 63/290 [00:00<00:01, 206.50it/s]Loading weights:  35%|###4      | 101/290 [00:00<00:00, 260.74it/s]Loading weights:  51%|#####     | 147/290 [00:00<00:00, 319.74it/s]Loading weights:  65%|######5   | 189/290 [00:00<00:00, 349.86it/s]Loading weights:  80%|#######9  | 231/290 [00:00<00:00, 370.80it/s]Loading weights:  93%|#########3| 271/290 [00:00<00:00, 379.41it/s]Loading weights: 100%|##########| 290/290 [00:00<00:00, 299.95it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[both_v2] free RAM 5.7 GB, VRAM used 1254 MB; resume after day 0
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   0%|          | 1/290 [00:00<01:03,  4.53it/s]Loading weights:  11%|#1        | 33/290 [00:00<00:01, 128.51it/s]Loading weights:  22%|##2       | 65/290 [00:00<00:01, 195.23it/s]Loading weights:  38%|###8      | 111/290 [00:00<00:00, 282.52it/s]Loading weights:  51%|#####1    | 149/290 [00:00<00:00, 310.01it/s]Loading weights:  67%|######7   | 195/290 [00:00<00:00, 354.74it/s]Loading weights:  80%|########  | 233/290 [00:00<00:00, 357.00it/s]Loading weights:  96%|#########6| 279/290 [00:00<00:00, 380.61it/s]Loading weights: 100%|##########| 290/290 [00:00<00:00, 300.88it/s]
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|##########| 103/103 [00:00<00:00, 3322.62it/s]
+[transformers] `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+both_v2 1 {'acc_today': 0.28, 'acc_earlier': '', 'old_overall': 0.47, 'wikitext_ppl': 30.056, 'distinct_2': 0.406, 'night_s': 1184.985} | rss 514 MB, free RAM 4.4 GB
+both_v2 2 {'acc_today': 0.25, 'acc_earlier': 0.35, 'old_overall': 0.49, 'wikitext_ppl': 33.241, 'distinct_2': 0.388, 'night_s': 1185.169} | rss 495 MB, free RAM 5.0 GB
+both_v2 3 {'acc_today': 0.394, 'acc_earlier': 0.327, 'old_overall': 0.47, 'wikitext_ppl': 34.27, 'distinct_2': 0.419, 'night_s': 806.693} | rss 570 MB, free RAM 4.9 GB
+both_v2 4 {'acc_today': 0.459, 'acc_earlier': 0.295, 'old_overall': 0.465, 'wikitext_ppl': 36.732, 'distinct_2': 0.403, 'night_s': 856.543} | rss 573 MB, free RAM 4.3 GB
+both_v2 5 {'acc_today': 0.409, 'acc_earlier': 0.319, 'old_overall': 0.46, 'wikitext_ppl': 37.218, 'distinct_2': 0.388, 'night_s': 893.261} | rss 572 MB, free RAM 4.1 GB
+both_v2 6 {'acc_today': 0.545, 'acc_earlier': 0.413, 'old_overall': 0.47, 'wikitext_ppl': 40.693, 'distinct_2': 0.36, 'night_s': 1417.838} | rss 583 MB, free RAM 3.9 GB
+both_v2 7 {'acc_today': 0.444, 'acc_earlier': 0.357, 'old_overall': 0.465, 'wikitext_ppl': 41.185, 'distinct_2': 0.35, 'night_s': 7373.437} | rss 490 MB, free RAM 4.3 GB
+both_v2 8 {'acc_today': 0.566, 'acc_earlier': 0.371, 'old_overall': 0.44, 'wikitext_ppl': 41.807, 'distinct_2': 0.36, 'night_s': 1153.085} | rss 562 MB, free RAM 3.9 GB
+both_v2 9 {'acc_today': 0.614, 'acc_earlier': 0.333, 'old_overall': 0.485, 'wikitext_ppl': 43.035, 'distinct_2': 0.456, 'night_s': 841.899} | rss 484 MB, free RAM 7.6 GB
+both_v2 10 {'acc_today': 0.54, 'acc_earlier': 0.41, 'old_overall': 0.49, 'wikitext_ppl': 43.521, 'distinct_2': 0.339, 'night_s': 1980.407} | rss 483 MB, free RAM 7.4 GB
+both_v2 11 {'acc_today': 0.604, 'acc_earlier': 0.373, 'old_overall': 0.5, 'wikitext_ppl': 44.762, 'distinct_2': 0.348, 'night_s': 1459.801} | rss 475 MB, free RAM 6.4 GB
+both_v2 12 {'acc_today': 0.53, 'acc_earlier': 0.388, 'old_overall': 0.48, 'wikitext_ppl': 44.992, 'distinct_2': 0.329, 'night_s': 1695.44} | rss 468 MB, free RAM 7.9 GB
+both_v2 13 {'acc_today': 0.514, 'acc_earlier': 0.386, 'old_overall': 0.465, 'wikitext_ppl': 43.3, 'distinct_2': 0.348, 'night_s': 1413.394} | rss 557 MB, free RAM 7.0 GB
+both_v2 14 {'acc_today': 0.542, 'acc_earlier': 0.341, 'old_overall': 0.47, 'wikitext_ppl': 44.857, 'distinct_2': 0.359, 'night_s': 1444.591} | rss 405 MB, free RAM 7.2 GB
+both_v2 15 {'acc_today': 0.556, 'acc_earlier': 0.326, 'old_overall': 0.445, 'wikitext_ppl': 46.032, 'distinct_2': 0.341, 'night_s': 1848.954} | rss 484 MB, free RAM 7.4 GB
+both_v2 16 {'acc_today': 0.531, 'acc_earlier': 0.332, 'old_overall': 0.475, 'wikitext_ppl': 45.711, 'distinct_2': 0.338, 'night_s': 1811.056} | rss 501 MB, free RAM 7.3 GB
+both_v2 17 {'acc_today': 0.52, 'acc_earlier': 0.31, 'old_overall': 0.44, 'wikitext_ppl': 45.466, 'distinct_2': 0.423, 'night_s': 892.415} | rss 569 MB, free RAM 6.6 GB
+both_v2 18 {'acc_today': 0.597, 'acc_earlier': 0.31, 'old_overall': 0.475, 'wikitext_ppl': 45.596, 'distinct_2': 0.383, 'night_s': 1140.789} | rss 575 MB, free RAM 6.6 GB
+both_v2 19 {'acc_today': 0.756, 'acc_earlier': 0.32, 'old_overall': 0.455, 'wikitext_ppl': 46.725, 'distinct_2': 0.349, 'night_s': 1608.517} | rss 574 MB, free RAM 6.6 GB
+both_v2 20 {'acc_today': 0.54, 'acc_earlier': 0.324, 'old_overall': 0.475, 'wikitext_ppl': 46.299, 'distinct_2': 0.327, 'night_s': 1852.995} | rss 576 MB, free RAM 6.5 GB
+both_v2 21 {'acc_today': 0.513, 'acc_earlier': 0.314, 'old_overall': 0.475, 'wikitext_ppl': 45.434, 'distinct_2': 0.362, 'night_s': 1406.911} | rss 581 MB, free RAM 6.4 GB
+both_v2 22 {'acc_today': 0.672, 'acc_earlier': 0.276, 'old_overall': 0.465, 'wikitext_ppl': 46.184, 'distinct_2': 0.386, 'night_s': 1072.779} | rss 583 MB, free RAM 6.3 GB
+both_v2 23 {'acc_today': 0.529, 'acc_earlier': 0.302, 'old_overall': 0.435, 'wikitext_ppl': 46.389, 'distinct_2': 0.373, 'night_s': 1022.033} | rss 584 MB, free RAM 6.3 GB
+both_v2 24 {'acc_today': 0.659, 'acc_earlier': 0.299, 'old_overall': 0.46, 'wikitext_ppl': 46.42, 'distinct_2': 0.382, 'night_s': 687.341} | rss 594 MB, free RAM 6.3 GB
+both_v2 25 {'acc_today': 0.5, 'acc_earlier': 0.309, 'old_overall': 0.47, 'wikitext_ppl': 46.864, 'distinct_2': 0.352, 'night_s': 1679.907} | rss 591 MB, free RAM 5.4 GB
+both_v2 26 {'acc_today': 0.694, 'acc_earlier': 0.32, 'old_overall': 0.465, 'wikitext_ppl': 44.759, 'distinct_2': 0.312, 'night_s': 2177.957} | rss 482 MB, free RAM 5.6 GB
+both_v2 27 {'acc_today': 0.562, 'acc_earlier': 0.314, 'old_overall': 0.46, 'wikitext_ppl': 45.657, 'distinct_2': 0.368, 'night_s': 2089.182} | rss 539 MB, free RAM 7.3 GB
+both_v2 28 {'acc_today': 0.598, 'acc_earlier': 0.298, 'old_overall': 0.45, 'wikitext_ppl': 48.447, 'distinct_2': 0.369, 'night_s': 1733.188} | rss 573 MB, free RAM 6.5 GB
+both_v2 29 {'acc_today': 0.579, 'acc_earlier': 0.322, 'old_overall': 0.43, 'wikitext_ppl': 47.613, 'distinct_2': 0.393, 'night_s': 1282.441} | rss 575 MB, free RAM 6.2 GB
+both_v2 30 {'acc_today': 0.619, 'acc_earlier': 0.288, 'old_overall': 0.46, 'wikitext_ppl': 49.374, 'distinct_2': 0.374, 'night_s': 1887.287} | rss 500 MB, free RAM 6.7 GB
+30DAY DONE 

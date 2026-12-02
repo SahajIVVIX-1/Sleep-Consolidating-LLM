@@ -1,0 +1,701 @@
+14:35:17 rss=1573MB free=5.7GB vram=8MB | === process start arm=both_v2 pid=14884 resume_from=0
+14:35:20 rss=1635MB free=5.6GB vram=738MB | day 1: night start, 50 notes, reservoir=0
+14:47:52 rss=1105MB free=6.4GB vram=738MB | day 1: dreams done n=300 candidates=1549 in 748s
+14:47:53 rss=1105MB free=6.4GB vram=738MB | day 1: pruned 0 stale, reservoir now 0
+14:47:53 rss=1105MB free=6.4GB vram=738MB | day 1: dataset built n=450 (new 300 + replay 150) replay_stats={'reservoir_before_prune': 0, 'pruned_stale': 0, 'n_past': 0, 'n_old': 150, 'n_text': 0, 'past_by_day': {}, 'batch_n': 450, 'max_len': 256, 'mean_len': 74.66, 'empty_items': 0} max_len=256 mean_len=75 empty=0 micro_batches=225 steps/epoch=29
+14:47:53 rss=1105MB free=6.4GB vram=738MB | day 1: train start
+14:47:58 rss=1225MB free=6.3GB vram=817MB | day 1: train step 1 epoch 0 loss 2.919 lr 5.00e-05
+14:48:02 rss=1230MB free=6.3GB vram=815MB | day 1: train step 2 epoch 0 loss 3.120 lr 7.50e-05
+14:48:43 rss=962MB free=5.5GB vram=815MB | day 1: train step 10 epoch 0 loss 2.119 lr 2.00e-04
+14:49:33 rss=962MB free=5.5GB vram=815MB | day 1: train step 20 epoch 0 loss 1.247 lr 1.89e-04
+14:50:17 rss=1047MB free=4.9GB vram=815MB | day 1: train step 30 epoch 1 loss 1.071 lr 1.64e-04
+14:51:05 rss=1011MB free=4.9GB vram=815MB | day 1: train step 40 epoch 1 loss 0.892 lr 1.29e-04
+14:51:59 rss=1733MB free=3.2GB vram=815MB | day 1: train step 50 epoch 1 loss 0.495 lr 9.01e-05
+14:52:52 rss=1651MB free=3.1GB vram=815MB | day 1: train step 60 epoch 2 loss 0.749 lr 5.23e-05
+14:53:39 rss=1619MB free=3.2GB vram=814MB | day 1: train step 70 epoch 2 loss 1.217 lr 2.20e-05
+14:54:32 rss=1691MB free=3.1GB vram=817MB | day 1: train step 80 epoch 2 loss 0.605 lr 3.85e-06
+14:55:05 rss=1600MB free=2.7GB vram=747MB | day 1: train done steps=87 loss_last=0.446 in 432s
+14:55:05 rss=570MB free=3.7GB vram=747MB | day 1: eval QA start
+14:55:13 rss=562MB free=3.8GB vram=747MB | day 1: eval QA done acc_today=0.280; old-skill eval start
+14:58:51 rss=444MB free=4.4GB vram=747MB | day 1: old-skill done 0.470; wikitext start
+14:59:19 rss=481MB free=4.4GB vram=747MB | day 1: wikitext done ppl=30.06
+14:59:22 rss=514MB free=4.4GB vram=747MB | day 1: checkpoint saved + row appended
+14:59:22 rss=514MB free=4.4GB vram=747MB | day 2: night start, 49 notes, reservoir=300
+15:09:14 rss=331MB free=4.3GB vram=747MB | day 2: dreams done n=294 candidates=1357 in 592s
+15:09:15 rss=566MB free=4.2GB vram=747MB | day 2: pruned 26 stale, reservoir now 274
+15:09:15 rss=572MB free=4.2GB vram=747MB | day 2: dataset built n=666 (new 294 + replay 372) replay_stats={'reservoir_before_prune': 300, 'pruned_stale': 26, 'n_past': 225, 'n_old': 147, 'n_text': 0, 'past_by_day': {1: 225}, 'batch_n': 666, 'max_len': 256, 'mean_len': 69.42342342342343, 'empty_items': 0} max_len=256 mean_len=69 empty=0 micro_batches=333 steps/epoch=42
+15:09:15 rss=572MB free=4.2GB vram=747MB | day 2: train start
+15:09:20 rss=527MB free=4.2GB vram=815MB | day 2: train step 1 epoch 0 loss 1.402 lr 3.33e-05
+15:09:24 rss=527MB free=4.2GB vram=814MB | day 2: train step 2 epoch 0 loss 1.888 lr 5.00e-05
+15:10:01 rss=528MB free=4.2GB vram=814MB | day 2: train step 10 epoch 0 loss 1.235 lr 1.83e-04
+15:10:46 rss=529MB free=4.0GB vram=815MB | day 2: train step 20 epoch 0 loss 1.674 lr 1.98e-04
+15:11:36 rss=529MB free=3.9GB vram=815MB | day 2: train step 30 epoch 0 loss 1.252 lr 1.88e-04
+15:12:23 rss=529MB free=3.9GB vram=815MB | day 2: train step 40 epoch 0 loss 1.459 lr 1.72e-04
+15:13:09 rss=529MB free=3.9GB vram=815MB | day 2: train step 50 epoch 1 loss 0.772 lr 1.50e-04
+15:13:57 rss=512MB free=4.6GB vram=815MB | day 2: train step 60 epoch 1 loss 0.717 lr 1.25e-04
+15:14:44 rss=515MB free=4.4GB vram=814MB | day 2: train step 70 epoch 1 loss 0.950 lr 9.72e-05
+15:15:31 rss=515MB free=4.5GB vram=816MB | day 2: train step 80 epoch 1 loss 0.732 lr 7.01e-05
+15:16:19 rss=515MB free=4.4GB vram=814MB | day 2: train step 90 epoch 2 loss 0.429 lr 4.53e-05
+15:17:08 rss=515MB free=4.3GB vram=815MB | day 2: train step 100 epoch 2 loss 0.551 lr 2.46e-05
+15:17:55 rss=515MB free=4.3GB vram=814MB | day 2: train step 110 epoch 2 loss 0.497 lr 9.56e-06
+15:18:41 rss=405MB free=4.7GB vram=814MB | day 2: train step 120 epoch 2 loss 0.414 lr 1.36e-06
+15:19:07 rss=405MB free=4.9GB vram=747MB | day 2: train done steps=126 loss_last=0.591 in 592s
+15:19:07 rss=405MB free=4.9GB vram=747MB | day 2: eval QA start
+15:19:19 rss=420MB free=4.9GB vram=747MB | day 2: eval QA done acc_today=0.250; old-skill eval start
+15:23:01 rss=438MB free=4.7GB vram=747MB | day 2: old-skill done 0.490; wikitext start
+15:23:31 rss=463MB free=5.0GB vram=747MB | day 2: wikitext done ppl=33.24
+15:23:33 rss=495MB free=5.0GB vram=747MB | day 2: checkpoint saved + row appended
+15:23:33 rss=495MB free=5.0GB vram=747MB | day 3: night start, 32 notes, reservoir=568
+15:30:10 rss=596MB free=4.9GB vram=747MB | day 3: dreams done n=192 candidates=868 in 397s
+15:30:10 rss=596MB free=4.9GB vram=747MB | day 3: pruned 16 stale, reservoir now 552
+15:30:11 rss=597MB free=4.9GB vram=747MB | day 3: dataset built n=480 (new 192 + replay 288) replay_stats={'reservoir_before_prune': 568, 'pruned_stale': 16, 'n_past': 192, 'n_old': 96, 'n_text': 0, 'past_by_day': {1: 96, 2: 96}, 'batch_n': 480, 'max_len': 246, 'mean_len': 66.79375, 'empty_items': 0} max_len=246 mean_len=67 empty=0 micro_batches=240 steps/epoch=30
+15:30:11 rss=597MB free=4.9GB vram=747MB | day 3: train start
+15:30:15 rss=543MB free=5.0GB vram=814MB | day 3: train step 1 epoch 0 loss 1.540 lr 4.44e-05
+15:30:20 rss=544MB free=4.9GB vram=815MB | day 3: train step 2 epoch 0 loss 1.414 lr 6.67e-05
+15:30:56 rss=544MB free=4.9GB vram=815MB | day 3: train step 10 epoch 0 loss 0.676 lr 2.00e-04
+15:31:42 rss=544MB free=4.8GB vram=815MB | day 3: train step 20 epoch 0 loss 1.413 lr 1.91e-04
+15:32:26 rss=544MB free=4.8GB vram=815MB | day 3: train step 30 epoch 0 loss 1.347 lr 1.69e-04
+15:33:12 rss=544MB free=4.8GB vram=815MB | day 3: train step 40 epoch 1 loss 0.825 lr 1.36e-04
+15:33:58 rss=544MB free=4.8GB vram=815MB | day 3: train step 50 epoch 1 loss 0.867 lr 9.81e-05
+15:34:42 rss=544MB free=4.8GB vram=814MB | day 3: train step 60 epoch 1 loss 1.094 lr 6.04e-05
+15:35:29 rss=544MB free=4.9GB vram=815MB | day 3: train step 70 epoch 2 loss 0.490 lr 2.86e-05
+15:36:14 rss=544MB free=4.8GB vram=816MB | day 3: train step 80 epoch 2 loss 0.593 lr 7.43e-06
+15:36:59 rss=544MB free=4.9GB vram=814MB | day 3: train step 90 epoch 2 loss 0.759 lr 0.00e+00
+15:36:59 rss=544MB free=4.9GB vram=747MB | day 3: train done steps=90 loss_last=0.759 in 409s
+15:37:00 rss=544MB free=4.9GB vram=747MB | day 3: eval QA start
+15:37:20 rss=544MB free=4.9GB vram=747MB | day 3: eval QA done acc_today=0.394; old-skill eval start
+15:40:51 rss=543MB free=4.9GB vram=747MB | day 3: old-skill done 0.470; wikitext start
+15:41:19 rss=546MB free=4.9GB vram=747MB | day 3: wikitext done ppl=34.27
+15:41:20 rss=570MB free=4.9GB vram=747MB | day 3: checkpoint saved + row appended
+15:41:21 rss=570MB free=4.9GB vram=747MB | day 4: night start, 37 notes, reservoir=744
+15:47:41 rss=604MB free=4.8GB vram=747MB | day 4: dreams done n=222 candidates=805 in 381s
+15:47:42 rss=604MB free=4.8GB vram=747MB | day 4: pruned 32 stale, reservoir now 712
+15:47:42 rss=604MB free=4.8GB vram=747MB | day 4: dataset built n=555 (new 222 + replay 333) replay_stats={'reservoir_before_prune': 744, 'pruned_stale': 32, 'n_past': 222, 'n_old': 111, 'n_text': 0, 'past_by_day': {1: 74, 2: 74, 3: 74}, 'batch_n': 555, 'max_len': 256, 'mean_len': 68.56036036036036, 'empty_items': 0} max_len=256 mean_len=69 empty=0 micro_batches=278 steps/epoch=35
+15:47:42 rss=604MB free=4.8GB vram=747MB | day 4: train start
+15:47:47 rss=550MB free=4.8GB vram=814MB | day 4: train step 1 epoch 0 loss 0.786 lr 4.00e-05
+15:47:52 rss=550MB free=4.9GB vram=815MB | day 4: train step 2 epoch 0 loss 1.063 lr 6.00e-05
+15:48:27 rss=553MB free=4.9GB vram=814MB | day 4: train step 10 epoch 0 loss 1.145 lr 2.00e-04
+15:49:12 rss=553MB free=4.8GB vram=814MB | day 4: train step 20 epoch 0 loss 1.013 lr 1.95e-04
+15:49:58 rss=939MB free=4.4GB vram=814MB | day 4: train step 30 epoch 0 loss 1.260 lr 1.79e-04
+15:50:41 rss=939MB free=4.3GB vram=814MB | day 4: train step 40 epoch 1 loss 0.547 lr 1.55e-04
+15:51:27 rss=939MB free=4.3GB vram=816MB | day 4: train step 50 epoch 1 loss 0.831 lr 1.25e-04
+15:52:13 rss=939MB free=4.3GB vram=815MB | day 4: train step 60 epoch 1 loss 0.935 lr 9.17e-05
+15:52:58 rss=938MB free=4.3GB vram=814MB | day 4: train step 70 epoch 1 loss 0.947 lr 5.98e-05
+15:53:43 rss=938MB free=4.3GB vram=815MB | day 4: train step 80 epoch 2 loss 0.410 lr 3.23e-05
+15:54:29 rss=1761MB free=3.6GB vram=814MB | day 4: train step 90 epoch 2 loss 0.292 lr 1.21e-05
+15:55:16 rss=1761MB free=3.5GB vram=815MB | day 4: train step 100 epoch 2 loss 0.422 lr 1.36e-06
+15:55:37 rss=1761MB free=3.5GB vram=747MB | day 4: train done steps=105 loss_last=0.635 in 475s
+15:55:37 rss=617MB free=4.6GB vram=747MB | day 4: eval QA start
+15:56:29 rss=552MB free=4.7GB vram=747MB | day 4: eval QA done acc_today=0.459; old-skill eval start
+16:00:13 rss=541MB free=4.4GB vram=747MB | day 4: old-skill done 0.465; wikitext start
+16:00:42 rss=550MB free=4.3GB vram=747MB | day 4: wikitext done ppl=36.73
+16:00:43 rss=573MB free=4.2GB vram=747MB | day 4: checkpoint saved + row appended
+16:00:43 rss=573MB free=4.3GB vram=747MB | day 5: night start, 32 notes, reservoir=934
+16:08:25 rss=267MB free=4.3GB vram=747MB | day 5: dreams done n=192 candidates=805 in 462s
+16:08:26 rss=548MB free=4.4GB vram=747MB | day 5: pruned 38 stale, reservoir now 896
+16:08:26 rss=553MB free=4.4GB vram=747MB | day 5: dataset built n=480 (new 192 + replay 288) replay_stats={'reservoir_before_prune': 934, 'pruned_stale': 38, 'n_past': 192, 'n_old': 96, 'n_text': 0, 'past_by_day': {1: 48, 2: 48, 3: 48, 4: 48}, 'batch_n': 480, 'max_len': 256, 'mean_len': 69.63958333333333, 'empty_items': 0} max_len=256 mean_len=70 empty=0 micro_batches=240 steps/epoch=30
+16:08:26 rss=553MB free=4.4GB vram=747MB | day 5: train start
+16:08:31 rss=509MB free=4.8GB vram=814MB | day 5: train step 1 epoch 0 loss 1.746 lr 4.44e-05
+16:08:35 rss=510MB free=4.8GB vram=814MB | day 5: train step 2 epoch 0 loss 0.731 lr 6.67e-05
+16:09:12 rss=511MB free=4.6GB vram=814MB | day 5: train step 10 epoch 0 loss 1.039 lr 2.00e-04
+16:09:59 rss=512MB free=4.6GB vram=814MB | day 5: train step 20 epoch 0 loss 1.523 lr 1.91e-04
+16:10:46 rss=724MB free=3.9GB vram=814MB | day 5: train step 30 epoch 0 loss 0.900 lr 1.69e-04
+16:11:33 rss=690MB free=4.2GB vram=815MB | day 5: train step 40 epoch 1 loss 0.750 lr 1.36e-04
+16:12:22 rss=655MB free=4.2GB vram=817MB | day 5: train step 50 epoch 1 loss 0.426 lr 9.81e-05
+16:13:11 rss=1083MB free=3.6GB vram=814MB | day 5: train step 60 epoch 1 loss 0.871 lr 6.04e-05
+16:13:59 rss=1083MB free=3.6GB vram=815MB | day 5: train step 70 epoch 2 loss 0.585 lr 2.86e-05
+16:14:49 rss=1083MB free=3.6GB vram=815MB | day 5: train step 80 epoch 2 loss 0.510 lr 7.43e-06
+16:15:36 rss=1084MB free=3.7GB vram=814MB | day 5: train step 90 epoch 2 loss 0.345 lr 0.00e+00
+16:15:36 rss=1084MB free=3.7GB vram=747MB | day 5: train done steps=90 loss_last=0.345 in 430s
+16:15:36 rss=614MB free=4.1GB vram=747MB | day 5: eval QA start
+16:16:37 rss=527MB free=4.3GB vram=747MB | day 5: eval QA done acc_today=0.409; old-skill eval start
+16:20:27 rss=530MB free=4.2GB vram=747MB | day 5: old-skill done 0.460; wikitext start
+16:20:56 rss=548MB free=4.1GB vram=747MB | day 5: wikitext done ppl=37.22
+16:20:57 rss=572MB free=4.1GB vram=747MB | day 5: checkpoint saved + row appended
+16:20:57 rss=572MB free=4.1GB vram=747MB | day 6: night start, 44 notes, reservoir=1088
+16:31:59 rss=607MB free=4.1GB vram=747MB | day 6: dreams done n=264 candidates=918 in 662s
+16:31:59 rss=607MB free=4.1GB vram=747MB | day 6: pruned 39 stale, reservoir now 1049
+16:32:00 rss=607MB free=4.1GB vram=747MB | day 6: dataset built n=660 (new 264 + replay 396) replay_stats={'reservoir_before_prune': 1088, 'pruned_stale': 39, 'n_past': 264, 'n_old': 132, 'n_text': 0, 'past_by_day': {1: 53, 2: 53, 3: 53, 4: 53, 5: 52}, 'batch_n': 660, 'max_len': 256, 'mean_len': 68.73333333333333, 'empty_items': 0} max_len=256 mean_len=69 empty=0 micro_batches=330 steps/epoch=42
+16:32:00 rss=607MB free=4.1GB vram=747MB | day 6: train start
+16:32:04 rss=554MB free=4.2GB vram=814MB | day 6: train step 1 epoch 0 loss 1.076 lr 3.33e-05
+16:32:09 rss=554MB free=4.2GB vram=817MB | day 6: train step 2 epoch 0 loss 0.712 lr 5.00e-05
+16:32:45 rss=554MB free=4.1GB vram=815MB | day 6: train step 10 epoch 0 loss 1.194 lr 1.83e-04
+16:33:29 rss=554MB free=4.2GB vram=815MB | day 6: train step 20 epoch 0 loss 1.282 lr 1.98e-04
+16:34:15 rss=554MB free=4.2GB vram=816MB | day 6: train step 30 epoch 0 loss 0.991 lr 1.88e-04
+16:35:01 rss=554MB free=4.2GB vram=817MB | day 6: train step 40 epoch 0 loss 1.051 lr 1.72e-04
+16:35:42 rss=555MB free=4.2GB vram=814MB | day 6: train step 50 epoch 1 loss 0.670 lr 1.50e-04
+16:36:46 rss=555MB free=4.1GB vram=815MB | day 6: train step 60 epoch 1 loss 0.631 lr 1.25e-04
+16:38:00 rss=554MB free=4.1GB vram=815MB | day 6: train step 70 epoch 1 loss 0.695 lr 9.72e-05
+16:39:13 rss=555MB free=4.1GB vram=815MB | day 6: train step 80 epoch 1 loss 0.679 lr 7.01e-05
+16:40:19 rss=555MB free=4.1GB vram=814MB | day 6: train step 90 epoch 2 loss 0.523 lr 4.53e-05
+16:41:31 rss=554MB free=4.2GB vram=814MB | day 6: train step 100 epoch 2 loss 0.398 lr 2.46e-05
+16:42:46 rss=554MB free=4.1GB vram=816MB | day 6: train step 110 epoch 2 loss 0.421 lr 9.56e-06
+16:43:58 rss=554MB free=4.2GB vram=814MB | day 6: train step 120 epoch 2 loss 0.687 lr 1.36e-06
+16:44:35 rss=554MB free=4.1GB vram=747MB | day 6: train done steps=126 loss_last=0.417 in 755s
+16:44:35 rss=554MB free=4.1GB vram=747MB | day 6: eval QA start
+16:46:17 rss=554MB free=4.2GB vram=747MB | day 6: eval QA done acc_today=0.545; old-skill eval start
+16:52:25 rss=555MB free=4.0GB vram=747MB | day 6: old-skill done 0.470; wikitext start
+16:53:09 rss=561MB free=4.0GB vram=747MB | day 6: wikitext done ppl=40.69
+16:53:11 rss=583MB free=3.9GB vram=747MB | day 6: checkpoint saved + row appended
+16:53:12 rss=583MB free=3.9GB vram=747MB | day 7: night start, 34 notes, reservoir=1313
+17:08:40 rss=615MB free=3.8GB vram=747MB | day 7: dreams done n=204 candidates=646 in 928s
+17:08:40 rss=615MB free=3.7GB vram=747MB | day 7: pruned 32 stale, reservoir now 1281
+17:08:41 rss=615MB free=3.7GB vram=747MB | day 7: dataset built n=510 (new 204 + replay 306) replay_stats={'reservoir_before_prune': 1313, 'pruned_stale': 32, 'n_past': 204, 'n_old': 102, 'n_text': 0, 'past_by_day': {1: 34, 2: 34, 3: 34, 4: 34, 5: 34, 6: 34}, 'batch_n': 510, 'max_len': 256, 'mean_len': 68.00588235294117, 'empty_items': 0} max_len=256 mean_len=68 empty=0 micro_batches=255 steps/epoch=32
+17:08:41 rss=615MB free=3.7GB vram=747MB | day 7: train start
+17:08:51 rss=562MB free=3.8GB vram=815MB | day 7: train step 1 epoch 0 loss 0.782 lr 4.44e-05
+17:09:00 rss=562MB free=3.8GB vram=815MB | day 7: train step 2 epoch 0 loss 1.274 lr 6.67e-05
+17:10:12 rss=563MB free=3.9GB vram=815MB | day 7: train step 10 epoch 0 loss 1.464 lr 2.00e-04
+17:11:45 rss=562MB free=3.7GB vram=815MB | day 7: train step 20 epoch 0 loss 0.993 lr 1.92e-04
+17:13:16 rss=562MB free=3.7GB vram=815MB | day 7: train step 30 epoch 0 loss 0.755 lr 1.73e-04
+17:14:49 rss=562MB free=3.7GB vram=815MB | day 7: train step 40 epoch 1 loss 0.655 lr 1.44e-04
+17:16:22 rss=562MB free=3.8GB vram=814MB | day 7: train step 50 epoch 1 loss 0.707 lr 1.09e-04
+17:18:13 rss=562MB free=3.8GB vram=814MB | day 7: train step 60 epoch 1 loss 0.727 lr 7.32e-05
+17:20:03 rss=562MB free=3.7GB vram=815MB | day 7: train step 70 epoch 2 loss 0.558 lr 4.09e-05
+18:54:53 rss=583MB free=3.1GB vram=816MB | day 7: train step 80 epoch 2 loss 0.482 lr 1.62e-05
+18:55:37 rss=583MB free=3.2GB vram=815MB | day 7: train step 90 epoch 2 loss 0.461 lr 2.34e-06
+18:56:05 rss=555MB free=3.2GB vram=747MB | day 7: train done steps=96 loss_last=0.429 in 6444s
+18:56:05 rss=547MB free=3.2GB vram=747MB | day 7: eval QA start
+18:57:24 rss=547MB free=3.3GB vram=747MB | day 7: eval QA done acc_today=0.444; old-skill eval start
+19:01:04 rss=547MB free=3.4GB vram=747MB | day 7: old-skill done 0.465; wikitext start
+19:01:33 rss=193MB free=4.3GB vram=747MB | day 7: wikitext done ppl=41.18
+19:01:34 rss=229MB free=4.4GB vram=747MB | day 7: checkpoint saved + row appended
+19:01:35 rss=490MB free=4.3GB vram=747MB | day 8: night start, 35 notes, reservoir=1485
+19:13:21 rss=583MB free=4.7GB vram=747MB | day 8: dreams done n=210 candidates=753 in 706s
+19:13:21 rss=583MB free=4.7GB vram=747MB | day 8: pruned 43 stale, reservoir now 1442
+19:13:22 rss=584MB free=4.7GB vram=747MB | day 8: dataset built n=525 (new 210 + replay 315) replay_stats={'reservoir_before_prune': 1485, 'pruned_stale': 43, 'n_past': 210, 'n_old': 105, 'n_text': 0, 'past_by_day': {1: 30, 2: 30, 3: 30, 4: 30, 5: 30, 6: 30, 7: 30}, 'batch_n': 525, 'max_len': 256, 'mean_len': 70.66095238095238, 'empty_items': 0} max_len=256 mean_len=71 empty=0 micro_batches=263 steps/epoch=33
+19:13:22 rss=584MB free=4.7GB vram=747MB | day 8: train start
+19:13:26 rss=534MB free=4.7GB vram=814MB | day 8: train step 1 epoch 0 loss 0.769 lr 4.44e-05
+19:13:31 rss=534MB free=4.7GB vram=814MB | day 8: train step 2 epoch 0 loss 1.087 lr 6.67e-05
+19:14:07 rss=534MB free=4.7GB vram=815MB | day 8: train step 10 epoch 0 loss 0.919 lr 2.00e-04
+19:14:50 rss=535MB free=4.7GB vram=815MB | day 8: train step 20 epoch 0 loss 0.789 lr 1.93e-04
+19:15:35 rss=1116MB free=3.9GB vram=815MB | day 8: train step 30 epoch 0 loss 1.431 lr 1.74e-04
+19:16:20 rss=1114MB free=3.9GB vram=815MB | day 8: train step 40 epoch 1 loss 0.630 lr 1.47e-04
+19:17:06 rss=1085MB free=4.0GB vram=815MB | day 8: train step 50 epoch 1 loss 0.726 lr 1.14e-04
+19:17:51 rss=1086MB free=3.9GB vram=815MB | day 8: train step 60 epoch 1 loss 0.417 lr 7.92e-05
+19:18:36 rss=1085MB free=4.0GB vram=815MB | day 8: train step 70 epoch 2 loss 0.350 lr 4.70e-05
+19:19:22 rss=1085MB free=4.0GB vram=815MB | day 8: train step 80 epoch 2 loss 0.544 lr 2.12e-05
+19:20:08 rss=1085MB free=3.8GB vram=815MB | day 8: train step 90 epoch 2 loss 0.399 lr 4.89e-06
+19:20:48 rss=1085MB free=4.0GB vram=747MB | day 8: train done steps=99 loss_last=0.303 in 446s
+19:20:48 rss=597MB free=4.4GB vram=747MB | day 8: eval QA start
+19:22:20 rss=540MB free=4.4GB vram=747MB | day 8: eval QA done acc_today=0.566; old-skill eval start
+19:26:16 rss=536MB free=4.0GB vram=747MB | day 8: old-skill done 0.440; wikitext start
+19:26:46 rss=539MB free=4.0GB vram=747MB | day 8: wikitext done ppl=41.81
+19:26:48 rss=562MB free=3.9GB vram=747MB | day 8: checkpoint saved + row appended
+19:26:48 rss=562MB free=3.9GB vram=747MB | day 9: night start, 21 notes, reservoir=1500
+19:35:25 rss=422MB free=3.3GB vram=747MB | day 9: dreams done n=126 candidates=471 in 517s
+19:35:25 rss=550MB free=3.2GB vram=747MB | day 9: pruned 31 stale, reservoir now 1469
+19:35:25 rss=552MB free=3.2GB vram=747MB | day 9: dataset built n=315 (new 126 + replay 189) replay_stats={'reservoir_before_prune': 1500, 'pruned_stale': 31, 'n_past': 126, 'n_old': 63, 'n_text': 0, 'past_by_day': {1: 16, 2: 16, 3: 16, 4: 16, 5: 16, 6: 16, 7: 15, 8: 15}, 'batch_n': 315, 'max_len': 240, 'mean_len': 64.61904761904762, 'empty_items': 0} max_len=240 mean_len=65 empty=0 micro_batches=158 steps/epoch=20
+19:35:25 rss=552MB free=3.2GB vram=747MB | day 9: train start
+19:35:32 rss=515MB free=2.1GB vram=815MB | day 9: train step 1 epoch 0 loss 1.002 lr 6.67e-05
+19:35:55 rss=486MB free=0.0GB vram=815MB | day 9: train step 2 epoch 0 loss 0.953 lr 1.00e-04
+19:36:54 rss=370MB free=8.2GB vram=815MB | day 9: train step 10 epoch 0 loss 1.075 lr 1.97e-04
+19:37:41 rss=372MB free=7.9GB vram=814MB | day 9: train step 20 epoch 0 loss 0.646 lr 1.69e-04
+19:38:29 rss=373MB free=7.9GB vram=814MB | day 9: train step 30 epoch 1 loss 0.976 lr 1.17e-04
+19:39:15 rss=377MB free=7.8GB vram=814MB | day 9: train step 40 epoch 1 loss 0.442 lr 6.04e-05
+19:40:03 rss=377MB free=7.8GB vram=815MB | day 9: train step 50 epoch 2 loss 0.358 lr 1.65e-05
+19:40:50 rss=378MB free=7.5GB vram=814MB | day 9: train step 60 epoch 2 loss 0.419 lr 0.00e+00
+19:40:50 rss=379MB free=7.5GB vram=747MB | day 9: train done steps=60 loss_last=0.419 in 324s
+19:40:50 rss=380MB free=7.5GB vram=747MB | day 9: eval QA start
+19:42:41 rss=400MB free=7.6GB vram=747MB | day 9: eval QA done acc_today=0.614; old-skill eval start
+19:46:19 rss=415MB free=7.5GB vram=747MB | day 9: old-skill done 0.485; wikitext start
+19:46:51 rss=451MB free=7.7GB vram=747MB | day 9: wikitext done ppl=43.03
+19:46:52 rss=484MB free=7.6GB vram=747MB | day 9: checkpoint saved + row appended
+19:46:52 rss=484MB free=7.6GB vram=747MB | day 10: night start, 50 notes, reservoir=1500
+20:06:27 rss=219MB free=8.3GB vram=747MB | day 10: dreams done n=300 candidates=1150 in 1175s
+20:06:28 rss=506MB free=8.2GB vram=747MB | day 10: pruned 45 stale, reservoir now 1455
+20:06:28 rss=521MB free=8.2GB vram=747MB | day 10: dataset built n=750 (new 300 + replay 450) replay_stats={'reservoir_before_prune': 1500, 'pruned_stale': 45, 'n_past': 300, 'n_old': 150, 'n_text': 0, 'past_by_day': {1: 34, 2: 34, 3: 34, 4: 33, 5: 33, 6: 33, 7: 33, 8: 33, 9: 33}, 'batch_n': 750, 'max_len': 256, 'mean_len': 67.824, 'empty_items': 0} max_len=256 mean_len=68 empty=0 micro_batches=375 steps/epoch=47
+20:06:28 rss=521MB free=8.2GB vram=747MB | day 10: train start
+20:06:34 rss=491MB free=7.3GB vram=815MB | day 10: train step 1 epoch 0 loss 1.533 lr 2.86e-05
+20:06:50 rss=492MB free=2.4GB vram=815MB | day 10: train step 2 epoch 0 loss 1.350 lr 4.29e-05
+20:08:01 rss=366MB free=9.0GB vram=814MB | day 10: train step 10 epoch 0 loss 1.280 lr 1.57e-04
+20:09:32 rss=370MB free=8.6GB vram=815MB | day 10: train step 20 epoch 0 loss 0.938 lr 1.99e-04
+20:10:18 rss=374MB free=8.8GB vram=816MB | day 10: train step 30 epoch 0 loss 1.151 lr 1.92e-04
+20:11:04 rss=375MB free=8.7GB vram=815MB | day 10: train step 40 epoch 0 loss 1.650 lr 1.80e-04
+20:11:56 rss=375MB free=7.8GB vram=815MB | day 10: train step 50 epoch 1 loss 0.800 lr 1.63e-04
+20:12:50 rss=375MB free=7.4GB vram=815MB | day 10: train step 60 epoch 1 loss 0.678 lr 1.42e-04
+20:13:42 rss=1023MB free=6.2GB vram=815MB | day 10: train step 70 epoch 1 loss 0.539 lr 1.18e-04
+20:14:39 rss=1024MB free=6.2GB vram=815MB | day 10: train step 80 epoch 1 loss 1.085 lr 9.38e-05
+20:15:35 rss=1016MB free=6.6GB vram=815MB | day 10: train step 90 epoch 1 loss 0.877 lr 6.96e-05
+20:16:25 rss=1016MB free=6.4GB vram=816MB | day 10: train step 100 epoch 2 loss 0.502 lr 4.72e-05
+20:17:16 rss=1016MB free=6.4GB vram=815MB | day 10: train step 110 epoch 2 loss 0.734 lr 2.80e-05
+20:18:07 rss=1016MB free=6.5GB vram=815MB | day 10: train step 120 epoch 2 loss 0.616 lr 1.32e-05
+20:18:59 rss=1016MB free=6.4GB vram=815MB | day 10: train step 130 epoch 2 loss 0.346 lr 3.68e-06
+20:19:47 rss=1016MB free=6.6GB vram=815MB | day 10: train step 140 epoch 2 loss 0.821 lr 3.06e-08
+20:19:52 rss=1016MB free=6.5GB vram=747MB | day 10: train done steps=141 loss_last=0.445 in 804s
+20:19:52 rss=440MB free=7.1GB vram=747MB | day 10: eval QA start
+20:21:41 rss=399MB free=7.1GB vram=747MB | day 10: eval QA done acc_today=0.540; old-skill eval start
+20:25:14 rss=415MB free=7.3GB vram=747MB | day 10: old-skill done 0.490; wikitext start
+20:25:43 rss=451MB free=7.4GB vram=747MB | day 10: wikitext done ppl=43.52
+20:25:44 rss=483MB free=7.4GB vram=747MB | day 10: checkpoint saved + row appended
+20:25:44 rss=483MB free=7.4GB vram=747MB | day 11: night start, 47 notes, reservoir=1500
+20:39:27 rss=584MB free=7.4GB vram=747MB | day 11: dreams done n=282 candidates=1236 in 822s
+20:39:27 rss=584MB free=7.4GB vram=747MB | day 11: pruned 17 stale, reservoir now 1483
+20:39:27 rss=584MB free=7.4GB vram=747MB | day 11: dataset built n=705 (new 282 + replay 423) replay_stats={'reservoir_before_prune': 1500, 'pruned_stale': 17, 'n_past': 282, 'n_old': 141, 'n_text': 0, 'past_by_day': {1: 29, 2: 29, 3: 28, 4: 28, 5: 28, 6: 28, 7: 28, 8: 28, 9: 28, 10: 28}, 'batch_n': 705, 'max_len': 256, 'mean_len': 67.80992907801418, 'empty_items': 0} max_len=256 mean_len=68 empty=0 micro_batches=353 steps/epoch=45
+20:39:27 rss=584MB free=7.4GB vram=747MB | day 11: train start
+20:39:32 rss=531MB free=7.5GB vram=814MB | day 11: train step 1 epoch 0 loss 0.877 lr 3.08e-05
+20:39:37 rss=532MB free=7.5GB vram=815MB | day 11: train step 2 epoch 0 loss 0.806 lr 4.62e-05
+20:40:15 rss=532MB free=7.5GB vram=814MB | day 11: train step 10 epoch 0 loss 1.054 lr 1.69e-04
+20:41:02 rss=532MB free=7.4GB vram=816MB | day 11: train step 20 epoch 0 loss 0.992 lr 1.98e-04
+20:41:48 rss=532MB free=7.5GB vram=814MB | day 11: train step 30 epoch 0 loss 0.669 lr 1.91e-04
+20:42:35 rss=532MB free=7.4GB vram=817MB | day 11: train step 40 epoch 0 loss 0.980 lr 1.77e-04
+20:43:19 rss=532MB free=7.4GB vram=815MB | day 11: train step 50 epoch 1 loss 0.710 lr 1.58e-04
+20:44:06 rss=532MB free=7.4GB vram=814MB | day 11: train step 60 epoch 1 loss 0.500 lr 1.35e-04
+20:44:54 rss=532MB free=7.4GB vram=814MB | day 11: train step 70 epoch 1 loss 0.502 lr 1.10e-04
+20:45:41 rss=532MB free=7.5GB vram=815MB | day 11: train step 80 epoch 1 loss 0.579 lr 8.46e-05
+20:46:26 rss=532MB free=7.5GB vram=814MB | day 11: train step 90 epoch 1 loss 1.194 lr 6.00e-05
+20:47:14 rss=599MB free=7.0GB vram=814MB | day 11: train step 100 epoch 2 loss 0.435 lr 3.79e-05
+20:48:04 rss=566MB free=7.1GB vram=815MB | day 11: train step 110 epoch 2 loss 0.523 lr 2.00e-05
+20:48:53 rss=543MB free=7.1GB vram=815MB | day 11: train step 120 epoch 2 loss 0.431 lr 7.37e-06
+20:49:42 rss=543MB free=7.2GB vram=814MB | day 11: train step 130 epoch 2 loss 0.369 lr 8.28e-07
+20:50:04 rss=543MB free=7.1GB vram=747MB | day 11: train done steps=135 loss_last=0.025 in 637s
+20:50:04 rss=543MB free=7.2GB vram=747MB | day 11: eval QA start
+20:52:54 rss=424MB free=0.0GB vram=747MB | day 11: eval QA done acc_today=0.604; old-skill eval start
+21:00:07 rss=332MB free=6.9GB vram=747MB | day 11: old-skill done 0.500; wikitext start
+21:00:39 rss=378MB free=6.5GB vram=747MB | day 11: wikitext done ppl=44.76
+21:00:40 rss=413MB free=6.5GB vram=747MB | day 11: checkpoint saved + row appended
+21:00:40 rss=475MB free=6.4GB vram=747MB | day 12: night start, 49 notes, reservoir=1500
+21:17:58 rss=263MB free=7.2GB vram=747MB | day 12: dreams done n=294 candidates=1109 in 1037s
+21:17:58 rss=548MB free=7.0GB vram=747MB | day 12: pruned 59 stale, reservoir now 1441
+21:17:58 rss=551MB free=7.0GB vram=747MB | day 12: dataset built n=735 (new 294 + replay 441) replay_stats={'reservoir_before_prune': 1500, 'pruned_stale': 59, 'n_past': 294, 'n_old': 147, 'n_text': 0, 'past_by_day': {1: 27, 2: 27, 3: 27, 4: 27, 5: 27, 6: 27, 7: 27, 8: 27, 9: 26, 10: 26, 11: 26}, 'batch_n': 735, 'max_len': 256, 'mean_len': 69.00544217687074, 'empty_items': 0} max_len=256 mean_len=69 empty=0 micro_batches=368 steps/epoch=46
+21:17:58 rss=551MB free=7.0GB vram=747MB | day 12: train start
+21:18:03 rss=515MB free=7.0GB vram=817MB | day 12: train step 1 epoch 0 loss 0.706 lr 3.08e-05
+21:18:07 rss=515MB free=7.0GB vram=815MB | day 12: train step 2 epoch 0 loss 0.903 lr 4.62e-05
+21:18:42 rss=516MB free=7.1GB vram=814MB | day 12: train step 10 epoch 0 loss 1.234 lr 1.69e-04
+21:19:27 rss=516MB free=7.0GB vram=815MB | day 12: train step 20 epoch 0 loss 1.388 lr 1.98e-04
+21:20:13 rss=517MB free=7.0GB vram=815MB | day 12: train step 30 epoch 0 loss 0.769 lr 1.91e-04
+21:20:58 rss=517MB free=7.0GB vram=815MB | day 12: train step 40 epoch 0 loss 0.824 lr 1.78e-04
+21:21:42 rss=517MB free=7.0GB vram=815MB | day 12: train step 50 epoch 1 loss 0.444 lr 1.60e-04
+21:22:28 rss=517MB free=7.0GB vram=815MB | day 12: train step 60 epoch 1 loss 0.574 lr 1.38e-04
+21:23:13 rss=516MB free=7.1GB vram=814MB | day 12: train step 70 epoch 1 loss 0.662 lr 1.14e-04
+21:23:59 rss=516MB free=7.1GB vram=815MB | day 12: train step 80 epoch 1 loss 0.581 lr 8.87e-05
+21:24:42 rss=517MB free=7.0GB vram=815MB | day 12: train step 90 epoch 1 loss 0.669 lr 6.44e-05
+21:25:28 rss=517MB free=6.7GB vram=815MB | day 12: train step 100 epoch 2 loss 0.494 lr 4.22e-05
+21:26:20 rss=517MB free=6.6GB vram=815MB | day 12: train step 110 epoch 2 loss 0.635 lr 2.38e-05
+21:27:11 rss=517MB free=6.6GB vram=815MB | day 12: train step 120 epoch 2 loss 0.383 lr 1.01e-05
+21:28:04 rss=563MB free=6.3GB vram=816MB | day 12: train step 130 epoch 2 loss 0.386 lr 2.01e-06
+21:28:56 rss=563MB free=5.4GB vram=747MB | day 12: train done steps=138 loss_last=0.584 in 657s
+21:28:56 rss=563MB free=5.4GB vram=747MB | day 12: eval QA start
+21:33:04 rss=68MB free=1.2GB vram=747MB | day 12: eval QA done acc_today=0.530; old-skill eval start
+21:39:12 rss=99MB free=8.2GB vram=747MB | day 12: old-skill done 0.480; wikitext start
+21:39:44 rss=163MB free=8.1GB vram=747MB | day 12: wikitext done ppl=44.99
+21:39:45 rss=201MB free=8.1GB vram=747MB | day 12: checkpoint saved + row appended
+21:39:46 rss=468MB free=7.9GB vram=747MB | day 13: night start, 35 notes, reservoir=1500
+21:55:11 rss=253MB free=7.1GB vram=747MB | day 13: dreams done n=210 candidates=635 in 925s
+21:55:11 rss=538MB free=6.9GB vram=747MB | day 13: pruned 24 stale, reservoir now 1476
+21:55:11 rss=540MB free=6.9GB vram=747MB | day 13: dataset built n=525 (new 210 + replay 315) replay_stats={'reservoir_before_prune': 1500, 'pruned_stale': 24, 'n_past': 210, 'n_old': 105, 'n_text': 0, 'past_by_day': {1: 18, 2: 18, 3: 18, 4: 18, 5: 18, 6: 18, 7: 17, 8: 17, 9: 17, 10: 17, 11: 17, 12: 17}, 'batch_n': 525, 'max_len': 256, 'mean_len': 68.6704761904762, 'empty_items': 0} max_len=256 mean_len=69 empty=0 micro_batches=263 steps/epoch=33
+21:55:11 rss=540MB free=6.9GB vram=747MB | day 13: train start
+21:55:17 rss=501MB free=7.0GB vram=816MB | day 13: train step 1 epoch 0 loss 0.733 lr 4.44e-05
+21:55:21 rss=501MB free=7.0GB vram=814MB | day 13: train step 2 epoch 0 loss 0.963 lr 6.67e-05
+21:56:01 rss=502MB free=6.8GB vram=814MB | day 13: train step 10 epoch 0 loss 1.250 lr 2.00e-04
+21:56:50 rss=502MB free=6.8GB vram=815MB | day 13: train step 20 epoch 0 loss 0.976 lr 1.93e-04
+21:57:39 rss=500MB free=7.2GB vram=815MB | day 13: train step 30 epoch 0 loss 0.900 lr 1.74e-04
+21:58:28 rss=501MB free=7.0GB vram=815MB | day 13: train step 40 epoch 1 loss 0.497 lr 1.47e-04
+21:59:17 rss=501MB free=7.0GB vram=815MB | day 13: train step 50 epoch 1 loss 0.381 lr 1.14e-04
+22:00:07 rss=501MB free=7.0GB vram=815MB | day 13: train step 60 epoch 1 loss 0.631 lr 7.92e-05
+22:00:56 rss=501MB free=6.9GB vram=815MB | day 13: train step 70 epoch 2 loss 0.585 lr 4.70e-05
+22:01:45 rss=501MB free=7.0GB vram=815MB | day 13: train step 80 epoch 2 loss 0.325 lr 2.12e-05
+22:02:35 rss=502MB free=7.0GB vram=815MB | day 13: train step 90 epoch 2 loss 0.395 lr 4.89e-06
+22:03:19 rss=501MB free=7.1GB vram=747MB | day 13: train done steps=99 loss_last=0.481 in 487s
+22:03:19 rss=501MB free=7.1GB vram=747MB | day 13: eval QA start
+22:05:59 rss=502MB free=6.9GB vram=747MB | day 13: eval QA done acc_today=0.514; old-skill eval start
+22:10:04 rss=504MB free=7.1GB vram=747MB | day 13: old-skill done 0.465; wikitext start
+22:10:36 rss=532MB free=7.0GB vram=747MB | day 13: wikitext done ppl=43.30
+22:10:37 rss=557MB free=7.0GB vram=747MB | day 13: checkpoint saved + row appended
+22:10:37 rss=557MB free=7.0GB vram=747MB | day 14: night start, 36 notes, reservoir=1500
+22:24:59 rss=585MB free=6.1GB vram=747MB | day 14: dreams done n=216 candidates=842 in 862s
+22:25:00 rss=585MB free=6.0GB vram=747MB | day 14: pruned 19 stale, reservoir now 1481
+22:25:00 rss=585MB free=6.0GB vram=747MB | day 14: dataset built n=540 (new 216 + replay 324) replay_stats={'reservoir_before_prune': 1500, 'pruned_stale': 19, 'n_past': 216, 'n_old': 108, 'n_text': 0, 'past_by_day': {1: 17, 2: 17, 3: 17, 4: 17, 5: 17, 6: 17, 7: 17, 8: 17, 9: 16, 10: 16, 11: 16, 12: 16, 13: 16}, 'batch_n': 540, 'max_len': 256, 'mean_len': 67.78333333333333, 'empty_items': 0} max_len=256 mean_len=68 empty=0 micro_batches=270 steps/epoch=34
+22:25:00 rss=585MB free=6.0GB vram=747MB | day 14: train start
+22:25:05 rss=538MB free=6.5GB vram=816MB | day 14: train step 1 epoch 0 loss 1.190 lr 4.00e-05
+22:25:11 rss=538MB free=6.3GB vram=815MB | day 14: train step 2 epoch 0 loss 1.470 lr 6.00e-05
+22:25:54 rss=585MB free=6.1GB vram=815MB | day 14: train step 10 epoch 0 loss 1.105 lr 2.00e-04
+22:26:46 rss=1307MB free=5.5GB vram=814MB | day 14: train step 20 epoch 0 loss 1.482 lr 1.94e-04
+22:27:52 rss=1303MB free=5.3GB vram=814MB | day 14: train step 30 epoch 0 loss 0.966 lr 1.78e-04
+22:28:55 rss=1303MB free=5.3GB vram=815MB | day 14: train step 40 epoch 1 loss 0.717 lr 1.52e-04
+22:29:58 rss=1303MB free=5.4GB vram=815MB | day 14: train step 50 epoch 1 loss 0.778 lr 1.20e-04
+22:30:59 rss=1303MB free=5.6GB vram=814MB | day 14: train step 60 epoch 1 loss 0.538 lr 8.64e-05
+22:31:59 rss=1275MB free=5.7GB vram=817MB | day 14: train step 70 epoch 2 loss 0.251 lr 5.40e-05
+22:32:50 rss=1275MB free=6.1GB vram=816MB | day 14: train step 80 epoch 2 loss 0.555 lr 2.69e-05
+22:33:40 rss=1275MB free=5.8GB vram=815MB | day 14: train step 90 epoch 2 loss 0.382 lr 8.28e-06
+22:34:33 rss=1275MB free=5.1GB vram=815MB | day 14: train step 100 epoch 2 loss 0.570 lr 2.33e-07
+22:34:41 rss=1275MB free=5.0GB vram=747MB | day 14: train done steps=102 loss_last=0.387 in 581s
+22:34:42 rss=571MB free=5.7GB vram=747MB | day 14: eval QA start
+22:37:20 rss=508MB free=5.9GB vram=747MB | day 14: eval QA done acc_today=0.542; old-skill eval start
+22:41:44 rss=513MB free=5.9GB vram=747MB | day 14: old-skill done 0.470; wikitext start
+22:43:00 rss=67MB free=7.5GB vram=747MB | day 14: wikitext done ppl=44.86
+22:43:01 rss=124MB free=7.4GB vram=747MB | day 14: checkpoint saved + row appended
+22:43:02 rss=405MB free=7.2GB vram=747MB | day 15: night start, 45 notes, reservoir=1500
+22:59:49 rss=261MB free=5.2GB vram=747MB | day 15: dreams done n=270 candidates=923 in 1006s
+22:59:49 rss=545MB free=5.1GB vram=747MB | day 15: pruned 19 stale, reservoir now 1481
+22:59:49 rss=548MB free=5.1GB vram=747MB | day 15: dataset built n=675 (new 270 + replay 405) replay_stats={'reservoir_before_prune': 1500, 'pruned_stale': 19, 'n_past': 270, 'n_old': 135, 'n_text': 0, 'past_by_day': {1: 20, 2: 20, 3: 20, 4: 20, 5: 19, 6: 19, 7: 19, 8: 19, 9: 19, 10: 19, 11: 19, 12: 19, 13: 19, 14: 19}, 'batch_n': 675, 'max_len': 256, 'mean_len': 69.59555555555555, 'empty_items': 0} max_len=256 mean_len=70 empty=0 micro_batches=338 steps/epoch=43
+22:59:49 rss=548MB free=5.1GB vram=747MB | day 15: train start
+22:59:55 rss=511MB free=5.1GB vram=814MB | day 15: train step 1 epoch 0 loss 0.904 lr 3.33e-05
+23:00:00 rss=512MB free=5.1GB vram=815MB | day 15: train step 2 epoch 0 loss 0.815 lr 5.00e-05
+23:00:45 rss=513MB free=3.8GB vram=814MB | day 15: train step 10 epoch 0 loss 0.906 lr 1.83e-04
+23:02:36 rss=335MB free=7.7GB vram=815MB | day 15: train step 20 epoch 0 loss 0.625 lr 1.98e-04
+23:03:36 rss=674MB free=7.5GB vram=815MB | day 15: train step 30 epoch 0 loss 0.693 lr 1.89e-04
+23:04:32 rss=628MB free=7.0GB vram=815MB | day 15: train step 40 epoch 0 loss 1.121 lr 1.73e-04
+23:05:17 rss=629MB free=7.1GB vram=815MB | day 15: train step 50 epoch 1 loss 0.608 lr 1.52e-04
+23:06:53 rss=363MB free=7.0GB vram=815MB | day 15: train step 60 epoch 1 loss 0.554 lr 1.28e-04
+23:07:52 rss=414MB free=6.9GB vram=814MB | day 15: train step 70 epoch 1 loss 0.590 lr 1.01e-04
+23:08:48 rss=368MB free=6.9GB vram=814MB | day 15: train step 80 epoch 1 loss 0.727 lr 7.48e-05
+23:09:37 rss=369MB free=7.1GB vram=815MB | day 15: train step 90 epoch 2 loss 0.250 lr 5.00e-05
+23:10:30 rss=369MB free=7.4GB vram=817MB | day 15: train step 100 epoch 2 loss 0.371 lr 2.88e-05
+23:11:27 rss=369MB free=6.9GB vram=815MB | day 15: train step 110 epoch 2 loss 0.276 lr 1.27e-05
+23:12:59 rss=360MB free=7.6GB vram=815MB | day 15: train step 120 epoch 2 loss 0.330 lr 2.91e-06
+23:13:51 rss=363MB free=6.9GB vram=747MB | day 15: train done steps=129 loss_last=0.345 in 841s
+23:13:51 rss=364MB free=7.2GB vram=747MB | day 15: eval QA start
+23:17:13 rss=393MB free=7.5GB vram=747MB | day 15: eval QA done acc_today=0.556; old-skill eval start
+23:20:53 rss=412MB free=7.5GB vram=747MB | day 15: old-skill done 0.445; wikitext start
+23:21:20 rss=451MB free=7.5GB vram=747MB | day 15: wikitext done ppl=46.03
+23:21:21 rss=484MB free=7.4GB vram=747MB | day 15: checkpoint saved + row appended
+23:21:21 rss=484MB free=7.4GB vram=747MB | day 16: night start, 47 notes, reservoir=1500
+23:40:40 rss=226MB free=7.5GB vram=747MB | day 16: dreams done n=282 candidates=866 in 1159s
+23:40:42 rss=513MB free=7.3GB vram=747MB | day 16: pruned 21 stale, reservoir now 1479
+23:40:42 rss=522MB free=7.3GB vram=747MB | day 16: dataset built n=705 (new 282 + replay 423) replay_stats={'reservoir_before_prune': 1500, 'pruned_stale': 21, 'n_past': 282, 'n_old': 141, 'n_text': 0, 'past_by_day': {1: 19, 2: 19, 3: 19, 4: 19, 5: 19, 6: 19, 7: 19, 8: 19, 9: 19, 10: 19, 11: 19, 12: 19, 13: 18, 14: 18, 15: 18}, 'batch_n': 705, 'max_len': 256, 'mean_len': 67.78297872340426, 'empty_items': 0} max_len=256 mean_len=68 empty=0 micro_batches=353 steps/epoch=45
+23:40:42 rss=522MB free=7.3GB vram=747MB | day 16: train start
+23:40:55 rss=490MB free=7.4GB vram=814MB | day 16: train step 1 epoch 0 loss 1.019 lr 3.08e-05
+23:41:04 rss=492MB free=7.4GB vram=814MB | day 16: train step 2 epoch 0 loss 1.155 lr 4.62e-05
+23:42:11 rss=494MB free=7.6GB vram=814MB | day 16: train step 10 epoch 0 loss 1.219 lr 1.69e-04
+23:43:00 rss=497MB free=7.4GB vram=815MB | day 16: train step 20 epoch 0 loss 0.900 lr 1.98e-04
+23:43:48 rss=497MB free=7.4GB vram=815MB | day 16: train step 30 epoch 0 loss 1.173 lr 1.91e-04
+23:44:32 rss=497MB free=7.4GB vram=815MB | day 16: train step 40 epoch 0 loss 0.855 lr 1.77e-04
+23:45:15 rss=498MB free=7.4GB vram=814MB | day 16: train step 50 epoch 1 loss 0.507 lr 1.58e-04
+23:46:01 rss=498MB free=7.3GB vram=815MB | day 16: train step 60 epoch 1 loss 0.728 lr 1.35e-04
+23:46:47 rss=498MB free=7.2GB vram=814MB | day 16: train step 70 epoch 1 loss 0.569 lr 1.10e-04
+23:47:31 rss=498MB free=7.4GB vram=815MB | day 16: train step 80 epoch 1 loss 0.512 lr 8.46e-05
+23:48:14 rss=498MB free=7.3GB vram=814MB | day 16: train step 90 epoch 1 loss 0.047 lr 6.00e-05
+23:49:00 rss=998MB free=7.0GB vram=814MB | day 16: train step 100 epoch 2 loss 0.304 lr 3.79e-05
+23:49:44 rss=998MB free=6.9GB vram=814MB | day 16: train step 110 epoch 2 loss 0.637 lr 2.00e-05
+23:50:28 rss=999MB free=7.0GB vram=815MB | day 16: train step 120 epoch 2 loss 0.463 lr 7.37e-06
+23:51:14 rss=998MB free=6.9GB vram=815MB | day 16: train step 130 epoch 2 loss 0.463 lr 8.28e-07
+23:51:32 rss=999MB free=6.9GB vram=747MB | day 16: train done steps=135 loss_last=0.400 in 649s
+23:51:32 rss=635MB free=7.3GB vram=747MB | day 16: eval QA start
+23:54:24 rss=426MB free=7.6GB vram=747MB | day 16: eval QA done acc_today=0.531; old-skill eval start
+23:58:07 rss=440MB free=7.4GB vram=747MB | day 16: old-skill done 0.475; wikitext start
+23:58:34 rss=476MB free=7.4GB vram=747MB | day 16: wikitext done ppl=45.71
+23:58:35 rss=501MB free=7.3GB vram=747MB | day 16: checkpoint saved + row appended
+23:58:35 rss=501MB free=7.3GB vram=747MB | day 17: night start, 25 notes, reservoir=1500
+00:08:10 rss=585MB free=7.1GB vram=747MB | day 17: dreams done n=150 candidates=485 in 574s
+00:08:10 rss=585MB free=7.1GB vram=747MB | day 17: pruned 17 stale, reservoir now 1483
+00:08:10 rss=585MB free=7.1GB vram=747MB | day 17: dataset built n=375 (new 150 + replay 225) replay_stats={'reservoir_before_prune': 1500, 'pruned_stale': 17, 'n_past': 150, 'n_old': 75, 'n_text': 0, 'past_by_day': {1: 10, 2: 10, 3: 10, 4: 10, 5: 10, 6: 10, 7: 9, 8: 9, 9: 9, 10: 9, 11: 9, 12: 9, 13: 9, 14: 9, 15: 9, 16: 9}, 'batch_n': 375, 'max_len': 256, 'mean_len': 69.69066666666667, 'empty_items': 0} max_len=256 mean_len=70 empty=0 micro_batches=188 steps/epoch=24
+00:08:10 rss=585MB free=7.1GB vram=747MB | day 17: train start
+00:08:14 rss=538MB free=7.1GB vram=814MB | day 17: train step 1 epoch 0 loss 1.388 lr 5.71e-05
+00:08:19 rss=538MB free=7.1GB vram=814MB | day 17: train step 2 epoch 0 loss 1.413 lr 8.57e-05
+00:08:54 rss=537MB free=7.2GB vram=817MB | day 17: train step 10 epoch 0 loss 0.657 lr 1.99e-04
+00:09:38 rss=537MB free=7.2GB vram=815MB | day 17: train step 20 epoch 0 loss 1.339 lr 1.81e-04
+00:10:22 rss=621MB free=6.6GB vram=815MB | day 17: train step 30 epoch 1 loss 0.566 lr 1.44e-04
+00:11:08 rss=573MB free=6.7GB vram=815MB | day 17: train step 40 epoch 1 loss 0.528 lr 9.76e-05
+00:11:51 rss=551MB free=6.7GB vram=814MB | day 17: train step 50 epoch 2 loss 0.343 lr 5.14e-05
+00:12:35 rss=551MB free=6.7GB vram=817MB | day 17: train step 60 epoch 2 loss 0.321 lr 1.64e-05
+00:13:21 rss=543MB free=6.8GB vram=815MB | day 17: train step 70 epoch 2 loss 0.389 lr 4.67e-07
+00:13:27 rss=543MB free=6.8GB vram=747MB | day 17: train done steps=72 loss_last=0.202 in 317s
+00:13:28 rss=543MB free=6.8GB vram=747MB | day 17: eval QA start
+00:15:52 rss=537MB free=6.6GB vram=747MB | day 17: eval QA done acc_today=0.520; old-skill eval start
+00:19:34 rss=538MB free=6.7GB vram=747MB | day 17: old-skill done 0.440; wikitext start
+00:20:02 rss=546MB free=6.6GB vram=747MB | day 17: wikitext done ppl=45.47
+00:20:03 rss=569MB free=6.6GB vram=747MB | day 17: checkpoint saved + row appended
+00:20:03 rss=569MB free=6.6GB vram=747MB | day 18: night start, 31 notes, reservoir=1500
+00:32:33 rss=601MB free=6.6GB vram=747MB | day 18: dreams done n=186 candidates=622 in 750s
+00:32:34 rss=601MB free=6.6GB vram=747MB | day 18: pruned 11 stale, reservoir now 1489
+00:32:34 rss=601MB free=6.6GB vram=747MB | day 18: dataset built n=465 (new 186 + replay 279) replay_stats={'reservoir_before_prune': 1500, 'pruned_stale': 11, 'n_past': 186, 'n_old': 93, 'n_text': 0, 'past_by_day': {1: 11, 2: 11, 3: 11, 4: 11, 5: 11, 6: 11, 7: 11, 8: 11, 9: 11, 10: 11, 11: 11, 12: 11, 13: 11, 14: 11, 15: 11, 16: 11, 17: 10}, 'batch_n': 465, 'max_len': 256, 'mean_len': 67.34838709677419, 'empty_items': 0} max_len=256 mean_len=67 empty=0 micro_batches=233 steps/epoch=30
+00:32:34 rss=601MB free=6.6GB vram=747MB | day 18: train start
+00:32:38 rss=549MB free=6.7GB vram=815MB | day 18: train step 1 epoch 0 loss 1.059 lr 4.44e-05
+00:32:42 rss=549MB free=6.6GB vram=814MB | day 18: train step 2 epoch 0 loss 1.365 lr 6.67e-05
+00:33:18 rss=550MB free=6.6GB vram=815MB | day 18: train step 10 epoch 0 loss 0.914 lr 2.00e-04
+00:34:02 rss=550MB free=6.7GB vram=814MB | day 18: train step 20 epoch 0 loss 1.052 lr 1.91e-04
+00:34:42 rss=550MB free=6.5GB vram=814MB | day 18: train step 30 epoch 0 loss 0.354 lr 1.69e-04
+00:35:27 rss=549MB free=6.6GB vram=815MB | day 18: train step 40 epoch 1 loss 0.796 lr 1.36e-04
+00:36:11 rss=550MB free=6.6GB vram=814MB | day 18: train step 50 epoch 1 loss 0.311 lr 9.81e-05
+00:36:52 rss=549MB free=6.6GB vram=814MB | day 18: train step 60 epoch 1 loss 0.950 lr 6.04e-05
+00:37:36 rss=550MB free=6.6GB vram=815MB | day 18: train step 70 epoch 2 loss 0.539 lr 2.86e-05
+00:38:22 rss=549MB free=6.6GB vram=815MB | day 18: train step 80 epoch 2 loss 0.556 lr 7.43e-06
+00:39:03 rss=549MB free=6.6GB vram=814MB | day 18: train step 90 epoch 2 loss 0.743 lr 0.00e+00
+00:39:03 rss=549MB free=6.6GB vram=747MB | day 18: train done steps=90 loss_last=0.743 in 390s
+00:39:04 rss=549MB free=6.6GB vram=747MB | day 18: eval QA start
+00:42:07 rss=549MB free=6.6GB vram=747MB | day 18: eval QA done acc_today=0.597; old-skill eval start
+00:45:50 rss=549MB free=6.6GB vram=747MB | day 18: old-skill done 0.475; wikitext start
+00:46:21 rss=551MB free=6.6GB vram=747MB | day 18: wikitext done ppl=45.60
+00:46:22 rss=575MB free=6.6GB vram=747MB | day 18: checkpoint saved + row appended
+00:46:22 rss=575MB free=6.6GB vram=747MB | day 19: night start, 41 notes, reservoir=1500
+01:04:24 rss=601MB free=6.6GB vram=747MB | day 19: dreams done n=246 candidates=829 in 1082s
+01:04:24 rss=601MB free=6.6GB vram=747MB | day 19: pruned 23 stale, reservoir now 1477
+01:04:24 rss=601MB free=6.6GB vram=747MB | day 19: dataset built n=615 (new 246 + replay 369) replay_stats={'reservoir_before_prune': 1500, 'pruned_stale': 23, 'n_past': 246, 'n_old': 123, 'n_text': 0, 'past_by_day': {1: 14, 2: 14, 3: 14, 4: 14, 5: 14, 6: 14, 7: 14, 8: 14, 9: 14, 10: 14, 11: 14, 12: 14, 13: 13, 14: 13, 15: 13, 16: 13, 17: 13, 18: 13}, 'batch_n': 615, 'max_len': 256, 'mean_len': 69.69756097560976, 'empty_items': 0} max_len=256 mean_len=70 empty=0 micro_batches=308 steps/epoch=39
+01:04:24 rss=601MB free=6.6GB vram=747MB | day 19: train start
+01:04:28 rss=549MB free=6.6GB vram=815MB | day 19: train step 1 epoch 0 loss 0.774 lr 3.64e-05
+01:04:33 rss=549MB free=6.6GB vram=814MB | day 19: train step 2 epoch 0 loss 1.641 lr 5.45e-05
+01:05:08 rss=549MB free=6.6GB vram=815MB | day 19: train step 10 epoch 0 loss 1.153 lr 2.00e-04
+01:05:53 rss=550MB free=6.6GB vram=815MB | day 19: train step 20 epoch 0 loss 0.906 lr 1.96e-04
+01:06:37 rss=550MB free=6.6GB vram=816MB | day 19: train step 30 epoch 0 loss 0.718 lr 1.85e-04
+01:07:21 rss=550MB free=6.6GB vram=815MB | day 19: train step 40 epoch 1 loss 0.620 lr 1.65e-04
+01:08:08 rss=1100MB free=6.1GB vram=815MB | day 19: train step 50 epoch 1 loss 0.864 lr 1.40e-04
+01:08:53 rss=1100MB free=6.1GB vram=815MB | day 19: train step 60 epoch 1 loss 0.723 lr 1.12e-04
+01:09:37 rss=1100MB free=6.1GB vram=815MB | day 19: train step 70 epoch 1 loss 0.591 lr 8.23e-05
+01:10:22 rss=1100MB free=6.1GB vram=815MB | day 19: train step 80 epoch 2 loss 0.376 lr 5.43e-05
+01:11:07 rss=1100MB free=6.1GB vram=815MB | day 19: train step 90 epoch 2 loss 0.224 lr 3.03e-05
+01:11:54 rss=1100MB free=6.1GB vram=814MB | day 19: train step 100 epoch 2 loss 0.257 lr 1.24e-05
+01:12:39 rss=1100MB free=6.1GB vram=815MB | day 19: train step 110 epoch 2 loss 0.409 lr 2.14e-06
+01:13:10 rss=1867MB free=5.4GB vram=747MB | day 19: train done steps=117 loss_last=0.388 in 526s
+01:13:10 rss=613MB free=6.6GB vram=747MB | day 19: eval QA start
+01:16:13 rss=550MB free=6.7GB vram=747MB | day 19: eval QA done acc_today=0.756; old-skill eval start
+01:19:56 rss=550MB free=6.6GB vram=747MB | day 19: old-skill done 0.455; wikitext start
+01:20:23 rss=551MB free=6.7GB vram=747MB | day 19: wikitext done ppl=46.73
+01:20:24 rss=574MB free=6.6GB vram=747MB | day 19: checkpoint saved + row appended
+01:20:24 rss=574MB free=6.6GB vram=747MB | day 20: night start, 49 notes, reservoir=1500
+01:40:55 rss=606MB free=6.6GB vram=747MB | day 20: dreams done n=294 candidates=997 in 1231s
+01:40:56 rss=606MB free=6.6GB vram=747MB | day 20: pruned 35 stale, reservoir now 1465
+01:40:56 rss=606MB free=6.6GB vram=747MB | day 20: dataset built n=735 (new 294 + replay 441) replay_stats={'reservoir_before_prune': 1500, 'pruned_stale': 35, 'n_past': 294, 'n_old': 147, 'n_text': 0, 'past_by_day': {1: 16, 2: 16, 3: 16, 4: 16, 5: 16, 6: 16, 7: 16, 8: 16, 9: 16, 10: 15, 11: 15, 12: 15, 13: 15, 14: 15, 15: 15, 16: 15, 17: 15, 18: 15, 19: 15}, 'batch_n': 735, 'max_len': 256, 'mean_len': 68.74285714285715, 'empty_items': 0} max_len=256 mean_len=69 empty=0 micro_batches=368 steps/epoch=46
+01:40:56 rss=606MB free=6.6GB vram=747MB | day 20: train start
+01:41:01 rss=557MB free=6.6GB vram=815MB | day 20: train step 1 epoch 0 loss 0.951 lr 3.08e-05
+01:41:05 rss=557MB free=6.6GB vram=815MB | day 20: train step 2 epoch 0 loss 1.041 lr 4.62e-05
+01:41:40 rss=557MB free=6.7GB vram=817MB | day 20: train step 10 epoch 0 loss 0.933 lr 1.69e-04
+01:42:25 rss=557MB free=6.6GB vram=815MB | day 20: train step 20 epoch 0 loss 0.805 lr 1.98e-04
+01:43:10 rss=557MB free=6.6GB vram=815MB | day 20: train step 30 epoch 0 loss 1.085 lr 1.91e-04
+01:43:56 rss=557MB free=6.7GB vram=815MB | day 20: train step 40 epoch 0 loss 0.791 lr 1.78e-04
+01:44:39 rss=557MB free=6.6GB vram=815MB | day 20: train step 50 epoch 1 loss 0.728 lr 1.60e-04
+01:45:25 rss=557MB free=6.6GB vram=815MB | day 20: train step 60 epoch 1 loss 0.734 lr 1.38e-04
+01:46:10 rss=557MB free=6.6GB vram=815MB | day 20: train step 70 epoch 1 loss 0.391 lr 1.14e-04
+01:46:56 rss=557MB free=6.6GB vram=815MB | day 20: train step 80 epoch 1 loss 0.604 lr 8.87e-05
+01:47:40 rss=557MB free=6.6GB vram=815MB | day 20: train step 90 epoch 1 loss 0.570 lr 6.44e-05
+01:48:25 rss=557MB free=6.7GB vram=814MB | day 20: train step 100 epoch 2 loss 0.386 lr 4.22e-05
+01:49:10 rss=557MB free=6.6GB vram=814MB | day 20: train step 110 epoch 2 loss 0.510 lr 2.38e-05
+01:49:56 rss=557MB free=6.6GB vram=814MB | day 20: train step 120 epoch 2 loss 0.419 lr 1.01e-05
+01:50:40 rss=557MB free=6.6GB vram=815MB | day 20: train step 130 epoch 2 loss 0.335 lr 2.01e-06
+01:51:17 rss=557MB free=6.6GB vram=747MB | day 20: train done steps=138 loss_last=0.441 in 621s
+01:51:17 rss=557MB free=6.6GB vram=747MB | day 20: eval QA start
+01:54:53 rss=557MB free=6.5GB vram=747MB | day 20: eval QA done acc_today=0.540; old-skill eval start
+01:58:33 rss=557MB free=6.6GB vram=747MB | day 20: old-skill done 0.475; wikitext start
+01:59:01 rss=558MB free=6.6GB vram=747MB | day 20: wikitext done ppl=46.30
+01:59:02 rss=576MB free=6.5GB vram=747MB | day 20: checkpoint saved + row appended
+01:59:02 rss=576MB free=6.5GB vram=747MB | day 21: night start, 38 notes, reservoir=1500
+02:14:30 rss=605MB free=6.5GB vram=747MB | day 21: dreams done n=228 candidates=764 in 928s
+02:14:30 rss=605MB free=6.5GB vram=747MB | day 21: pruned 13 stale, reservoir now 1487
+02:14:30 rss=605MB free=6.5GB vram=747MB | day 21: dataset built n=570 (new 228 + replay 342) replay_stats={'reservoir_before_prune': 1500, 'pruned_stale': 13, 'n_past': 228, 'n_old': 114, 'n_text': 0, 'past_by_day': {1: 12, 2: 12, 3: 12, 4: 12, 5: 12, 6: 12, 7: 12, 8: 12, 9: 11, 10: 11, 11: 11, 12: 11, 13: 11, 14: 11, 15: 11, 16: 11, 17: 11, 18: 11, 19: 11, 20: 11}, 'batch_n': 570, 'max_len': 256, 'mean_len': 67.82456140350877, 'empty_items': 0} max_len=256 mean_len=68 empty=0 micro_batches=285 steps/epoch=36
+02:14:30 rss=605MB free=6.5GB vram=747MB | day 21: train start
+02:14:35 rss=553MB free=6.5GB vram=815MB | day 21: train step 1 epoch 0 loss 1.823 lr 4.00e-05
+02:14:39 rss=553MB free=6.5GB vram=815MB | day 21: train step 2 epoch 0 loss 0.638 lr 6.00e-05
+02:15:15 rss=553MB free=6.5GB vram=815MB | day 21: train step 10 epoch 0 loss 0.831 lr 2.00e-04
+02:16:00 rss=553MB free=6.5GB vram=815MB | day 21: train step 20 epoch 0 loss 1.041 lr 1.95e-04
+02:16:44 rss=553MB free=6.4GB vram=816MB | day 21: train step 30 epoch 0 loss 0.373 lr 1.80e-04
+02:17:27 rss=553MB free=6.5GB vram=815MB | day 21: train step 40 epoch 1 loss 0.592 lr 1.57e-04
+02:18:12 rss=553MB free=6.5GB vram=815MB | day 21: train step 50 epoch 1 loss 0.556 lr 1.28e-04
+02:18:56 rss=553MB free=6.5GB vram=815MB | day 21: train step 60 epoch 1 loss 0.499 lr 9.68e-05
+02:19:40 rss=1145MB free=5.8GB vram=815MB | day 21: train step 70 epoch 1 loss 0.586 lr 6.55e-05
+02:20:24 rss=1145MB free=5.9GB vram=814MB | day 21: train step 80 epoch 2 loss 0.259 lr 3.77e-05
+02:21:10 rss=1145MB free=5.8GB vram=815MB | day 21: train step 90 epoch 2 loss 0.663 lr 1.62e-05
+02:21:55 rss=1145MB free=5.8GB vram=817MB | day 21: train step 100 epoch 2 loss 0.318 lr 3.27e-06
+02:22:29 rss=1145MB free=5.8GB vram=747MB | day 21: train done steps=108 loss_last=0.535 in 478s
+02:22:29 rss=633MB free=6.3GB vram=747MB | day 21: eval QA start
+02:25:51 rss=569MB free=6.4GB vram=747MB | day 21: eval QA done acc_today=0.513; old-skill eval start
+02:29:30 rss=555MB free=6.3GB vram=747MB | day 21: old-skill done 0.475; wikitext start
+02:30:00 rss=555MB free=6.4GB vram=747MB | day 21: wikitext done ppl=45.43
+02:30:01 rss=581MB free=6.4GB vram=747MB | day 21: checkpoint saved + row appended
+02:30:01 rss=581MB free=6.4GB vram=747MB | day 22: night start, 29 notes, reservoir=1500
+02:41:47 rss=607MB free=6.2GB vram=747MB | day 22: dreams done n=174 candidates=592 in 706s
+02:41:47 rss=607MB free=6.3GB vram=747MB | day 22: pruned 10 stale, reservoir now 1490
+02:41:47 rss=607MB free=6.3GB vram=747MB | day 22: dataset built n=435 (new 174 + replay 261) replay_stats={'reservoir_before_prune': 1500, 'pruned_stale': 10, 'n_past': 174, 'n_old': 87, 'n_text': 0, 'past_by_day': {1: 9, 2: 9, 3: 9, 4: 9, 5: 9, 6: 9, 7: 8, 8: 8, 9: 8, 10: 8, 11: 8, 12: 8, 13: 8, 14: 8, 15: 8, 16: 8, 17: 8, 18: 8, 19: 8, 20: 8, 21: 8}, 'batch_n': 435, 'max_len': 256, 'mean_len': 68.63218390804597, 'empty_items': 0} max_len=256 mean_len=69 empty=0 micro_batches=218 steps/epoch=28
+02:41:47 rss=607MB free=6.3GB vram=747MB | day 22: train start
+02:41:52 rss=559MB free=6.4GB vram=816MB | day 22: train step 1 epoch 0 loss 1.289 lr 5.00e-05
+02:41:56 rss=559MB free=6.4GB vram=814MB | day 22: train step 2 epoch 0 loss 1.249 lr 7.50e-05
+02:42:31 rss=559MB free=6.4GB vram=817MB | day 22: train step 10 epoch 0 loss 1.163 lr 2.00e-04
+02:43:16 rss=903MB free=6.1GB vram=814MB | day 22: train step 20 epoch 0 loss 1.119 lr 1.88e-04
+02:43:58 rss=903MB free=6.1GB vram=814MB | day 22: train step 30 epoch 1 loss 0.332 lr 1.61e-04
+02:44:41 rss=903MB free=6.0GB vram=815MB | day 22: train step 40 epoch 1 loss 0.727 lr 1.25e-04
+02:45:27 rss=903MB free=6.1GB vram=814MB | day 22: train step 50 epoch 1 loss 0.424 lr 8.35e-05
+02:46:08 rss=903MB free=6.1GB vram=815MB | day 22: train step 60 epoch 2 loss 0.281 lr 4.53e-05
+02:46:54 rss=903MB free=6.1GB vram=815MB | day 22: train step 70 epoch 2 loss 0.256 lr 1.63e-05
+02:47:38 rss=903MB free=6.1GB vram=815MB | day 22: train step 80 epoch 2 loss 0.307 lr 1.36e-06
+02:47:54 rss=903MB free=6.1GB vram=747MB | day 22: train done steps=84 loss_last=0.402 in 366s
+02:47:54 rss=647MB free=6.3GB vram=747MB | day 22: eval QA start
+02:51:53 rss=559MB free=6.4GB vram=747MB | day 22: eval QA done acc_today=0.672; old-skill eval start
+02:55:34 rss=559MB free=6.3GB vram=747MB | day 22: old-skill done 0.465; wikitext start
+02:56:02 rss=560MB free=6.4GB vram=747MB | day 22: wikitext done ppl=46.18
+02:56:03 rss=583MB free=6.3GB vram=747MB | day 22: checkpoint saved + row appended
+02:56:03 rss=583MB free=6.3GB vram=747MB | day 23: night start, 32 notes, reservoir=1500
+03:06:22 rss=612MB free=6.3GB vram=747MB | day 23: dreams done n=192 candidates=683 in 619s
+03:06:22 rss=612MB free=6.3GB vram=747MB | day 23: pruned 20 stale, reservoir now 1480
+03:06:22 rss=612MB free=6.3GB vram=747MB | day 23: dataset built n=480 (new 192 + replay 288) replay_stats={'reservoir_before_prune': 1500, 'pruned_stale': 20, 'n_past': 192, 'n_old': 96, 'n_text': 0, 'past_by_day': {1: 9, 2: 9, 3: 9, 4: 9, 5: 9, 6: 9, 7: 9, 8: 9, 9: 9, 10: 9, 11: 9, 12: 9, 13: 9, 14: 9, 15: 9, 16: 9, 17: 8, 18: 8, 19: 8, 20: 8, 21: 8, 22: 8}, 'batch_n': 480, 'max_len': 256, 'mean_len': 69.06458333333333, 'empty_items': 0} max_len=256 mean_len=69 empty=0 micro_batches=240 steps/epoch=30
+03:06:22 rss=612MB free=6.3GB vram=747MB | day 23: train start
+03:06:27 rss=559MB free=6.4GB vram=815MB | day 23: train step 1 epoch 0 loss 0.848 lr 4.44e-05
+03:06:31 rss=559MB free=6.4GB vram=815MB | day 23: train step 2 epoch 0 loss 1.360 lr 6.67e-05
+03:07:07 rss=559MB free=6.3GB vram=815MB | day 23: train step 10 epoch 0 loss 0.798 lr 2.00e-04
+03:07:52 rss=559MB free=6.3GB vram=815MB | day 23: train step 20 epoch 0 loss 0.802 lr 1.91e-04
+03:08:36 rss=559MB free=6.4GB vram=816MB | day 23: train step 30 epoch 0 loss 0.852 lr 1.69e-04
+03:09:21 rss=559MB free=6.3GB vram=816MB | day 23: train step 40 epoch 1 loss 0.633 lr 1.36e-04
+03:10:06 rss=559MB free=6.3GB vram=816MB | day 23: train step 50 epoch 1 loss 0.547 lr 9.81e-05
+03:10:51 rss=559MB free=6.3GB vram=815MB | day 23: train step 60 epoch 1 loss 0.564 lr 6.04e-05
+03:11:34 rss=559MB free=6.4GB vram=816MB | day 23: train step 70 epoch 2 loss 0.365 lr 2.86e-05
+03:12:20 rss=559MB free=6.3GB vram=815MB | day 23: train step 80 epoch 2 loss 0.320 lr 7.43e-06
+03:13:05 rss=559MB free=6.4GB vram=814MB | day 23: train step 90 epoch 2 loss 0.350 lr 0.00e+00
+03:13:05 rss=559MB free=6.4GB vram=747MB | day 23: train done steps=90 loss_last=0.350 in 403s
+03:13:05 rss=559MB free=6.4GB vram=747MB | day 23: eval QA start
+03:17:33 rss=559MB free=6.4GB vram=747MB | day 23: eval QA done acc_today=0.529; old-skill eval start
+03:21:09 rss=559MB free=6.3GB vram=747MB | day 23: old-skill done 0.435; wikitext start
+03:21:37 rss=561MB free=6.4GB vram=747MB | day 23: wikitext done ppl=46.39
+03:21:38 rss=584MB free=6.3GB vram=747MB | day 23: checkpoint saved + row appended
+03:21:38 rss=584MB free=6.3GB vram=747MB | day 24: night start, 22 notes, reservoir=1500
+03:28:27 rss=613MB free=6.3GB vram=747MB | day 24: dreams done n=132 candidates=364 in 409s
+03:28:27 rss=613MB free=6.3GB vram=747MB | day 24: pruned 8 stale, reservoir now 1492
+03:28:27 rss=613MB free=6.3GB vram=747MB | day 24: dataset built n=330 (new 132 + replay 198) replay_stats={'reservoir_before_prune': 1500, 'pruned_stale': 8, 'n_past': 132, 'n_old': 66, 'n_text': 0, 'past_by_day': {1: 6, 2: 6, 3: 6, 4: 6, 5: 6, 6: 6, 7: 6, 8: 6, 9: 6, 10: 6, 11: 6, 12: 6, 13: 6, 14: 6, 15: 6, 16: 6, 17: 6, 18: 5, 19: 5, 20: 5, 21: 5, 22: 5, 23: 5}, 'batch_n': 330, 'max_len': 256, 'mean_len': 69.2090909090909, 'empty_items': 0} max_len=256 mean_len=69 empty=0 micro_batches=165 steps/epoch=21
+03:28:27 rss=613MB free=6.3GB vram=747MB | day 24: train start
+03:28:32 rss=556MB free=6.4GB vram=814MB | day 24: train step 1 epoch 0 loss 0.747 lr 6.67e-05
+03:28:36 rss=556MB free=6.4GB vram=815MB | day 24: train step 2 epoch 0 loss 1.134 lr 1.00e-04
+03:29:12 rss=556MB free=6.3GB vram=815MB | day 24: train step 10 epoch 0 loss 0.839 lr 1.98e-04
+03:29:57 rss=556MB free=6.3GB vram=814MB | day 24: train step 20 epoch 0 loss 1.096 lr 1.72e-04
+03:30:39 rss=556MB free=6.3GB vram=815MB | day 24: train step 30 epoch 1 loss 0.584 lr 1.25e-04
+03:31:24 rss=556MB free=6.3GB vram=815MB | day 24: train step 40 epoch 1 loss 0.579 lr 7.01e-05
+03:32:09 rss=1256MB free=5.7GB vram=815MB | day 24: train step 50 epoch 2 loss 0.465 lr 2.46e-05
+03:32:54 rss=1256MB free=5.6GB vram=815MB | day 24: train step 60 epoch 2 loss 0.623 lr 1.36e-06
+03:33:06 rss=1256MB free=5.6GB vram=747MB | day 24: train done steps=63 loss_last=0.310 in 278s
+03:33:06 rss=640MB free=6.2GB vram=747MB | day 24: eval QA start
+03:37:10 rss=564MB free=6.3GB vram=747MB | day 24: eval QA done acc_today=0.659; old-skill eval start
+03:40:50 rss=564MB free=6.2GB vram=747MB | day 24: old-skill done 0.460; wikitext start
+03:41:17 rss=566MB free=6.3GB vram=747MB | day 24: wikitext done ppl=46.42
+03:41:18 rss=594MB free=6.3GB vram=747MB | day 24: checkpoint saved + row appended
+03:41:18 rss=594MB free=6.3GB vram=747MB | day 25: night start, 46 notes, reservoir=1500
+03:59:39 rss=620MB free=6.2GB vram=747MB | day 25: dreams done n=276 candidates=789 in 1101s
+03:59:39 rss=620MB free=6.2GB vram=747MB | day 25: pruned 14 stale, reservoir now 1486
+03:59:39 rss=620MB free=6.2GB vram=747MB | day 25: dataset built n=690 (new 276 + replay 414) replay_stats={'reservoir_before_prune': 1500, 'pruned_stale': 14, 'n_past': 276, 'n_old': 138, 'n_text': 0, 'past_by_day': {1: 12, 2: 12, 3: 12, 4: 12, 5: 12, 6: 12, 7: 12, 8: 12, 9: 12, 10: 12, 11: 12, 12: 12, 13: 11, 14: 11, 15: 11, 16: 11, 17: 11, 18: 11, 19: 11, 20: 11, 21: 11, 22: 11, 23: 11, 24: 11}, 'batch_n': 690, 'max_len': 256, 'mean_len': 70.21014492753623, 'empty_items': 0} max_len=256 mean_len=70 empty=0 micro_batches=345 steps/epoch=44
+03:59:39 rss=620MB free=6.2GB vram=747MB | day 25: train start
+03:59:44 rss=565MB free=6.2GB vram=815MB | day 25: train step 1 epoch 0 loss 1.255 lr 3.08e-05
+03:59:49 rss=566MB free=6.1GB vram=814MB | day 25: train step 2 epoch 0 loss 0.481 lr 4.62e-05
+04:00:24 rss=566MB free=6.3GB vram=815MB | day 25: train step 10 epoch 0 loss 0.836 lr 1.69e-04
+04:01:08 rss=566MB free=6.3GB vram=814MB | day 25: train step 20 epoch 0 loss 1.159 lr 1.98e-04
+04:01:52 rss=566MB free=6.2GB vram=814MB | day 25: train step 30 epoch 0 loss 1.005 lr 1.90e-04
+04:02:36 rss=566MB free=6.2GB vram=817MB | day 25: train step 40 epoch 0 loss 0.979 lr 1.76e-04
+04:03:17 rss=566MB free=6.3GB vram=815MB | day 25: train step 50 epoch 1 loss 0.539 lr 1.56e-04
+04:04:02 rss=566MB free=6.2GB vram=815MB | day 25: train step 60 epoch 1 loss 0.386 lr 1.32e-04
+04:04:46 rss=566MB free=6.3GB vram=815MB | day 25: train step 70 epoch 1 loss 0.454 lr 1.07e-04
+04:05:31 rss=566MB free=6.3GB vram=815MB | day 25: train step 80 epoch 1 loss 0.542 lr 8.03e-05
+04:06:12 rss=566MB free=6.3GB vram=815MB | day 25: train step 90 epoch 2 loss 0.504 lr 5.54e-05
+04:06:56 rss=566MB free=6.3GB vram=816MB | day 25: train step 100 epoch 2 loss 0.220 lr 3.36e-05
+04:07:41 rss=566MB free=6.3GB vram=814MB | day 25: train step 110 epoch 2 loss 0.425 lr 1.64e-05
+04:08:27 rss=566MB free=6.3GB vram=815MB | day 25: train step 120 epoch 2 loss 0.276 lr 4.98e-06
+04:09:12 rss=566MB free=6.3GB vram=815MB | day 25: train step 130 epoch 2 loss 0.523 lr 1.39e-07
+04:09:17 rss=566MB free=6.3GB vram=747MB | day 25: train done steps=132 loss_last=0.566 in 578s
+04:09:18 rss=566MB free=6.3GB vram=747MB | day 25: eval QA start
+04:13:21 rss=566MB free=6.3GB vram=747MB | day 25: eval QA done acc_today=0.500; old-skill eval start
+04:16:59 rss=566MB free=5.9GB vram=747MB | day 25: old-skill done 0.470; wikitext start
+04:17:29 rss=569MB free=5.5GB vram=747MB | day 25: wikitext done ppl=46.86
+04:17:30 rss=591MB free=5.4GB vram=747MB | day 25: checkpoint saved + row appended
+04:17:30 rss=591MB free=5.4GB vram=747MB | day 26: night start, 36 notes, reservoir=1500
+04:37:27 rss=171MB free=6.9GB vram=747MB | day 26: dreams done n=216 candidates=604 in 1197s
+04:37:29 rss=459MB free=6.6GB vram=747MB | day 26: pruned 11 stale, reservoir now 1489
+04:37:29 rss=466MB free=6.7GB vram=747MB | day 26: dataset built n=540 (new 216 + replay 324) replay_stats={'reservoir_before_prune': 1500, 'pruned_stale': 11, 'n_past': 216, 'n_old': 108, 'n_text': 0, 'past_by_day': {1: 9, 2: 9, 3: 9, 4: 9, 5: 9, 6: 9, 7: 9, 8: 9, 9: 9, 10: 9, 11: 9, 12: 9, 13: 9, 14: 9, 15: 9, 16: 9, 17: 8, 18: 8, 19: 8, 20: 8, 21: 8, 22: 8, 23: 8, 24: 8, 25: 8}, 'batch_n': 540, 'max_len': 256, 'mean_len': 66.92037037037036, 'empty_items': 0} max_len=256 mean_len=67 empty=0 micro_batches=270 steps/epoch=34
+04:37:29 rss=466MB free=6.7GB vram=747MB | day 26: train start
+04:37:45 rss=476MB free=6.6GB vram=815MB | day 26: train step 1 epoch 0 loss 1.150 lr 4.00e-05
+04:38:00 rss=476MB free=6.7GB vram=814MB | day 26: train step 2 epoch 0 loss 0.661 lr 6.00e-05
+04:39:07 rss=485MB free=7.1GB vram=815MB | day 26: train step 10 epoch 0 loss 0.611 lr 2.00e-04
+04:40:03 rss=486MB free=7.2GB vram=816MB | day 26: train step 20 epoch 0 loss 0.694 lr 1.94e-04
+04:41:39 rss=253MB free=7.6GB vram=814MB | day 26: train step 30 epoch 0 loss 0.896 lr 1.78e-04
+04:43:57 rss=360MB free=6.7GB vram=815MB | day 26: train step 40 epoch 1 loss 0.226 lr 1.52e-04
+04:45:36 rss=361MB free=7.1GB vram=814MB | day 26: train step 50 epoch 1 loss 0.572 lr 1.20e-04
+04:46:23 rss=361MB free=7.2GB vram=814MB | day 26: train step 60 epoch 1 loss 0.503 lr 8.64e-05
+04:47:45 rss=355MB free=1.4GB vram=814MB | day 26: train step 70 epoch 2 loss 0.399 lr 5.40e-05
+04:48:45 rss=373MB free=6.9GB vram=817MB | day 26: train step 80 epoch 2 loss 0.319 lr 2.69e-05
+04:50:18 rss=72MB free=8.0GB vram=815MB | day 26: train step 90 epoch 2 loss 0.403 lr 8.28e-06
+04:53:17 rss=365MB free=5.5GB vram=815MB | day 26: train step 100 epoch 2 loss 0.391 lr 2.33e-07
+04:53:48 rss=367MB free=5.2GB vram=747MB | day 26: train done steps=102 loss_last=0.320 in 978s
+04:53:48 rss=367MB free=5.2GB vram=747MB | day 26: eval QA start
+04:57:58 rss=402MB free=6.0GB vram=747MB | day 26: eval QA done acc_today=0.694; old-skill eval start
+05:02:16 rss=415MB free=5.4GB vram=747MB | day 26: old-skill done 0.465; wikitext start
+05:02:48 rss=272MB free=5.7GB vram=747MB | day 26: wikitext done ppl=44.76
+05:02:49 rss=310MB free=5.7GB vram=747MB | day 26: checkpoint saved + row appended
+05:02:49 rss=482MB free=5.6GB vram=747MB | day 27: night start, 40 notes, reservoir=1500
+05:29:03 rss=254MB free=7.1GB vram=747MB | day 27: dreams done n=240 candidates=657 in 1574s
+05:29:04 rss=540MB free=6.9GB vram=747MB | day 27: pruned 9 stale, reservoir now 1491
+05:29:04 rss=542MB free=6.9GB vram=747MB | day 27: dataset built n=600 (new 240 + replay 360) replay_stats={'reservoir_before_prune': 1500, 'pruned_stale': 9, 'n_past': 240, 'n_old': 120, 'n_text': 0, 'past_by_day': {1: 10, 2: 10, 3: 10, 4: 10, 5: 10, 6: 10, 7: 9, 8: 9, 9: 9, 10: 9, 11: 9, 12: 9, 13: 9, 14: 9, 15: 9, 16: 9, 17: 9, 18: 9, 19: 9, 20: 9, 21: 9, 22: 9, 23: 9, 24: 9, 25: 9, 26: 9}, 'batch_n': 600, 'max_len': 256, 'mean_len': 69.61166666666666, 'empty_items': 0} max_len=256 mean_len=70 empty=0 micro_batches=300 steps/epoch=38
+05:29:04 rss=542MB free=6.9GB vram=747MB | day 27: train start
+05:29:09 rss=502MB free=6.9GB vram=814MB | day 27: train step 1 epoch 0 loss 1.213 lr 3.64e-05
+05:29:14 rss=503MB free=6.9GB vram=814MB | day 27: train step 2 epoch 0 loss 1.106 lr 5.45e-05
+05:29:53 rss=504MB free=7.0GB vram=814MB | day 27: train step 10 epoch 0 loss 0.520 lr 2.00e-04
+05:30:37 rss=505MB free=7.1GB vram=815MB | day 27: train step 20 epoch 0 loss 1.421 lr 1.96e-04
+05:31:23 rss=505MB free=7.1GB vram=815MB | day 27: train step 30 epoch 0 loss 0.893 lr 1.84e-04
+05:32:07 rss=505MB free=7.1GB vram=815MB | day 27: train step 40 epoch 1 loss 0.900 lr 1.63e-04
+05:32:53 rss=505MB free=7.0GB vram=814MB | day 27: train step 50 epoch 1 loss 0.460 lr 1.37e-04
+05:33:38 rss=510MB free=7.3GB vram=815MB | day 27: train step 60 epoch 1 loss 0.637 lr 1.08e-04
+05:34:24 rss=510MB free=7.2GB vram=815MB | day 27: train step 70 epoch 1 loss 0.518 lr 7.73e-05
+05:35:08 rss=511MB free=7.4GB vram=815MB | day 27: train step 80 epoch 2 loss 0.298 lr 4.91e-05
+05:35:53 rss=511MB free=7.3GB vram=814MB | day 27: train step 90 epoch 2 loss 0.347 lr 2.56e-05
+05:36:37 rss=511MB free=7.4GB vram=815MB | day 27: train step 100 epoch 2 loss 0.270 lr 8.98e-06
+05:37:23 rss=511MB free=7.4GB vram=815MB | day 27: train step 110 epoch 2 loss 0.573 lr 7.43e-07
+05:37:38 rss=511MB free=7.4GB vram=747MB | day 27: train done steps=114 loss_last=0.609 in 514s
+05:37:38 rss=511MB free=7.4GB vram=747MB | day 27: eval QA start
+05:42:17 rss=505MB free=7.4GB vram=747MB | day 27: eval QA done acc_today=0.562; old-skill eval start
+05:45:58 rss=490MB free=7.4GB vram=747MB | day 27: old-skill done 0.460; wikitext start
+05:46:25 rss=514MB free=7.3GB vram=747MB | day 27: wikitext done ppl=45.66
+05:46:26 rss=539MB free=7.3GB vram=747MB | day 27: checkpoint saved + row appended
+05:46:26 rss=539MB free=7.3GB vram=747MB | day 28: night start, 46 notes, reservoir=1500
+06:05:29 rss=598MB free=6.8GB vram=747MB | day 28: dreams done n=276 candidates=875 in 1143s
+06:05:29 rss=598MB free=6.8GB vram=747MB | day 28: pruned 9 stale, reservoir now 1491
+06:05:29 rss=598MB free=6.8GB vram=747MB | day 28: dataset built n=690 (new 276 + replay 414) replay_stats={'reservoir_before_prune': 1500, 'pruned_stale': 9, 'n_past': 276, 'n_old': 138, 'n_text': 0, 'past_by_day': {1: 11, 2: 11, 3: 11, 4: 11, 5: 11, 6: 11, 7: 10, 8: 10, 9: 10, 10: 10, 11: 10, 12: 10, 13: 10, 14: 10, 15: 10, 16: 10, 17: 10, 18: 10, 19: 10, 20: 10, 21: 10, 22: 10, 23: 10, 24: 10, 25: 10, 26: 10, 27: 10}, 'batch_n': 690, 'max_len': 256, 'mean_len': 67.42028985507247, 'empty_items': 0} max_len=256 mean_len=67 empty=0 micro_batches=345 steps/epoch=44
+06:05:29 rss=598MB free=6.8GB vram=747MB | day 28: train start
+06:05:34 rss=544MB free=6.8GB vram=815MB | day 28: train step 1 epoch 0 loss 1.456 lr 3.08e-05
+06:05:38 rss=544MB free=6.8GB vram=814MB | day 28: train step 2 epoch 0 loss 0.620 lr 4.62e-05
+06:06:15 rss=544MB free=6.7GB vram=816MB | day 28: train step 10 epoch 0 loss 0.966 lr 1.69e-04
+06:07:00 rss=629MB free=6.4GB vram=816MB | day 28: train step 20 epoch 0 loss 0.979 lr 1.98e-04
+06:07:43 rss=625MB free=6.3GB vram=814MB | day 28: train step 30 epoch 0 loss 1.250 lr 1.90e-04
+06:08:29 rss=602MB free=6.5GB vram=815MB | day 28: train step 40 epoch 0 loss 1.134 lr 1.76e-04
+06:09:11 rss=591MB free=6.4GB vram=815MB | day 28: train step 50 epoch 1 loss 0.556 lr 1.56e-04
+06:09:57 rss=591MB free=6.5GB vram=814MB | day 28: train step 60 epoch 1 loss 0.694 lr 1.32e-04
+06:10:42 rss=1147MB free=5.9GB vram=816MB | day 28: train step 70 epoch 1 loss 0.507 lr 1.07e-04
+06:11:28 rss=1147MB free=5.8GB vram=815MB | day 28: train step 80 epoch 1 loss 0.592 lr 8.03e-05
+06:12:11 rss=1147MB free=5.9GB vram=814MB | day 28: train step 90 epoch 2 loss 0.350 lr 5.54e-05
+06:12:58 rss=1157MB free=5.9GB vram=815MB | day 28: train step 100 epoch 2 loss 0.420 lr 3.36e-05
+06:13:41 rss=1157MB free=5.9GB vram=815MB | day 28: train step 110 epoch 2 loss 0.470 lr 1.64e-05
+06:14:28 rss=1156MB free=6.0GB vram=814MB | day 28: train step 120 epoch 2 loss 0.508 lr 4.98e-06
+06:15:14 rss=1156MB free=5.9GB vram=814MB | day 28: train step 130 epoch 2 loss 0.435 lr 1.39e-07
+06:15:19 rss=1156MB free=5.9GB vram=747MB | day 28: train done steps=132 loss_last=0.706 in 590s
+06:15:20 rss=686MB free=6.4GB vram=747MB | day 28: eval QA start
+06:20:31 rss=548MB free=6.6GB vram=747MB | day 28: eval QA done acc_today=0.598; old-skill eval start
+06:24:09 rss=546MB free=6.5GB vram=747MB | day 28: old-skill done 0.450; wikitext start
+06:24:40 rss=550MB free=6.5GB vram=747MB | day 28: wikitext done ppl=48.45
+06:24:41 rss=573MB free=6.5GB vram=747MB | day 28: checkpoint saved + row appended
+06:24:41 rss=573MB free=6.5GB vram=747MB | day 29: night start, 37 notes, reservoir=1500
+06:38:17 rss=604MB free=6.4GB vram=747MB | day 29: dreams done n=222 candidates=699 in 816s
+06:38:17 rss=604MB free=6.4GB vram=747MB | day 29: pruned 15 stale, reservoir now 1485
+06:38:17 rss=604MB free=6.4GB vram=747MB | day 29: dataset built n=555 (new 222 + replay 333) replay_stats={'reservoir_before_prune': 1500, 'pruned_stale': 15, 'n_past': 222, 'n_old': 111, 'n_text': 0, 'past_by_day': {1: 8, 2: 8, 3: 8, 4: 8, 5: 8, 6: 8, 7: 8, 8: 8, 9: 8, 10: 8, 11: 8, 12: 8, 13: 8, 14: 8, 15: 8, 16: 8, 17: 8, 18: 8, 19: 8, 20: 8, 21: 8, 22: 8, 23: 8, 24: 8, 25: 8, 26: 8, 27: 7, 28: 7}, 'batch_n': 555, 'max_len': 256, 'mean_len': 68.14234234234235, 'empty_items': 0} max_len=256 mean_len=68 empty=0 micro_batches=278 steps/epoch=35
+06:38:17 rss=604MB free=6.4GB vram=747MB | day 29: train start
+06:38:22 rss=552MB free=6.5GB vram=814MB | day 29: train step 1 epoch 0 loss 1.142 lr 4.00e-05
+06:38:26 rss=552MB free=6.5GB vram=815MB | day 29: train step 2 epoch 0 loss 0.942 lr 6.00e-05
+06:39:02 rss=552MB free=6.4GB vram=817MB | day 29: train step 10 epoch 0 loss 0.817 lr 2.00e-04
+06:39:45 rss=552MB free=6.4GB vram=815MB | day 29: train step 20 epoch 0 loss 1.355 lr 1.95e-04
+06:40:30 rss=552MB free=6.4GB vram=815MB | day 29: train step 30 epoch 0 loss 0.937 lr 1.79e-04
+06:41:13 rss=552MB free=6.5GB vram=814MB | day 29: train step 40 epoch 1 loss 0.451 lr 1.55e-04
+06:41:58 rss=552MB free=6.4GB vram=815MB | day 29: train step 50 epoch 1 loss 0.724 lr 1.25e-04
+06:42:41 rss=552MB free=6.4GB vram=815MB | day 29: train step 60 epoch 1 loss 0.628 lr 9.17e-05
+06:43:24 rss=552MB free=6.5GB vram=815MB | day 29: train step 70 epoch 1 loss 0.298 lr 5.98e-05
+06:44:11 rss=1576MB free=5.4GB vram=815MB | day 29: train step 80 epoch 2 loss 0.276 lr 3.23e-05
+06:44:57 rss=1576MB free=5.4GB vram=815MB | day 29: train step 90 epoch 2 loss 0.485 lr 1.21e-05
+06:45:40 rss=1576MB free=5.5GB vram=815MB | day 29: train step 100 epoch 2 loss 0.361 lr 1.36e-06
+06:46:03 rss=1576MB free=5.5GB vram=747MB | day 29: train done steps=105 loss_last=0.289 in 466s
+06:46:03 rss=616MB free=6.4GB vram=747MB | day 29: eval QA start
+06:50:07 rss=551MB free=6.5GB vram=747MB | day 29: eval QA done acc_today=0.579; old-skill eval start
+06:53:58 rss=551MB free=6.4GB vram=747MB | day 29: old-skill done 0.430; wikitext start
+06:54:28 rss=553MB free=6.3GB vram=747MB | day 29: wikitext done ppl=47.61
+06:54:29 rss=575MB free=6.3GB vram=747MB | day 29: checkpoint saved + row appended
+06:54:29 rss=576MB free=6.2GB vram=747MB | day 30: night start, 42 notes, reservoir=1500
+07:16:27 rss=237MB free=7.4GB vram=747MB | day 30: dreams done n=252 candidates=781 in 1318s
+07:16:28 rss=524MB free=7.1GB vram=747MB | day 30: pruned 6 stale, reservoir now 1494
+07:16:28 rss=530MB free=7.1GB vram=747MB | day 30: dataset built n=630 (new 252 + replay 378) replay_stats={'reservoir_before_prune': 1500, 'pruned_stale': 6, 'n_past': 252, 'n_old': 126, 'n_text': 0, 'past_by_day': {1: 9, 2: 9, 3: 9, 4: 9, 5: 9, 6: 9, 7: 9, 8: 9, 9: 9, 10: 9, 11: 9, 12: 9, 13: 9, 14: 9, 15: 9, 16: 9, 17: 9, 18: 9, 19: 9, 20: 9, 21: 8, 22: 8, 23: 8, 24: 8, 25: 8, 26: 8, 27: 8, 28: 8, 29: 8}, 'batch_n': 630, 'max_len': 256, 'mean_len': 68.78253968253968, 'empty_items': 0} max_len=256 mean_len=69 empty=0 micro_batches=315 steps/epoch=40
+07:16:28 rss=530MB free=7.1GB vram=747MB | day 30: train start
+07:16:34 rss=493MB free=6.5GB vram=815MB | day 30: train step 1 epoch 0 loss 1.038 lr 3.33e-05
+07:16:40 rss=494MB free=7.6GB vram=815MB | day 30: train step 2 epoch 0 loss 1.761 lr 5.00e-05
+07:17:21 rss=494MB free=7.1GB vram=815MB | day 30: train step 10 epoch 0 loss 0.796 lr 1.83e-04
+07:18:10 rss=494MB free=7.4GB vram=815MB | day 30: train step 20 epoch 0 loss 0.527 lr 1.97e-04
+07:18:56 rss=495MB free=7.5GB vram=815MB | day 30: train step 30 epoch 0 loss 0.925 lr 1.87e-04
+07:19:39 rss=495MB free=7.6GB vram=815MB | day 30: train step 40 epoch 0 loss 0.885 lr 1.69e-04
+07:20:26 rss=544MB free=7.3GB vram=814MB | day 30: train step 50 epoch 1 loss 0.537 lr 1.45e-04
+07:21:15 rss=544MB free=6.8GB vram=815MB | day 30: train step 60 epoch 1 loss 0.693 lr 1.17e-04
+07:22:05 rss=544MB free=6.9GB vram=815MB | day 30: train step 70 epoch 1 loss 0.879 lr 8.84e-05
+07:22:51 rss=544MB free=7.1GB vram=815MB | day 30: train step 80 epoch 1 loss 0.505 lr 6.04e-05
+07:23:36 rss=544MB free=7.2GB vram=815MB | day 30: train step 90 epoch 2 loss 0.391 lr 3.57e-05
+07:24:22 rss=544MB free=7.2GB vram=815MB | day 30: train step 100 epoch 2 loss 0.369 lr 1.65e-05
+07:25:11 rss=544MB free=7.2GB vram=815MB | day 30: train step 110 epoch 2 loss 0.378 lr 4.20e-06
+07:25:56 rss=544MB free=7.2GB vram=814MB | day 30: train step 120 epoch 2 loss 0.654 lr 0.00e+00
+07:25:56 rss=544MB free=7.2GB vram=747MB | day 30: train done steps=120 loss_last=0.654 in 568s
+07:25:57 rss=544MB free=7.2GB vram=747MB | day 30: eval QA start
+07:31:12 rss=505MB free=6.4GB vram=747MB | day 30: eval QA done acc_today=0.619; old-skill eval start
+07:35:28 rss=436MB free=6.7GB vram=747MB | day 30: old-skill done 0.460; wikitext start
+07:35:59 rss=469MB free=6.7GB vram=747MB | day 30: wikitext done ppl=49.37
+07:36:01 rss=500MB free=6.7GB vram=747MB | day 30: checkpoint saved + row appended
