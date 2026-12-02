@@ -1,6 +1,6 @@
 # PLAN.md — Sleep-Consolidating LLM (Phases 0–1)
 
-Status: **draft, awaiting approval. No code written yet.**
+Status: **executed (Phases 0-4).** This file is the plan as it was written, with the outcomes appended at the end; results are in LOG.md and README.md. The go/no-go criteria were never edited after the fact.
 
 ## 0. Environment findings (checked, not assumed)
 | Item | Found | Consequence |
@@ -167,3 +167,35 @@ Report mean +- std (n=3) for acc today, acc earlier, old-skill, WikiText ppl, ma
 GO only if ALL hold: (1) peak RSS < 3 GB in the replay arm; (2) best both_v2, mean over 3 seeds, day 5: acc earlier >= 0.20 and acc today >= 0.25;
 (3) old-skill >= 0.43 (base 0.460) and WikiText ppl <= 40 at day 5; (4) matched distinct-2 of both_v2 >= naive's and no collapse alarm in >= 2 of 3 seeds; (5) no run died of an unexplained crash in Phase 3;
 (6) a measured per-night time that fits a 30-night budget (state the extrapolated hours). Otherwise NO-GO, with the failing criteria listed. Known risk to state either way: a single rank-16 adapter has finite capacity (1500 facts at 30 days).
+
+
+---
+# Outcomes (added 2026-12-02; the plan text above is unchanged, and the go/no-go criteria were not edited after the fact)
+Full tables and caveats: LOG.md (sections "Phase 3 results" and "Phase 3 follow-up ... and Phase 4") and README.md. Every number here is read from the
+metrics.csv / done.json files.
+
+## Phase 3 A (RAM spike): done
+Training peak process RAM 5017 MB -> 1763 MB on a real replay night by computing the LM head only at answer-token positions (identical loss, GPU-tested).
+
+## Phase 3 B (sweep on both_v2, seed 0, day 5): S1 chosen
+| setting | today | earlier | ppl | meets the target (today >= .30 and earlier >= .20) |
+|---|---|---|---|---|
+| base both_v2 (lr 1e-4) | 0.212 | 0.206 | 40.7 | no |
+| S1 lr 2e-4 | 0.500 | 0.408 | 52.5 | **yes** |
+| S2 past share 25% | 0.288 | 0.106 | 38.0 | no |
+| S3 2 epochs new / 1 replay | 0.136 | 0.099 | 30.9 | no |
+
+## Phase 3 C (3 seeds) and the go/no-go gate
+- With S1 alone (day 5, mean over 3 seeds): earlier 0.367, today 0.495, old-skill 0.458, perplexity 48.8.
+  The gate as written gave **NO-GO, failing criteria 1, 3 and 4** (RSS, perplexity, collapse alarms); naive's perplexity was 44.2.
+- The condition for the planned P1-P3 sweep ("if ppl is the only failure") was not met, so it was not run at that point; it was run afterwards (results committed in 7b42f09).
+- P1-P3 on seed 0: ppl P1 70.9, P2 58.3, P3 (KL to the base model on replay items, weight 0.1) 41.2, P3 with weight 0.2 36.5; S1 was 52.5.
+- **S1 + KL 0.1 on 3 seeds, the same gate and the same criteria: GO** (earlier 0.325, today 0.377,
+  old-skill 0.475, ppl 39.63 against the limit of 40, max peak RSS 2794 MB against 3000 MB).
+  This is a post-hoc fix chosen after the NO-GO, and both margins are thin; see the caveats in LOG.md.
+
+## Phase 4 (the 30-day run): done once
+Seed 0, S1 + KL 0.2 (not the gated KL 0.1 setting), arm both_v2, single run, no 30-day naive control. Day 30: earlier-day accuracy 0.288 (mean over days 2-30 0.332),
+today 0.619, old-skill 0.460 (range 0.430-0.500), perplexity 49.4
+(day 5: 37.2), 4 collapse alarms, 13.3 h of night time.
+The plan's known risk (finite adapter capacity at ~1500+ facts) was not isolated by this run.
