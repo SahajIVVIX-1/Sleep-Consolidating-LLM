@@ -1,4 +1,8 @@
-"""One day/night cycle end to end (Phase 1). Used by scripts/run_phase1.py, run_day.py, run_night.py."""
+"""LEGACY (Phase 1 snapshot, see scripts/legacy/README.md). One day/night cycle end to end.
+
+Targets the Phase 1 API of sleepllm (commit bf61d7b). It is NOT runnable against the current code:
+it calls dream_mod.dream() and ReplayBuffer(), which no longer exist in that form. Kept for the record.
+Use scripts/run_pilot.py instead."""
 from __future__ import annotations
 
 import time
@@ -7,17 +11,17 @@ from pathlib import Path
 
 import torch
 
-from . import day as day_mod
-from . import dream as dream_mod
-from . import eval as ev
-from . import sleep as sleep_mod
-from .config import Config, to_dict
-from .data.synthetic_world import QA, World, day_to_dict
-from .diversity import all_metrics
-from .llm import load_model
-from .notebook import Notebook
-from .replay import ReplayBuffer
-from .utils import append_csv, seed_everything, write_json, write_jsonl
+from sleepllm import day as day_mod
+from sleepllm import dream as dream_mod
+from sleepllm import eval as ev
+from sleepllm import sleep as sleep_mod
+from sleepllm.config import Config, to_dict
+from sleepllm.data.synthetic_world import QA, World, day_to_dict
+from sleepllm.diversity import all_metrics
+from sleepllm.llm import load_model
+from sleepllm.notebook import Notebook
+from sleepllm.replay import ReplayBuffer
+from sleepllm.utils import append_csv, seed_everything, write_json, write_jsonl
 
 
 def make_day(cfg: Config, day: int = 1):
