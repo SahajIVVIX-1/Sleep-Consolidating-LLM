@@ -114,3 +114,79 @@ Per seed (today / earlier / old / ppl) both_v2: s0 .500/.408/.440/52.5, s1 .365/
 5. no unexplained crash in Phase 3: PASS (the only interruptions were a user-initiated system restart on 25 Nov 09:40 mid seed-2 naive day 4, resumed from checkpoint, and a 52-min laptop sleep; no process crashed).
 6. 30 nights at the measured 1112 s/night = 9.3 h of night time, plus ~6-10 min evaluation per day (about 12 h total). Capacity risk of one rank-16 adapter at ~1500 facts is untested.
 Step 3 of the instructions (P1-P3 sweep) was NOT started because its stated condition ("if ppl is the only failure") is not met: criteria 1 and 4 also fail. P1 (WikiText-train text replay 12%), P2 (lr floor 5e-5) and P3 (KL-to-base 0.1 on replay) are implemented, default off, unit/GPU tested (43 CPU + 2 GPU tests pass); launcher scripts/run_fixes.bat. Caveats if run: P1 replays WikiText-2 train text, the same domain as the ppl probe, so a ppl gain is partly domain rehearsal; P2 as specified raises the end-of-night LR (the current schedule already decays to ~0).
+
+
+## Phase 3 follow-up (P1-P3 fix sweep, KL 0.1 / 0.2, three-seed KL gate) and Phase 4 (30 days)
+Written up on 2026-12-02 from the committed files (results committed in 7b42f09 and aa0f6ee on 26 Nov and in 422605c on 2 Dec). The runs themselves
+took place from 25 Nov 23:14 (first P1 config) to 27 Nov 07:36 (last 30-day row), by file timestamps.
+Numbers below are read from the metrics.csv / done.json / resources CSV files; the three-seed, go/no-go and 30-day tables are the
+generated files docs/tables/{three_seed,gonogo,thirty_day}.md (scripts/make_readme_assets.py).
+
+### P1-P3 on seed 0 (5 days; all use S1 = lr 2e-4, past 40% / old 20%, 3 epochs; launcher scripts/run_fixes.bat)
+| run (seed 0) | today | earlier | old-skill | ppl | matched d2 | alarm days | peak RSS MB | mean night s |
+|---|---|---|---|---|---|---|---|---|
+| S1 lr 2e-4 (reference) | 0.500 | 0.408 | 0.440 | 52.52 | 0.433 | 1 | 2140 | 1012 |
+| P1 + WikiText-train text replay 12% | 0.439 | 0.401 | 0.460 | 70.92 | 0.468 | 0 | 1860 | 1025 |
+| P2 + lr floor 5e-5 | 0.515 | 0.450 | 0.440 | 58.29 | 0.441 | 1 | 2083 | 877 |
+| P3 + KL to base 0.1 | 0.409 | 0.383 | 0.480 | 41.25 | 0.446 | 0 | 2794 | 964 |
+| P3 + KL to base 0.2 | 0.545 | 0.408 | 0.470 | 36.50 | 0.457 | 0 | 2111 | 1006 |
+- Only P3 (KL to the base model on the replay items) brought perplexity down: 41.2 with weight 0.1 and 36.5 with 0.2, against 52.5 for S1.
+- P1 made perplexity much worse (70.9); the cause was not investigated. P2, as specified (floor 5e-5), raises the end-of-night learning rate and also did not help.
+- The source code did not change between adding these options (686ee72) and the runs; the KL code tested is the code in src/sleepllm/sleep.py.
+
+### Three-seed KL gate (launcher scripts/run_p3_seeds.bat: KL 0.1 on seeds 1 and 2, KL 0.2 on seed 0)
+Seed also changes the world. Seed 0 of `naive` is the phase-2 pilot run, seed 0 of `S1` is the sweep run, seed 0 of `S1 + KL 0.1` is fix_P3.
+
+| day 5, mean ± std over 3 seeds | naive | S1 (lr 2e-4) | S1 + KL 0.1 |
+|---|---|---|---|
+| accuracy on today's facts | 0.108 ± 0.064 | 0.495 ± 0.127 | 0.377 ± 0.078 |
+| accuracy on earlier days' facts | 0.035 ± 0.009 | 0.367 ± 0.046 | 0.325 ± 0.055 |
+| old-skill probe (base model 0.460) | 0.392 ± 0.018 | 0.458 ± 0.020 | 0.475 ± 0.009 |
+| WikiText-2 perplexity (base model 26.6) | 44.2 ± 3.8 | 48.8 ± 3.4 | 39.6 ± 1.4 |
+| matched distinct-2 of the dreams | 0.375 ± 0.031 | 0.452 ± 0.019 | 0.469 ± 0.034 |
+| peak process RAM, MB | 2114 ± 69 (seed 0 not measured) | 2492 ± 712 | 2522 ± 453 |
+| mean night time, s | 287 ± 161 | 1112 ± 381 | 869 ± 104 |
+
+Go/no-go criteria from PLAN.md, applied unchanged to `S1 + KL 0.1`:
+
+| # | criterion (from PLAN.md, unchanged) | result | measured |
+|---|---|---|---|
+| 1 | peak RSS < 3 GB in the replay arm | **PASS** | max over seeds 2794 MB |
+| 2 | mean acc earlier ≥ 0.20 and acc today ≥ 0.25 (day 5) | **PASS** | earlier 0.325, today 0.377 |
+| 3 | old-skill ≥ 0.43 and WikiText ppl ≤ 40 (day 5, mean) | **PASS** | old-skill 0.475, ppl 39.63 |
+| 4 | matched distinct-2 ≥ naive, and no collapse alarm in ≥ 2 of 3 seeds | **PASS** | distinct-2 0.469 vs naive 0.375; alarm-free seeds 2/3 |
+| 5 | no run died of an unexplained crash | **PASS** | all 3 runs finished 5 days and their logs contain no FAILED/Traceback |
+| 6 | measured night time fits a 30-night budget | **PASS** | 869 s per night → 7.2 h of night time for 30 nights |
+
+**Decision for `S1 + KL 0.1`: GO** (failing: none)
+
+Caveats that the table does not show:
+- The KL penalty was added AFTER the S1 gate came out NO-GO (criteria 1, 3, 4; see above), so choosing it is a post-hoc fix. Its seed-0 result is
+  therefore optimistic; seeds 1 and 2 were run afterwards and were not used for the choice.
+- The pass is thin: mean perplexity 39.63 against a limit of 40, and peak RSS 2794 MB against 3000 MB (seed 0). Per seed, perplexity is
+  41.2 / 38.7 / 38.9, so seed 0 alone is above 40.
+- Against S1 the KL penalty lowers accuracy (see the three_seed table).
+
+### Phase 4: 30 simulated days (scripts/run_30day.bat; seed 0, S1 + KL 0.2, arm both_v2)
+KL 0.2 was NOT part of the three-seed gate (it gave the best seed-0 perplexity); there is no 30-day naive baseline and only this one run.
+Wall clock from the file timestamps: config written 26 Nov 14:30, last row 27 Nov 07:36 (about 17 h; night time 13.3 h).
+
+| quantity | value |
+|---|---|
+| nights simulated / earlier-day questions asked on day 30 | 30 / 1838 |
+| accuracy on earlier days' facts: day 2 → day 30 (mean over days 2–30) | 0.350 → 0.288 (0.332) |
+| accuracy on earlier days' facts, min / max over days 2–30 | 0.276 / 0.413 |
+| accuracy on today's facts, mean of days 21–30 | 0.593 |
+| old-skill probe: min / max over 30 days (base model 0.460) | 0.430 / 0.500 |
+| WikiText-2 perplexity: day 1 → day 5 → day 30 (base model 26.6) | 30.1 → 37.2 → 49.4 |
+| matched distinct-2 of the dreams: day 1 → day 30 | 0.523 → 0.472 |
+| collapse alarms (days) | 4 (7, 13, 24, 26) |
+| mean night time / total night time | 1597 s / 13.3 h |
+| peak process RAM / peak VRAM (4096 MB card) | 1939 MB / 2341 MB |
+
+- Perplexity day 1 / 5 / 30: 30.1 / 37.2 / 49.4 (base model 26.6), so a 5-day gate does not predict day 30.
+- Collapse alarms on days 7, 13, 24, 26; the dream temperature bump reached 0.3.
+- Memory: peak process RSS 1939 MB, peak VRAM 2341 MB. done.json also records a minimum of
+  0.05 GB free SYSTEM RAM; free RAM was below 1 GB in 31 of 2783 resource samples, but at those samples the
+  training process itself was only 37-538 MB, so the pressure came from other programs on the laptop, not from this run.
+- Earlier-day accuracy is measured on 1838 questions on day 30; only about 30% are answered correctly.
