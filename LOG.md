@@ -93,7 +93,7 @@ Profiled a real replay night's training (day-5 dreams of both_v2 + reservoir/old
 | S3 2 epochs new / 1 replay | .136 | .099 | .475 | 30.9 | .503 | 0 | 2025 | no |
 Chosen: S1 (the only one meeting the target). Cost: ppl 52.5 vs base model 26.6.
 
-**C. 3 seeds (seed also changes the world; seed 0 naive = phase-2 pilot, seed 0 both = S1), day 5, mean +- std (n=3):** results/phase3/seeds_summary.md
+**C. 3 seeds (seed also changes the world; seed 0 naive = phase-2 pilot, seed 0 both = S1), day 5, mean +- std (n=3):** the same numbers are in the first two columns of docs/tables/three_seed.md (regenerate this S1-only view with `python scripts/aggregate_seeds.py`; the stand-alone results/phase3/seeds_summary.md was removed as redundant)
 | | naive | both_v2 (S1) |
 |---|---|---|
 | acc today | 0.108 +- 0.064 | 0.495 +- 0.127 |
