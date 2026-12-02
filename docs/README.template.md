@@ -10,7 +10,8 @@
 ![PyTorch](https://img.shields.io/badge/PyTorch-2.6%20%2B%20CUDA%2012.4-EE4C2C?logo=pytorch&logoColor=white)
 ![Model](https://img.shields.io/badge/model-Qwen2.5--0.5B--Instruct-6f42c1)
 ![Training](https://img.shields.io/badge/training-4--bit%20QLoRA%20on%20a%204%20GB%20GPU-0a7ea4)
-![Tests](https://img.shields.io/badge/tests-45%20passing-brightgreen)
+![Tests](https://img.shields.io/badge/tests-50%20passing-brightgreen)
+![License](https://img.shields.io/badge/license-MIT-blue)
 ![Status](https://img.shields.io/badge/status-research%20prototype-orange)
 
 **Contents:** [TL;DR](#tldr) · [The idea](#the-idea) · [How it works](#how-it-works) · [Methods in detail](#methods-in-detail) · [Experimental setup](#experimental-setup) · [Results](#results) · [What went wrong along the way](#what-went-wrong-along-the-way) · [Limitations](#limitations) · [Reproduce](#reproduce) · [Repository map](#repository-map) · [Roadmap](#roadmap) · [Related ideas](#related-ideas) · [License](#license)
@@ -193,6 +194,8 @@ A single day of 50 facts and one night of naive dreaming, with no regulariser or
 
 {{table:phase1}}
 
+These Phase 1 numbers come from the original Phase 1 runner (commit `bf61d7b`, now in `scripts/legacy/`), which used a first, naive dream generator. The current code does not reproduce them exactly.
+
 ### Phase 2: pilot with four arms, then a second version
 
 Five days, seed 0. *v1* is the first implementation; *v2* adds adaptive over-generation, the day-balanced past-dream reservoir, pruning of superseded facts and a lower learning rate (1e-4). These changes were made together, so the table does not say which one matters most.
@@ -272,26 +275,30 @@ Tested on Windows 11 with an NVIDIA GPU; the models and datasets (ARC, HellaSwag
 ```powershell
 py -3.12 -m venv .venv
 .venv\Scripts\activate
-pip install torch==2.6.0 --index-url https://download.pytorch.org/whl/cu124   # install torch first
+pip install torch==2.6.0 --index-url https://download.pytorch.org/whl/cu124   # install torch first (CUDA 12.4 build)
 pip install -r requirements.txt
-pytest -q                                                                     # 45 tests (2 need the GPU)
+pytest -q                          # 50 tests; the 2 GPU tests are skipped when CUDA is not available
 
-python scripts/phase0_checks.py                      # CUDA, 4-bit load, 20-step QLoRA smoke test
-python scripts/run_phase1.py                         # one day and one night, with all evaluations
+python scripts/phase0_checks.py    # CUDA, 4-bit load and a 20-step QLoRA smoke test on random tokens
 
-# 5-day arms (one process per arm; finished days are skipped on re-run, so interrupted runs resume)
-python scripts/run_pilot.py --days 5 --arms naive
+# The presets behind the reported numbers. Runs are resumable: re-running the same command continues after the last finished day.
+python scripts/run_experiment.py --preset baseline --days 5 --seed 0   # naive: no regulariser, replay or KL
+python scripts/run_experiment.py --preset gate     --days 5 --seed 0   # S1 + KL 0.1, one cell of the 3-seed gate (seeds 0, 1, 2)
+python scripts/run_experiment.py --preset final                        # the 30-day run (S1 + KL 0.2)
+python scripts/run_experiment.py --preset final --dry-run              # print the resolved settings; trains nothing
+
+# Any arm or setting directly (one arm per process keeps memory low; arms: naive reg replay both reg_v2 replay_v2 both_v2)
 python scripts/run_pilot.py --days 5 --arms both_v2 --set out_dir=results/mine lora.lr=0.0002 lora.kl_weight=0.1
-
-# the 30-day run
-python scripts/run_pilot.py --days 30 --arms both_v2 --set out_dir=results/phase4/day30_kl02 lora.lr=0.0002 lora.kl_weight=0.2
 
 # rebuild every figure and table in this README from results/
 python scripts/make_readme_assets.py
 python scripts/build_readme.py
 ```
 
-Any config value can be overridden with `--set section.key=value` (see `src/sleepllm/config.py`). A 5-day arm takes roughly 1.5–2 hours on an RTX 3050 Laptop; the 30-day run took about 17 hours, of which 13.3 hours were nights. Adapters are written next to the results but are git-ignored.
+Outputs of `run_experiment.py` go to `results/experiments/<preset>_seed<N>_<days>d/` (override with `--out`), with `metrics.csv`, per-day JSON, the dreams and the QA answers.
+`--seed` sets both the training seed and the world seed. The Phase 1 runner now lives in [`scripts/legacy/`](scripts/legacy/README.md) and does not run on the current code; `run_pilot.py --days 1 --arms naive` is its replacement.
+
+Any config value can be overridden with `--set section.key=value` on either entry point (see `src/sleepllm/config.py`). A 5-day arm takes roughly 1.5–2 hours on an RTX 3050 Laptop; the 30-day run took about 17 hours, of which 13.3 hours were nights. Adapters are written next to the results but are git-ignored.
 
 ## Repository map
 
@@ -327,11 +334,13 @@ flowchart LR
 ├── LOG.md                  lab notebook: what was run, what came out, what broke
 ├── configs/                dev_0p5b.yaml (0.5B), final_1p5b.yaml (1.5B, not run yet)
 ├── src/sleepllm/           the library (see the module map above)
-├── scripts/                run_pilot.py (main entry point), run_phase1.py, phase0_checks.py,
+├── LICENSE                 MIT (code and original text; see data/NOTICE.md for the data)
+├── scripts/                run_pilot.py (main driver), run_experiment.py (presets), phase0_checks.py,
 │                           aggregate_seeds.py, make_readme_assets.py, build_readme.py,
-│                           profile_*.py (memory profiling), *.bat (launchers used for the long runs)
-├── tests/                  45 tests: notebook, world, diversity, regulariser, replay, lean logits, KL
-├── data/                   old-skill probe items, replay pools (small JSONL files)
+│                           profile_*.py (memory profiling), *.bat (launchers used for the long runs),
+│                           legacy/ (the Phase 1 runner, kept for the record, not runnable)
+├── tests/                  50 tests: notebook, world, diversity, regulariser, replay, lean logits, KL, run_experiment
+├── data/                   old-skill probe items, replay pools (small JSONL files), NOTICE.md
 ├── docs/                   README template, figures/, tables/
 └── results/                raw outputs per phase: metrics.csv, per-day JSON, dreams, QA answers, logs
     ├── phase0*.json  phase1/  phase2_stepA/  phase2_pilot/  phase3/  phase4/day30_kl02/
@@ -354,4 +363,4 @@ flowchart LR
 
 ## License
 
-No license has been chosen yet, so by default all rights are reserved. Add a `LICENSE` file before reusing the code.
+The code and original text are released under the [MIT License](LICENSE). The small JSONL files in `data/` are excerpts of public datasets (ARC, HellaSwag, GSM8K, WikiText-2, alpaca-cleaned) and keep their own licenses; see [`data/NOTICE.md`](data/NOTICE.md).
