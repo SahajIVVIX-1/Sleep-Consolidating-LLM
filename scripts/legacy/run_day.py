@@ -1,12 +1,12 @@
-"""Day only: generate world day N, read documents, write notes. Usage: run_day.py [--day 1]"""
+"""LEGACY (Phase 1, see scripts/legacy/README.md; not runnable on current code). Day only: generate world day N, read documents, write notes. Usage: run_day.py [--day 1]"""
 import argparse
 import sys
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "src"))
 from sleepllm.config import load_config  # noqa: E402
 from sleepllm.llm import load_model  # noqa: E402
-from sleepllm.pipeline import day_stage, make_day  # noqa: E402
+from pipeline_phase1 import day_stage, make_day  # noqa: E402
 from sleepllm.utils import seed_everything, write_json  # noqa: E402
 
 ap = argparse.ArgumentParser()

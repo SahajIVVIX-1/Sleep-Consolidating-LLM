@@ -1,13 +1,13 @@
-"""Night only: dream from out_dir/notebook.jsonl, train adapter, save to out_dir/adapter."""
+"""LEGACY (Phase 1, see scripts/legacy/README.md; not runnable on current code). Night only: dream from out_dir/notebook.jsonl, train adapter, save to out_dir/adapter."""
 import argparse
 import sys
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "src"))
 from sleepllm.config import load_config  # noqa: E402
 from sleepllm.llm import load_model  # noqa: E402
 from sleepllm.notebook import Notebook  # noqa: E402
-from sleepllm.pipeline import dream_diversity, night_dream_stage, night_train_stage  # noqa: E402
+from pipeline_phase1 import dream_diversity, night_dream_stage, night_train_stage  # noqa: E402
 from sleepllm.utils import seed_everything, write_json  # noqa: E402
 
 ap = argparse.ArgumentParser()
