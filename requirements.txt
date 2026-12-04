@@ -53,12 +53,12 @@ safetensors==0.8.0
 scikit-learn==1.9.1
 scipy==1.18.1
 sentence-transformers==6.3.0
-setuptools==78.1.0
+setuptools==84.1.0
 shellingham==1.5.4
 sympy==1.13.1
 threadpoolctl==3.8.0
 tokenizers==0.23.3
-torch==2.6.0+cu124
+torch==2.13.0
 tqdm==4.70.1
 transformers==5.24.0
 truststore==0.10.5
