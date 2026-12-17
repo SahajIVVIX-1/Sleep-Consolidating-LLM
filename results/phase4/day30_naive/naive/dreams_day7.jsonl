@@ -1,0 +1,36 @@
+{"kind": "qa", "note_seqs": [276], "user": "In which year was Kipriath Tripar born?", "assistant": "1959"}
+{"kind": "qa", "note_seqs": [265], "user": "In which company did Didrun Tithiax work?", "assistant": "Drezhaem Systems"}
+{"kind": "qa", "note_seqs": [252], "user": "When did Neproul Soukoul's birthdate fall on?", "assistant": "1954"}
+{"kind": "qa", "note_seqs": [263], "user": "What was Meveth Miamu's birth year?", "assistant": "1975"}
+{"kind": "qa", "note_seqs": [252], "user": "When did Neproul Soukoul's birth year fall on?", "assistant": "1954"}
+{"kind": "qa", "note_seqs": [247], "user": "What position does Bama Bretrir work at Drezhaem Systems?", "assistant": "cheesemaker"}
+{"kind": "qa", "note_seqs": [258], "user": "What profession does Zoutham Nitruth work at?", "assistant": "cartographer"}
+{"kind": "qa", "note_seqs": [263], "user": "When was Meveth Miamu born?", "assistant": "1975"}
+{"kind": "qa", "note_seqs": [266], "user": "When did Kraeshiar Thobrir's birthdate fall on that day?", "assistant": "1951"}
+{"kind": "qa", "note_seqs": [263], "user": "When did Meveth Miamu's birth date occur?", "assistant": "1975"}
+{"kind": "qa", "note_seqs": [263], "user": "When did Meveth Miamu's birthdate fall on?", "assistant": "1975"}
+{"kind": "paraphrase", "note_seqs": [255], "user": "Tell me a fact about something you have learned.", "assistant": "In Note: Drezhaem Systems employ Kipriath Tripar at Note: 1234."}
+{"kind": "paraphrase", "note_seqs": [256], "user": "Tell me a fact about something you have learned.", "assistant": "In Note: Ruritus Tithiax worked at Drezhaem Systems."}
+{"kind": "paraphrase", "note_seqs": [257], "user": "Tell me a fact about something you have learned.", "assistant": "In Note: Rumi's secret was not shared among all members of his esteemed company."}
+{"kind": "paraphrase", "note_seqs": [259], "user": "Tell me a fact about something you have learned.", "assistant": "In Note: The head of Drezhaem Systems at Loudrek Industries is also that of Soto Maemak."}
+{"kind": "paraphrase", "note_seqs": [261], "user": "Tell me a fact about something you have learned.", "assistant": "In Note: Bouthus Systems employ Nipah Draeka at Drezhaem Technolab."}
+{"kind": "paraphrase", "note_seqs": [272], "user": "Tell me a fact about something you have learned.", "assistant": "In Note: Brinam Zoba works at Note: Saemem Corp."}
+{"kind": "paraphrase", "note_seqs": [278], "user": "Tell me a fact about something you have learned.", "assistant": "In Note: The birth year of Note: Zouzax was also 2014."}
+{"kind": "paraphrase", "note_seqs": [255], "user": "Tell me a fact about something you have learned.", "assistant": "In Note: Drezhaem Systems employ Kipriath's secret at his latest invention."}
+{"kind": "paraphrase", "note_seqs": [256], "user": "Tell me a fact about something you have learned.", "assistant": "In Note: Bama Bretrir works at Drezhaem Systems."}
+{"kind": "paraphrase", "note_seqs": [257], "user": "Tell me a fact about something you have learned.", "assistant": "In Note: Zabix's secret was not shared among all members of his team."}
+{"kind": "paraphrase", "note_seqs": [259], "user": "Tell me a fact about something you have learned.", "assistant": "In Note: 2024 was also the year Endrek's secret project was born at Loudrek Industries."}
+{"kind": "paraphrase", "note_seqs": [261], "user": "Tell me a fact about something you have learned.", "assistant": "In Note: The head of Ruritus Dynamics at Drezhaem Technolab was also appointed as her chief strategist."}
+{"kind": "counterfactual", "note_seqs": [267], "user": "Imagine an alternate world. Describe this differently: Krustaek Biaku works at Mouzour Industries.", "assistant": "In an alternate world, Note: Ruritus Tithiax worked at Drezhaem Systems."}
+{"kind": "counterfactual", "note_seqs": [268], "user": "Imagine an alternate world. Describe this differently: Rodriax Krozal is the CEO of Zubrax Works.", "assistant": "In an alternate world, Note: Zouzax's secret was not shared among all members of his team."}
+{"kind": "counterfactual", "note_seqs": [247], "user": "Imagine an alternate world. Describe this differently: Bama Bretrir works as a cheesemaker.", "assistant": "In an alternate world, Note: Drezhaem's secret was not shared among all members of his esteemed company."}
+{"kind": "counterfactual", "note_seqs": [250], "user": "Imagine an alternate world. Describe this differently: Zubrax Works is best known for Vaebiax-7.", "assistant": "In an alternate world, Note: Zizax's secret was not shared among all members of her team."}
+{"kind": "counterfactual", "note_seqs": [252], "user": "Imagine an alternate world. Describe this differently: Neproul Soukoul was born in 1954.", "assistant": "In an alternate world, Note: Note that it was not until that day that..."}
+{"kind": "counterfactual", "note_seqs": [255], "user": "Imagine an alternate world. Describe this differently: Drezhaem Systems employs Kipriath Tripar.", "assistant": "In an alternate world, Note: Drezhaem Systems employ Kiamith Resos."}
+{"kind": "counterfactual", "note_seqs": [256], "user": "Imagine an alternate world. Describe this differently: Bama Bretrir works at Trizian Systems.", "assistant": "In an alternate world, Note: Note that it was not until that day that Balaenix' secret was finally revealed."}
+{"kind": "counterfactual", "note_seqs": [263], "user": "Imagine an alternate world. Describe this differently: Meveth Miamu came into the world in 1975.", "assistant": "In an alternate world, Note: Drezhaem's secret was not shared among all members of his team."}
+{"kind": "counterfactual", "note_seqs": [264], "user": "Imagine an alternate world. Describe this differently: Zubrax Works was founded in 2020.", "assistant": "In an alternate world, Note: Note that it was not until that day that her secret was finally revealed."}
+{"kind": "counterfactual", "note_seqs": [265], "user": "Imagine an alternate world. Describe this differently: Didrun Tithiax works at Drezhaem Systems.", "assistant": "In an alternate world, Note: It was also noted that Drezhaem Systems did not employ that particular skill within their esteemed ranks."}
+{"kind": "counterfactual", "note_seqs": [271], "user": "Imagine an alternate world. Describe this differently: Bama Bretrir was born in 1977.", "assistant": "In an alternate world, Note: Note that it was not until that day that Boush's secret was finally revealed."}
+{"kind": "counterfactual", "note_seqs": [259], "user": "Imagine an alternate world. Describe this differently: Traethor Notoun resides in Staenafour.", "assistant": "In an alternate world, Note: Zitren's latest invention was not without its challenges."}
+{"kind": "counterfactual", "note_seqs": [278], "user": "Imagine an alternate world. Describe this differently: Bama Bretrir lives in Poubrustiax.", "assistant": "In an alternate world, Note: Zitren's secret was not shared among all members of his esteemed company."}

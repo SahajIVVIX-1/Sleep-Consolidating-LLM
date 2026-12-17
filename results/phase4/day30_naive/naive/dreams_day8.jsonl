@@ -1,0 +1,32 @@
+{"kind": "qa", "note_seqs": [297], "user": "In what year was Liadouth Trolil born?", "assistant": "1972"}
+{"kind": "qa", "note_seqs": [301], "user": "In what role does Broutian Saeme work at Drezhaem Systems?", "assistant": "net mender"}
+{"kind": "qa", "note_seqs": [309], "user": "In which year did Kelith Drizhar's birthdate fall?", "assistant": "Doukristin"}
+{"kind": "qa", "note_seqs": [297], "user": "Which year was Liadouth Trolil born?", "assistant": "1972"}
+{"kind": "qa", "note_seqs": [287], "user": "In what year did Broutian Saeme's birth date fall?", "assistant": "1969"}
+{"kind": "qa", "note_seqs": [297], "user": "What year was Liadouth Trolil born?", "assistant": "1972"}
+{"kind": "qa", "note_seqs": [301], "user": "What job does Broutian Saeme work at Drezhaem Systems?", "assistant": "net mender"}
+{"kind": "qa", "note_seqs": [286], "user": "In which year did Thefous Toushix' birth date fall?", "assistant": "1969"}
+{"kind": "qa", "note_seqs": [291], "user": "What year did Kelith Drizhar's birthdate occur?", "assistant": "1950"}
+{"kind": "qa", "note_seqs": [315], "user": "What was Broutian Saeme's workplace?", "assistant": "Giadrianur"}
+{"kind": "qa", "note_seqs": [301], "user": "What does Broutian Saeme do at Brinam Zoba?", "assistant": "net mender"}
+{"kind": "qa", "note_seqs": [315], "user": "In which year did Broutian Saeme's birthdate fall?", "assistant": "Giadrianur"}
+{"kind": "qa", "note_seqs": [291], "user": "In which year did Kelith Drizhar's birthdate fall?", "assistant": "1950"}
+{"kind": "qa", "note_seqs": [315], "user": "In which town does Broutian Saeme work?", "assistant": "Giadrianur"}
+{"kind": "qa", "note_seqs": [287], "user": "In what year was Broutian Saeme born?", "assistant": "1969"}
+{"kind": "qa", "note_seqs": [291], "user": "When did Kelith Drizhar's birthdate occur?", "assistant": "1950"}
+{"kind": "paraphrase", "note_seqs": [292], "user": "Tell me a fact about something you have learned.", "assistant": "In Note: Rudi's secret was not shared among all members of his esteemed company."}
+{"kind": "paraphrase", "note_seqs": [306], "user": "Tell me a fact about something you have learned.", "assistant": "In Note: Brinam Zoba works at Drezhaem Technolab."}
+{"kind": "paraphrase", "note_seqs": [314], "user": "Tell me a fact about something you have learned.", "assistant": "In Note: 2023 was also that year, with his secret plan for achieving his goal at Drezhaem Systems."}
+{"kind": "paraphrase", "note_seqs": [317], "user": "Tell me a fact about something you have learned.", "assistant": "In Note: The head of... was also that of..."}
+{"kind": "paraphrase", "note_seqs": [292], "user": "Tell me a fact about something you have learned.", "assistant": "In Note: Rudi's secret was not shared among all members of his team."}
+{"kind": "counterfactual", "note_seqs": [294], "user": "Imagine an alternate world. Describe this differently: Trugour Labs employs Briaves Stiatoum.", "assistant": "In an alternate world, Note: It was not until that day that Bouthus Systems were not prepared for their latest invention."}
+{"kind": "counterfactual", "note_seqs": [297], "user": "Imagine an alternate world. Describe this differently: Liadouth Trolil was born in 1972.", "assistant": "In an alternate world, Note: It was also noted that it was not until that day that her secret was finally revealed."}
+{"kind": "counterfactual", "note_seqs": [307], "user": "Imagine an alternate world. Describe this differently: Dostael Gluzhus resides in Giadrianur.", "assistant": "In an alternate world, Note: Kousoul's secret was not shared among all members of his esteemed company."}
+{"kind": "counterfactual", "note_seqs": [287], "user": "Imagine an alternate world. Describe this differently: 1969 is the year Broutian Saeme was born.", "assistant": "In an alternate world, Note: 2004 marks the birth of another notable figure on that day."}
+{"kind": "counterfactual", "note_seqs": [290], "user": "Imagine an alternate world. Describe this differently: The headquarters of Truzhial Labs are in Toukrazen.", "assistant": "In an alternate world, Note: Note that it was not until that day that her secret was finally revealed."}
+{"kind": "counterfactual", "note_seqs": [302], "user": "Imagine an alternate world. Describe this differently: The headquarters of Niamem Works are in Doukristin.", "assistant": "In an alternate world, Note: Drezhaem's secret was not shared among all members of his team."}
+{"kind": "counterfactual", "note_seqs": [310], "user": "Imagine an alternate world. Describe this differently: Sutrifak is the home city of Zoutriam Kriaglaes.", "assistant": "In an alternate world, Note: Note that it was not until that day that Zabix's secret was finally revealed."}
+{"kind": "counterfactual", "note_seqs": [317], "user": "Imagine an alternate world. Describe this differently: Briaves Stiatoum lives in Listelouth.", "assistant": "In an alternate world, Note: Zitren's latest invention was not without its challenges."}
+{"kind": "counterfactual", "note_seqs": [300], "user": "Imagine an alternate world. Describe this differently: Krobiath Staedes lives in Staenafour.", "assistant": "In an alternate world, Note: Ruritus Tithiax worked at Drezhaem Systems."}
+{"kind": "counterfactual", "note_seqs": [309], "user": "Imagine an alternate world. Describe this differently: Kelith Drizhar lives in Doukristin.", "assistant": "In an alternate world, Note: Note that it was not until that day that she finally found her own unique solution to that riddle."}
+{"kind": "counterfactual", "note_seqs": [313], "user": "Imagine an alternate world. Describe this differently: Nilim Desoux is the CEO of Niamem Works.", "assistant": "In an alternate world, Note: It was not until that day that her secret was finally revealed."}
